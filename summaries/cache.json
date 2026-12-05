@@ -5443,5 +5443,55 @@
     "title": "Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration",
     "summary": "- Crystal electric field (CEF) ground‑state doublets in Kramers‑ion Ba₃RE(BO₃)₃ (RE = Dy, Ho, Er, Tm, Yb) preserve low‑energy magnetic entropy, boosting magnetocaloric performance versus non‑Kramers compounds.\n- Ba₃Yb(BO₃)₃ reaches 6 mK in quasi‑adiabatic demagnetization, while Ba₃Dy(BO₃)₃ cools efficiently at low fields, and Ba₃Er(BO₃)₃ achieves 103 mK with large high‑temperature entropy changes.\n- The systematic CEF‑dependent contrast within this triangular‑lattice family enables tailored sub‑Kelvin ADR functionalities in a single material class.",
     "timestamp": "2026-12-04"
+  },
+  "2612.06317": {
+    "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+    "summary": "- Realized Hubbard‑Holstein model on a superconducting processor with simultaneous electron–phonon readout and controllable mid‑circuit phonon monitoring.\n- Showed phonon‑induced quantum Zeno effect: entanglement with phonon cloud suppresses electron mobility; mid‑circuit phonon measurements erase the effect and restore mobility.\n- Observed a nonequilibrium crossover between Mott and CDW orders at half filling; phonon‑number measurements melt CDW correlations, highlighting measurement‑controlled entanglement dynamics.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.06307": {
+    "title": "Quantum Geometric Bounds in Topological Matter from Calibrated Geometry",
+    "summary": "- Calibrated geometry bounds quantum metric via comass of closed characteristic forms.\n- 3‑D chiral systems: Dixmier–Douady invariant limits quantum volume; minimal model gives Berger sphere with volume form linked to tensor Berry curvature.\n- 4‑D real rank‑4 Bloch bundles: optimal joint bound on quantum volume expressed by second Euler and first Pontryagin numbers, realized by explicit periodic projectors.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.06024": {
+    "title": "Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi",
+    "summary": "- Polar tetragonal GdGaSi is an antiferromagnetic Weyl material with 146 meV inversion‑symmetry‑breaking spin splitting and multiple Weyl points near the Fermi level.\n- Altermagnetic symmetry causes alternating spin polarization and 90°‑rotated spin‑split Fermi surfaces that survive spin–orbit coupling, yielding a large intrinsic spin Hall response.\n- Magnetotransport shows metallic, anisotropic conduction, multiband nonlinear Hall effect, and field‑induced spin reorientations across successive AFM transitions at 1 K and 4 K.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.06019": {
+    "title": "BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations",
+    "summary": "- BerryCPT computes k‑resolved Berry curvature and orbital angular momentum directly from WIEN2k/VASP outputs via degenerate perturbation theory, bypassing Wannier interpolation.\n- Applied to Bi₂Se₃, Sb₂TeSe₂, WSe₂, CoSi, and CoSn, it links Berry curvature to band inversion and reproduces ARPES circular‑dichroism patterns.\n- Shows OAM is not a universal proxy for Berry curvature, quantifying their differences and the limits of interpreting dichroism data.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.05998": {
+    "title": "Altermagnetically ordered vortex cores in superconductors",
+    "summary": "- Ising‑like Néel order nucleates in vortex cores of an altermagnetic superconductor, surviving where the superconducting gap is suppressed.\n- Ginzburg–Landau vortex‑lattice simulations show core Néel amplitude grows linearly with distance to the critical coherence length and magnetic field, with no hysteresis.\n- Bogoliubov–de Gennes calculations reproduce a cos 2φ vortex magnetisation texture and predict vortex‑pair orientation switching from diagonal to the altermagnetic axis as altermagnetic splitting and Zeeman field increase.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.05974": {
+    "title": "Coarsening of Emergent Chiral Order in a Frustrated Triangular-Lattice Magnet",
+    "summary": "- Four‑spin exchange on a triangular lattice stabilizes a tetrahedral ground state; chirality orders via a discrete \\(\\mathbb{Z}_2\\) symmetry even without magnetic long‑range order.\n- After a quench into the chiral phase, domain coarsening shows an initial growth exponent > ½ that gradually approaches the Allen–Cahn value ½.\n- Domain walls contain sharp corners whose density decays as a power law; corner retraction dominates early growth, then gives way to curvature‑driven motion as corners vanish.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.05898": {
+    "title": "Character of the metamagnetic phase transition of $UTe_2$ near the critical pressure",
+    "summary": "- Metamagnetic transition \\(H_m\\) below 15 T cuts off superconductivity near the critical pressure \\(p_c\\).\n- \\(H_m\\) follows \\(1/\\cos\\theta\\) scaling, showing the b‑axis field component dominates.\n- Superconductivity spills over the \\(H_m\\) boundary, indicating coexistence of SC and field‑polarized states.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.05798": {
+    "title": "Thermal phases distinguished by information composition",
+    "summary": "- Distinguishes thermal phases by spatial composition of nonlocal information rather than symmetry breaking.\n- In a 3‑D four‑state link model, once‑winding regions share 2 bits in both phases, while twice‑winding regions share 1 bit in the cyclic phase and 0 in the two‑binary phase.\n- These differences survive weak symmetry‑breaking perturbations, yielding at least four distinct thermal phases observable via winding measurements and heat‑capacity signatures.",
+    "timestamp": "2026-12-05"
+  },
+  "2612.05797": {
+    "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
+    "summary": "- Constructs a non‑invertible lattice operator implementing chiral triality, mapping left‑moving fermion pairs to spinor twist operators linked by a chiral parity string.\n- Realizes the Fidkowski‑Kitaev interaction; its strong‑coupling half‑line limit yields the Maldacena‑Ludwig boundary, verified via finite‑size spectra.\n- Demonstrates that a unit‑charge left‑moving wavepacket reflects as a right‑moving packet with mean charge ½ per flavor, scattering into a twisted‑sector spinor",
+    "timestamp": "2026-12-05"
+  },
+  "2612.05762": {
+    "title": "Unconventional Thermoelectricity from Dynamical Electron-Phonon Coupling",
+    "summary": "- Developed a supercell finite‑difference DMFT method to compute correlation‑renormalized electron‑phonon coupling at all phonon wavevectors.\n- Found strong frequency dependence of the coupling, producing pronounced particle‑hole asymmetry in phonon scattering.\n- Resulted in unconventional sign and temperature dependence of the Seebeck coefficient, similar to that seen in hole‑doped cuprates.",
+    "timestamp": "2026-12-05"
   }
 }
