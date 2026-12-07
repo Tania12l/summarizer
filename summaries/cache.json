@@ -5418,5 +5418,100 @@
     "title": "Unconventional Thermoelectricity from Dynamical Electron-Phonon Coupling",
     "summary": "- Developed a supercell finite‑difference DMFT method to compute correlation‑renormalized electron‑phonon coupling at all phonon wavevectors.\n- Found strong frequency dependence of the coupling, producing pronounced particle‑hole asymmetry in phonon scattering.\n- Resulted in unconventional sign and temperature dependence of the Seebeck coefficient, similar to that seen in hole‑doped cuprates.",
     "timestamp": "2026-12-05"
+  },
+  "2612.06359": {
+    "title": "Density interactions suppress phase-sensitive charge spreading in a strongly dimerized SSH chain",
+    "summary": "- Sign reversal of second‑order hopping gives identical two‑point correlations when charge is fixed, but distinct charge spreading when charge is free.\n- Short‑time thermal expansion yields an interaction correction \\(-g^4V_{\\rm in}^2t^6/45\\); exchange between neighboring dimers restores the correct sign at longer times.\n- On an infinite chain, repulsion cuts the filtered current difference by ≥63 % and produces different intercell currents inside the free‑chain spectral gap.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06364": {
+    "title": "Closed-form ring cluster variation method on planar lattices: explicit solution, the region without solutions, and open code",
+    "summary": "- Closed‑form CVM solution for the Ising model on honeycomb, square, and triangular lattices using the smallest closed cluster (hexagon, 2×2 plaquette, triangle) as the basic region.\n- Equilibrium cluster probabilities factor into pair terms forming a periodic chain; one pair factor satisfies a universal relation, the other obeys a linear (square, triangular) or quadratic (honeycomb) equation, yielding isotherms, binodal, and free energy without iteration.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06383": {
+    "title": "Exact residual entropy of the monotile artificial spin ice and the sign of Pauling's error",
+    "summary": "- Exact residual entropy of a monotile artificial spin ice is 06260 k_B per magnet, derived via a Kac‑Ward determinant.\n- Ground states map to a zero‑temperature Ising antiferromagnet on a planar network of corner‑sharing triangles (one per tile plus one per reflected tile).\n- Pauling’s estimate (06336 k_B) overestimates by ~2 %, and serves as a rigorous lower bound for the not‑all‑equal constraint network.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06396": {
+    "title": "Spectroscopic signature of $4\\pi$-periodicity in Quantum Spin Hall topological Josephson junctions",
+    "summary": "- Uses microwave spectroscopy to detect 4π‑periodic Josephson effect in QSH junctions via electric‑dipole transitions.\n- Predicts phase‑dependent Rabi oscillations: signal appears only in parity‑allowed intervals, alternating with silent gaps.\n- Proposes a circuit‑QED implementation as a new probe of topological Josephson periodicity.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06416": {
+    "title": "Monopole operators and criticality of $(2+1)d$ self-dual Chern-Simons-Higgs transitions",
+    "summary": "- Computed leading‑order monopole scaling dimensions in SO(_{k,−k} Chern‑Simons‑Higgs theories via large‑N_b expansion, relevant to the self‑dual toric‑code transition.\n- Identified the magnetic Z₂ symmetry with the self‑duality symmetry, forbidding odd‑monopole perturbations; N_b=1, k=",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06422": {
+    "title": "Spin-position locking in a reciprocal non-Hermitian system",
+    "summary": "- Demonstrated spin‑position locking: a reciprocal non‑Hermitian system routes commuting spin sectors to distinct corners via the skin effect.\n- Realized experimentally in a topolectrical circuit implementing a commuting‑spin Rashba model, revealing mixed charge‑spin anomaly through spatially resolved corner responses.\n- Generalized the model to multiple commuting internal degrees of freedom, enabling passive non‑Hermitian demultiplexers for pattern recognition.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06499": {
+    "title": "Hidden topology and depth-dependent helicity of magnetic bubbles in ferrimagnetic DyCo$_3$ thin films",
+    "summary": "- Micromagnetic simulations uncover two metastable bubble states in 50 nm DyCo₃: a type‑1 bubble with continuous winding (|Q|≈and a type‑2 bubble with Bloch‑line defects that suppress Q.\n- The type‑1 bubble exhibits depth‑dependent helicity driven by demagnetizing fields; interfacial DMI favors Néel walls, altering bubble size and wall width.\n- Normal‑incidence X‑ray microscopy cannot distinguish the states, but differential contrast from tilted incidence or Lorentz TEM can resolve their hidden topologies.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06506": {
+    "title": "Electronic Properties, Energetics, and Migration of Neutral $180^\\circ$ Domain Walls in Al\\textsubscript{1-x}Sc\\textsubscript{x}N",
+    "summary": "- Sc doping reduces the energies of both (10‾and (11‾180° domain walls, with (11‾remaining higher.\n- Band gaps shrink with Sc content and are further lowered by domain walls; migration barriers also decrease as Sc increases.\n- Domain‑wall motion proceeds by sequential Al/Sc–N chain switching, creating metastable states whose barriers depend on local Sc concentration.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06510": {
+    "title": "The most probable model has the lowest entropy",
+    "summary": "- MiniMax Ent selects the Max Ent model with lowest entropy by maximizing the probability of the observed dataset.\n- This is equivalent to minimizing the number of alternative datasets compatible with the model’s constraints.\n- The principle holds for large state spaces, few samples, and many constraints, and applies to both discrete and continuous constraints.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06520": {
+    "title": "Training data for machine-learned potentials of tungsten borides at extreme conditions",
+    "summary": "- Generated 1,836 PBE‑Gaussian DFT labels for a W–B–He ML potential covering 7 phases, defects, surfaces, hot solids/liquids, and 10,000 K liquids.\n- Showed electronic temperature (300–15,000 K) must be an input, as W liquid forces vary ~17 % rms with temperature.\n- Validated 46 hot labels vs. plane‑wave: forces agree within a",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06521": {
+    "title": "Fractionalized Low and High Energy Excitations in Trimerized Spin-1/2 Chains",
+    "summary": "- Two trimerized spin‑½ chains with different coupling patterns (J₁‑J₁‑J₂ and J₂‑J₁‑J₂) are modeled for Na₂Cu₃Ge₄O₁₂ and Cu₃(P₂O₆OH)₂.\n- Low‑energy physics maps to an antiferromagnetic Heisenberg chain of composite spin‑½ trimer states; spinon and higher‑energy fractional excitations are obtained from the dynamical spin structure factor.\n- Both models exhibit a 1/3 magnetization plateau and predict distinct signatures for inelastic neutron and resonant inelastic X‑ray scattering experiments.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06643": {
+    "title": "Ladder Resummations and Time-Linear Green's Functions for Two-Body Loss and Gain in Open Quantum Systems",
+    "summary": "- Ladder resummations (TPPX, mGW, DSL) of two‑body loss/gain vertices give time‑linear equations of motion for two‑particle correlators.\n- DSL closes the reduced density‑matrix hierarchy by dropping three‑particle correlations, exactly reproducing single‑site dynamics and conserving total spin.\n- Benchmarks on spin‑½ fermions (single site, 2×2 plaquette, impurity with non‑Markovian bath) validate DSL’s capture of the quantum‑Zeno crossover and correct impurity self‑energy frequency dependence.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06829": {
+    "title": "Auxiliary-Field Quantum Monte Carlo with Correlated Variational Trial Wave Functions: Symmetry Projection, Benchmarks, and Analysis",
+    "summary": "- Stochastic AFQMC now incorporates correlated trial wave functions and symmetry projection directly in the sampling process.\n- Achieves near‑exact energies: RMS 22 mHa (HEAT), 93 mHa (W4‑MR), and chemical‑accuracy singlet–triplet gaps for TS\n- Convergence depends on walker‑path count, time step, system size, and correlation strength.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.06856": {
+    "title": "Tensor network study of the thermal Hall effect in the kagome antiferromagnet",
+    "summary": "- Calculated finite‑temperature thermal Hall current in the kagome antiferromagnet with out‑of‑plane Dzyaloshinskii‑Moriya interactions using exponential thermal tensor renormalization group.\n- Found distinct behavior in magnetization plateaus: \\(1/3\\) plateau retains edge‑localized Hall current, while \\(1/9\\) plateau shows bulk‑spreading Hall current upon cooling.\n- Identified corresponding specific‑heat scales, offering experimentally testable predictions for thermal Hall effect in plateau regimes.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.07099": {
+    "title": "Triangular lattice critical points from categorical data",
+    "summary": "- Equal‑distance criterion on boundary tensors predicts exact Potts/RSOS critical manifolds on triangular/honeycomb lattices.\n- Three‑condensate extension yields closed‑form predictions for non‑integrable Ising critical lines in the Ashkin‑Teller phase diagram.\n- Criterion applied to kagome lattice reproduces Wu’s critical polynomial and all ferromagnetic Ashkin‑Teller boundaries, confirmed by tensor‑network renormalization.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.07215": {
+    "title": "Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model",
+    "summary": "- Developed symmetry‑aware autoregressive neural network for doped Hubbard model in auxiliary‑field formulation.\n- Achieved charge calculations up to β = 100 on 24,000‑site lattices, reducing training complexity from ~N³.⁹⁵ to ~N¹.⁷³.\n- Identified effective sample size saturation with network parameters at low temperatures as main scaling bottleneck.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.07330": {
+    "title": "Lifshitz shifting in the chirality-resolved phason spectra of a helical valence-bond phase",
+    "summary": "- Lifshitz invariant shifts chirality‑resolved phason momenta proportionally to their phase charge ℓ in a helical valence‑bond phase.\n- Massless phason propagation confirmed for all charges via field theory, stochastic series expansion, and analytic continuation.\n- Operator‑resolved framework yields selection rules for spectroscopies and a quantum‑rotor model fit, applicable to general modulated singlet orders.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.07342": {
+    "title": "Collective excitations in noninteracting and degenerate 1-3D electron gas under isotropic scattering",
+    "summary": "- Self‑consistent Boltzmann solution for noninteracting/degenerate electron gas in any dimension with isotropic scattering.\n- Derived full collective‑excitation spectrum for arbitrary frequency, wavelength, and momentum‑relaxation time.\n- Revealed a sequential transition: Maxwell relaxation → collective modes → quasiparticle regime as frequency increases.",
+    "timestamp": "2026-12-07"
+  },
+  "2612.07541": {
+    "title": "Controlling the interplay between high- and low-energy oscillations in a Hubbard dimer",
+    "summary": "- Fermi‑Hubbard dimer coupled to fermionic baths hosts a decoherence‑free subspace.\n- Relaxation dynamics feature competing high‑ and low‑energy oscillations that settle into a persistent spin limit cycle.\n- The amplitude of the limit‑cycle oscillations is strongly controlled by the asymmetry of the bath couplings.",
+    "timestamp": "2026-12-07"
   }
 }
