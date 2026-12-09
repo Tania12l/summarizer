@@ -1,79 +1,4 @@
 {
-  "2609.09223": {
-    "title": "Hamiltonian fingerprints of a collective mode across the BCS-BEC crossover",
-    "summary": "- Tracks a layer‑odd collective mode in an attractive Hubbard bilayer from weak‑coupling hybridisation to the paired regime.\n- Shows the mode’s Hamiltonian sensitivity shifts from interlayer tunnelling to intralayer hopping, evolving toward a \\(1/U\\) dependence.\n- Uses sign‑free determinant QMC and Gaussian response theory to reveal interaction‑driven softening and a change from density‑to‑pair‑phase character.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09251": {
-    "title": "The energetics of force errors in machine-learned molecular dynamics",
-    "summary": "- Introduces a directional residual‑work coefficient that couples curvature mismatch and residual spatial distribution to predict work from force errors.\n- Validates the coefficient on a 474‑atom Li‑electrolyte interface, achieving < 6 % deviation from measured work across 24 endpoints.\n- Demonstrates that altering the initial velocity direction can reverse force‑work rankings, underscoring motion‑dependent energy transfer.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09287": {
-    "title": "Two-magnon response from light scattering in altermagnets",
-    "summary": "- Altermagnetism shifts the upper edge of the two‑magnon continuum to higher energy at X = (π,by an amount ∝ |δJ₂|, while leaving the zone‑center response unchanged.\n- Quantum magnon–magnon interactions redistribute spectral weight to lower energies, producing a robust high‑energy reconstruction and a pronounced low‑energy two‑peak structure absent in linear spin‑wave theory.\n- At K = (π/2,π/the interacting two‑magnon resonance is doubly degenerate in a conventional antiferromagnet, but finite altermagnetic exchange anisotropy lifts this degeneracy.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09289": {
-    "title": "Finite-Temperature Flat-Band Ferromagnetism in the Kagome Hubbard Model",
-    "summary": "- DMFT shows flat‑band ferromagnetism in the single‑orbital Kagome Hubbard model, matching exact/mean‑field predictions.\n- Identifies a quasi‑ordered phase with a partially filled, spin‑polarized flat band pinned at the Fermi level, yielding persistent local spin fluctuations down to zero temperature.\n- Demonstrates that these anomalous fluctuations arise intrinsically from flat‑band degeneracy, offering a minimal framework for correlated Kagome systems.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09296": {
-    "title": "Distinguishability Transitions from Global Quantum Snapshots",
-    "summary": "- Generic time‑evolved states are locally featureless, yet global computational‑basis snapshots can separate them.\n- Bayesian classifiers distinguish \\(k\\) random states with \\(m\\) shots, exhibiting a phase transition at \\(x=m/\\ln k\\) with a derived critical value \\(x_c\\).\n- The transition persists for low‑depth, noisy, and phase‑random circuits near anti‑concentration.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09305": {
-    "title": "Transient and universal regimes in quantum reaction-transport kinetics",
-    "summary": "- Fluctuations dominate low‑dimensional quantum annihilation ($D<2$), driving the system into a transport‑limited regime ($n\\sim t^{-1/2}$) even for weak loss.\n- At $D=2$ kinetics show logarithmic corrections; above $D_c=2$ mean‑field scaling is recovered, though mean‑field behavior can persist over long crossover times below $D_c$.\n- Fluctuation‑induced effective elastic collisions redistribute momentum faster than losses, enabling a quasi‑stationary thermal state in $D>1$.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09309": {
-    "title": "Implicit size dependence of the valence electron concentration criterion in high-entropy alloys",
-    "summary": "- VEC predicts FCC vs BCC in HEAs but ignores atomic size.\n- Mixing enthalpy is almost size‑blind; size affects only the electron count through the covariance of \\(V^{2/3}\\) and valence.\n- A size‑corrected VEC is just an affine rescaling of VEC and offers no better predictions; VEC already encodes size, failing only for large, electron‑rich elements.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09312": {
-    "title": "Non-Hermitian topology in driven-dissipative systems: correspondence with quantum correlations and a resource for entanglement",
-    "summary": "- Directional amplification ↔ non‑Hermitian topology, now extended to quantum fluctuations.\n- Phase‑preserving amplifiers: correlations grow exponentially with distance, diverging at the topological transition; entanglement stays local.\n- Bosonic Kitaev chain: splits into two halves that are internally fully correlated yet mutually uncorrelated.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09364": {
-    "title": "Phase stability and mechanical response of Ag-interlayered Al/Cu resistance spot-welded joints",
-    "summary": "- Ag interlayer suppresses brittle Al‑Cu IMCs in Al/Cu spot‑welds.\n- CALPHAD/Scheil and EDS/EBSD confirm an FCC Al‑Ag solid solution dominates the fusion zone.\n- Phonon‑based B/G ratios > 75 for Al‑Ag phases versus < 75 for Al‑Cu IMCs, explaining the enhanced ductility.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09375": {
-    "title": "Tuning Charge Density Wave transitions through lattice strain in NbSe3",
-    "summary": "- Tensile strain along or across NbSe3 chains changes lattice parameters, showing exotic Poisson ratios and anisotropic Young’s moduli.\n- Strain shifts both CDW transition temperatures (145 K and 59 K) in a manner tightly linked to lattice distortions.\n- The differing strain responses of the two CDWs suggest band‑curvature modifications underlie the transport changes.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09383": {
-    "title": "Emergent Electronic Bond-Order Wave in a Quasi-One-Dimensional Chain",
-    "summary": "- Bond‑order wave (BOW) emerges in quasi‑1D Ba₉Rh₈O₂₄, with Rh–Rh bond inversion at 180 K.\n- Transition shows heat‑capacity anomaly, dielectric loss suppression, and nonlinear, hysteretic I‑V with memristive switching.\n- Demonstrates bond‑centered electronic order that overcomes 1D fluctuations, linking a dynamic bond liquid to a rigid, reconfigurable BOW.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09741": {
-    "title": "Orbital-selective electronic modes induced by doping and originating from distinct spin excitations: an essential feature of orbital-selective Mott transition",
-    "summary": "- Doping a spin‑1 antiferromagnetic insulator in the Kanamori–Hubbard model generates orbital‑selective electronic modes inside the band gap.\n- Conventional low‑energy spin excitations produce modes in the doped orbital, while inter‑orbital spin excitations produce modes in the undoped orbital, each with momentum‑shifted dispersion.\n- These distinct, orbitally selective modes are identified as a key signature of the orbital‑selective Mott transition.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09781": {
-    "title": "Semi-Dirac States and Quantum Linear Magnetoresistance in Helimagnetic Pnictide MnP",
-    "summary": "- Large, non‑saturating linear magnetoresistance (~800 %) in MnP, especially in the field‑polarized FM2 state.\n- Hall measurements reveal skew‑scattering dominated anomalous Hall at high T and a finite topological Hall in FAN and SCR phases.\n- First‑principles show a semi‑Dirac‑like band at Y forming a tiny Fermi pocket that reaches the quantum‑limit, explaining the LPMR via Abrikosov theory.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.09996": {
-    "title": "SIM-GRAPH: A universal guide to symmetric interactions",
-    "summary": "- Introduces SIM‑GRAPH, a symmetry‑based graph reduction technique that projects interactions onto a symmetric subset, drastically reducing system size.\n- Achieves exponential speedup over exact diagonalization for finite quantum systems with discrete symmetries.\n- Provides two extensions enabling a tunable balance between computational cost and accuracy.",
-    "timestamp": "2026-09-10"
-  },
-  "2609.10062": {
-    "title": "Non-equilibrium dissipative stabilization of s- and d-wave superconductivity",
-    "summary": "- Nonthermal pairing gap appears in BCS superconductors coupled to two baths, one at temperatures above equilibrium \\(T_c\\).\n- The steady state is a generalized Gibbs ensemble with chemical potentials for Bogoliubov quasiparticles, breaking detailed balance.\n- Strong, non‑perturbative stabilization of both \\(s\\)- and \\(d\\)-wave superconductivity, with prospects for cavity‑based experiments.",
-    "timestamp": "2026-09-10"
-  },
   "2609.10614": {
     "title": "Generating is not discovering: a pre-registered physics judge for AI-proposed superconductors, calibrated on six known superconductors and one negative control",
     "summary": "- Created a pre‑registered physics judge that uses DFT+U, Wannier, RPA, gap equations, symmetry classification, and manufacturability to assess AI‑proposed superconductors, calibrated on six known materials.\n- The judge correctly classifies all known superconductors and rejects a ruthenium analogue as non‑superconducting, validating its predictive accuracy.\n- Applied the judge to audit 150 materials and generative model outputs, revealing that many AI‑generated candidates lack the essential physics for superconductivity.",
@@ -5513,5 +5438,80 @@
     "title": "Sequential circuits for topological defect line junctions",
     "summary": "- Built sequential circuits for all Ising‑category defect junctions on a qubit chain.\n- Circuits encode junction handedness and resolution, directly revealing F‑symbols.\n- Dynamic correlation functions detect handedness/resolution, enabling experimental probing on quantum devices without integrability or ground‑state constraints.",
     "timestamp": "2026-12-08"
+  },
+  "2612.11853": {
+    "title": "Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals",
+    "summary": "- SGCNN embeds bulk crystal into slab graph to preserve coordination and correct broken periodicity, improving surface energy predictions.\n- Achieves 6 meV Å⁻² MAE (12 % better than CGCNN) on ~18 k surfaces, enabling DFT‑level accuracy for Wulff morphologies.\n- Extrapolates to complex surfaces, recovering 11/18 experimental facets for 10/12 intermetallics and providing a valuable dataset.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11882": {
+    "title": "Thermal drag from emergent gauge fields in topological Mott insulators",
+    "summary": "- Surface spinons in 3D topological Mott insulators couple to bulk U(gauge fluctuations, altering thermal transport.\n- Gaussian‑level linear‑response theory predicts a nonmonotonic temperature dependence of thermal‑drag resistivity between opposite surfaces.\n- This temperature profile offers a potential signature of spinon fractionalization, distinguishing the phase from weakly interacting topological insulators.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11901": {
+    "title": "Cascade of topological Mott phases in quasiperiodic Hubbard chains",
+    "summary": "- Nested hierarchy of topological (P = ½) and nontopological (P = Mott insulators plus correlated Anderson phases in the half‑filled Aubry–André–Hubbard chain.\n- Large‑V, large‑U regime: Mott phases separated by a correlated Anderson region; as V,U decrease the region narrows, yielding a direct topological transition.\n- Bosonization shows Mott phases survive to infinitesimal U, with a dense cascade of topological transitions approaching the Aubry–André critical point.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11919": {
+    "title": "Flocking and non-reciprocity from the semiclassical limit of monitored quantum systems",
+    "summary": "- Shows flocking, alignment, and non‑reciprocal interactions emerge from unitary evolution plus weak measurements and feedback in quantum systems.\n- Uses Schwinger‑Keldysh formalism to map the semiclassical limit to classical trajectories with stochastic noise and self‑propulsion via quasi‑local feedback.\n- Derives Vicsek, XY, and velocity‑alignment models, and demonstrates finite‑range detectors generate multiplicative noise leading to geometric Brownian motion with heavy‑tailed momentum statistics.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11921": {
+    "title": "$\\mathbb{Z}_2$ Wigner crystal",
+    "summary": "- Wigner crystallization can preserve time‑reversal symmetry, producing a topological crystalline phase with a nontrivial $\\mathbb{Z}_2$ invariant.\n- A spinful $\\lambda$‑jellium model demonstrates that tuning the parent‑band quantum geometry drives transitions between distinct topological crystalline phases.\n- Holstein electron‑phonon coupling suppresses short‑range interactions, stabilizing a non‑magnetic topological crystal that competes with ferromagnetic and antiferromagnetic orders, with specific screening conditions identified.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11951": {
+    "title": "Bosonization, Quantum Geometry, and Nonreciprocal Plasmons in Inversion- and Time-Reversal-Breaking One-Dimensional Metals",
+    "summary": "- 1D metals that break both inversion and time‑reversal symmetry support plasmons with nonreciprocal dispersion and direction‑dependent damping.\n- Bosonizing a partially filled multi‑band 1D band shows that chiral currents obey a Kac–Moody algebra with a quantum‑metric–dependent Schwinger term, and that exchange splits intra‑",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11954": {
+    "title": "Theory of the Electronic Structure of Proximitized Bilayer Graphene Quantum Dots: Continuum and Atomistic Approaches",
+    "summary": "- Quantitatively matched continuum and tight‑binding predictions for gate‑defined bilayer graphene quantum dots proximitized by a thin semiconductor.\n- Derived bound states analytically (infinite‑mass boundary) and confirmed with lattice simulations over varied sizes, fields, and spin‑orbit couplings.\n- Computed valley g‑factors, revealing tunable level crossings, degeneracies, and ground‑state quantum numbers via spin‑orbit, interlayer potential, and magnetic field.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11955": {
+    "title": "Highly Controllable Spin Qubits in Proximitized Bilayer Graphene Quantum Dots",
+    "summary": "- Spin–orbit anticrossings in proximitized bilayer‑graphene quantum dots create a tunable spin‑clock qubit.\n- Perpendicular electric fields and twist‑angle control enable fast Rabi oscillations via inter‑layer voltage pulses.\n- Theoretical results position BLG QDs as robust, electrically manipulable qubits for sensing and computing.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11975": {
+    "title": "Entanglement evolution from bosonic crosscap states",
+    "summary": "- Introduces bosonic crosscap states as highly entangled Gaussian squeezed states with long‑range antipodal correlations in a massive harmonic chain.\n- Builds an antipodal quasiparticle picture that reproduces entanglement entropy, mutual information, and logarithmic negativity dynamics, matching exact covariance‑matrix results.\n- Finds geometry‑dependent evolution: antipodal interval correlations decrease initially, nearby intervals lag, and all measures oscillate around analytically derived time‑averaged values.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11979": {
+    "title": "Anisotropy of upper critical field and conductivity in basal plane of twinned FeSe single crystals",
+    "summary": "- Strong tetragonal in‑plane anisotropy of Hc₂ in twinned FeSe near T_c, showing sharp cusps.\n- Ginzburg‑Landau analysis shows anisotropic order parameter or electronic dispersion cannot explain the magnitude or shape of Hc₂(φ).\n- Spatial inhomogeneity (domain‑dependent properties) provides a consistent explanation for the observed Hc₂(φ) behavior.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.11998": {
+    "title": "Critical States with Chiral Entanglement Spectra from Local Constraints",
+    "summary": "- Protocol constructs critical PEPS with chiral entanglement spectra using local \\(\\mathbb{Z}_N\\) charge conservation and annihilation constraints, producing a virtual fermion‑like operator at boundaries.\n- The resulting parent Hamiltonian is gapless on long tori and the state is self‑dual under a Kramers‑Wannier–type duality exchanging charge and boundary twists.\n- On the honeycomb lattice, \\(N=2\\) yields Ising topological order; \\(N=3\\) gives two critical phases with opposite chirality, one containing",
+    "timestamp": "2026-12-09"
+  },
+  "2612.12314": {
+    "title": "Electric-field control of the Dirac spin liquid in spin-orbit-coupled triangular magnets",
+    "summary": "- Dirac spin liquid on triangular Yb magnets is unstable to vector spin‑chirality, which becomes an electric dipole via strong spin‑orbit coupling.\n- An electric field couples linearly to this dipole, gaps spinons, and orders spins into a 120° pattern whose handedness follows the field.\n- Predicts dielectric, microwave, and pyroelectric signatures in KYbSe₂/NaYbSe₂ to calibrate the coupling and measure the instability’s scaling dimension.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.12384": {
+    "title": "Realization and Investigation of Kagome spin ice state in the frustrated intermetallic compound HoAgGe",
+    "summary": "- HoAgGe is confirmed as a solid‑state kagome spin‑ice via single‑crystal neutron scattering.\n- Its temperature evolution shows short‑range ice correlations → 3D XY transition with TRS breaking → fully ordered ground state.\n- The material reveals hidden symmetries and provides a new platform for probing magnetic transitions and excitations in frustrated magnets.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.12554": {
+    "title": "Microscopic origin of third-neighbor-dominated magnetoelectric coupling in CoI$_2$",
+    "summary": "- Out‑of‑plane polarization in CoI₂ is dominated by third‑neighbor magnetoelectric coupling, beyond the conventional KNB mechanism.\n- Trigonal crystal field suppresses nearest‑neighbor terms through orbital cancellation, as shown by polarization operators from a multiorbital Hubbard model.\n- The stronger third‑neighbor coupling originates from ligand spin‑orbit coupling and p–d energy separation, not from hopping integrals.",
+    "timestamp": "2026-12-09"
+  },
+  "2612.12590": {
+    "title": "Energetics of Kondo screening meltdown in topological and trivial Kondo insulators",
+    "summary": "- Surface layers of both sTKI and trivial KI melt first under ultrafast laser pulses in the low‑carrier‑frequency regime.\n- Kondo screening collapse is controlled by per‑layer deposited energy, not peak field or fluence; melting begins when absorbed energy ≈ 17 E_Hyb.\n- The auxiliary‑boson mean‑field slab model predicts melted vs intact Kondo screening with 81 % accuracy for ω ≤ 5 t_c/ħ.",
+    "timestamp": "2026-12-09"
   }
 }
