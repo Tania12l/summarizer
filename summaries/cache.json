@@ -1,89 +1,4 @@
 {
-  "2609.10614": {
-    "title": "Generating is not discovering: a pre-registered physics judge for AI-proposed superconductors, calibrated on six known superconductors and one negative control",
-    "summary": "- Created a pre‑registered physics judge that uses DFT+U, Wannier, RPA, gap equations, symmetry classification, and manufacturability to assess AI‑proposed superconductors, calibrated on six known materials.\n- The judge correctly classifies all known superconductors and rejects a ruthenium analogue as non‑superconducting, validating its predictive accuracy.\n- Applied the judge to audit 150 materials and generative model outputs, revealing that many AI‑generated candidates lack the essential physics for superconductivity.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10678": {
-    "title": "Geometric Ginzburg-Landau theory of charge ordering and commensurability",
-    "summary": "- Quantum geometry drives CDW formation and commensurability, yielding a new Ginzburg‑Landau theory.\n- Provides a criterion linking electron‑phonon coupling to the CDW wavevector, fixing discrepancies in transition‑metal dichalcogenides.\n- Extends to other phonon‑mediated phases (e.g., superconductivity), offering a tool to study quantum‑geometry effects in phase transitions.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10682": {
-    "title": "Lattice 2-group symmetries: operators, defects, and gauging",
-    "summary": "- Constructed lattice realizations of finite 2‑group symmetries in 2+1d quantum systems, distinguishing split (trivial Postnikov) and central (trivial action) cases.\n- Built symmetry operators on the full Hilbert space: onsite for split 2‑groups, non‑onsite for central 2‑groups (made onsite with ancillae).\n- Analyzed how the Postnikov class and group action affect operator transformations, defects, dual fusion 2‑category, and proposed solvable symmetric Hamiltonians exhibiting spontaneous 2‑group symmetry breaking.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10687": {
-    "title": "Quantum interference between vortex- and impurity-bound states boosts thermoelectricity",
-    "summary": "- Overlap of particle‑hole asymmetric bound states near defects boosts local thermoelectric response.\n- Vortex‑state interference extends the Seebeck effect beyond core regions; impurity effects depend on separation in both s‑ and d‑wave gaps.\n- Spatial tuning of defect‑induced quasiparticle states offers a way to control thermoelectricity in inhomogeneous superconductors.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10691": {
-    "title": "Dissipative quantum mechanics of Andreev bound states",
-    "summary": "- Microscopic model of ac Josephson effect using dissipative dynamics of Andreev bound states.\n- Accounts for Landau‑Zener tunneling and quasiparticle escape in highly transparent, subgap‑biased junctions.\n- Reveals sub‑Ohmic, phase‑dependent dissipation in the low‑bias current‑phase relation for arbitrary transmissions.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10708": {
-    "title": "A Unified Theory of Collective Magnon and Orbiton Excitations in Altermagnets",
-    "summary": "- Unified Kugel'-Khomskii model on a decorated square lattice captures both inequivalent non‑magnetic environments and correlation‑driven orbital ordering in altermagnets.\n- Self‑consistent spin‑wave/orbiton mean‑field analysis reveals unhybridized, interdependent magnon and orbiton modes with characteristic chiral splitting.\n- The splitting originates from (i) lattice‑dependent inequivalence of non‑magnetic sites and (ii) orbital‑order‑induced exchange anisotropy, unifying the two microscopic mechanisms.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10720": {
-    "title": "Moir\\'e Topology in Twisted Structures with Noncollinear Spin-Orbit Coupling",
-    "summary": "- Proposes topological moiré minibands from noncollinear SOC in centrosymmetric bilayers, eliminating the need for valley contrast or hexagonal symmetry.\n- Demonstrates the concept in tetragonal HgI₂, where a Lieb‑like moiré potential produces flat topological bands.\n- Employs a physics‑informed ML surrogate to identify stronger SOC; replacing Hg with Pb yields narrower, isolated PbI₂ minibands that support correlated magnetism and tunable QSH/Chern phases.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10731": {
-    "title": "Consensus in Effective Model Inference for Disordered Ising Systems",
-    "summary": "- Consensus quantifies agreement among independently trained models on disordered Ising data; its width reflects reproducibility.\n- The consensus variance separates into a finite‑sampling term (∝ 1/Fisher information) and a quenched‑disorder term; both reach minima near the pseudocritical temperature, sharpening with disorder.\n- The two minima arise from distinct mechanisms: the sampling term inherits the critical Fisher‑information peak, while the disorder term’s critical minimum appears only at fourth order in disorder strength via covariance of linear and cubic responses.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10777": {
-    "title": "Thermal Stability of Encapsulated Molecular Structures with Extended OH-Hydrogen-Bond Chains",
-    "summary": "- Coarse‑grained simulations show phenol, 4‑phenylphenol, paracetamol, and 4‑hydroxybenzanilide form stable OH···OH chains on h‑BN.\n- h‑BN encapsulation raises chain dissociation temperatures from ~190–400 K to ~470–1140 K, greatly enhancing thermal stability.\n- Encapsulated chains, especially paracetamol and 4‑hydroxybenzanilide, are promising for high‑temperature anhydrous proton‑exchange membranes.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10799": {
-    "title": "On the physical origins of switching diversity in Cu-embedded SiO$_x$ memristive devices",
-    "summary": "- Cu‑embedded sub‑stoichiometric SiOₓ memristors exhibit two distinct switching modes: interface‑type (capacitive/gradual) and filamentary‑type (abrupt/resistive).\n- Switching is driven by mobile O‑vacancies and immobile Cu‑related defects, which jointly shape interfacial versus bulk transport.\n- A 1‑D cloud‑in‑a‑cell model with vacancy drift‑diffusion, Schottky injection, and Poole‑Frenkel conduction reproduces both modes and shows how voltage stress, sweep rate, and oxide thickness re",
-    "timestamp": "2026-09-11"
-  },
-  "2609.10926": {
-    "title": "Competing Interlayer Loop Currents and Superconductivity in the Bilayer $t$-$J_\\perp$-$V$ Model",
-    "summary": "- J⊥ drives both out‑of‑plane s‑wave superconductivity and a z‑axis bond‑order phase that produces loop currents breaking time‑reversal symmetry.\n- Competition between loop‑current order and superconductivity yields a dome‑shaped Tc, peaking near the z‑BOP quantum critical point.\n- Resulting phase diagram: pure loop‑current, low‑doping coexistence, pure superconducting at higher doping, and a correlated metallic state.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.11238": {
-    "title": "Optically induced metallic state with persistent monoclinic symmetry in NdNiO$_3$",
-    "summary": "- Metallic reflectivity appears at lower fluence than symmetry change.\n- A monoclinic metal forms, combining metallicity with insulating‑phase symmetry.\n- Higher fluence restores orthorhombic symmetry, revealing electronic–structural decoupling.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.11405": {
-    "title": "Instabilities in self-consistent diagrammatic approaches and how to cure them",
-    "summary": "- Self‑consistent diagrammatic schemes can converge to unphysical fixed points at intermediate‑to‑strong interactions.\n- The problem stems from unstable eigenvalues of the iteration Jacobian, not from the diagrammatic theory itself.\n- Inverting the unstable eigendirections of the Jacobian restores convergence to the physical fixed point across all parameter ranges.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.11466": {
-    "title": "Topological band structure of excitons in octochlore KTb$_{3}$F$_{10}$: an analog of the Luttinger Semimetal",
-    "summary": "- Dispersive crystal‑field excitons in KTb₃F₁₀ show pinch‑point scattering from long‑range dipolar interactions.\n- Truncating dipoles to finite shells yields a three‑band quadratic band touching protected by cubic symmetry, analogous to a Luttinger semimetal.\n- The work offers a long‑wavelength model linking magnetic exciton band topology to pinch‑point features in neutron scattering.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.11591": {
-    "title": "Robust Spin-1 Haldane Topology under Itinerant Doping",
-    "summary": "- Doped spin‑1 Haldane SPT retains string order, spin gap, and Haldane entanglement over a broad doping range.\n- The low‑energy theory is a metallic C1S0 phase: one gapless charge mode with a gapped spin sector.\n- At high doping a reentrant ferromagnetic phase appears, with FM boundaries governed by spin–charge factorization (weak Hund) and rung‑triplet binding (strong Hund).",
-    "timestamp": "2026-09-11"
-  },
-  "2609.11675": {
-    "title": "Certified reduced-basis emulation of conformal field theories on the fuzzy sphere",
-    "summary": "- Combines exact diagonalization with a certified reduced‑basis emulator, cutting the search for critical couplings on the fuzzy sphere by ~100×.\n- Reproduces published ground‑state energies and conformal data for the Ising and O(Wilson–Fisher models, including derivative‑defined observables.\n- Locates the O(critical coupling to within 5 % of DMRG results and maps the critical line, identifying where bootstrap dimensions agree best.",
-    "timestamp": "2026-09-11"
-  },
-  "2609.11678": {
-    "title": "Acoustic Wave-Function Imaging of Sublattice Physics in a Kagome Lattice",
-    "summary": "- Acoustic kagome lattice imaged real‑space wave functions (amplitude & phase) across the full band structure.\n- Revealed momentum‑dependent sublattice localization of Dirac cone, flat band, and van Hove singularities.\n- Experimental results match tight‑binding predictions, providing first direct sublattice‑resolved band structure observation.",
-    "timestamp": "2026-09-11"
-  },
   "2609.11927": {
     "title": "Effective Ionic Valence and Local Magnetic Moment in Kagome Superconductors",
     "summary": "- V and Ti ions are 2+ valence, yielding comparable itinerant carrier densities.\n- Quantum‑fluctuating local moments, hidden by frustration, are revealed by Sn doping and μSR/magnetic‑susceptibility.\n- Results shift the paradigm from itinerant‑only to strong‑correlation models incorporating local ionic spins.",
@@ -5513,5 +5428,85 @@
     "title": "Energetics of Kondo screening meltdown in topological and trivial Kondo insulators",
     "summary": "- Surface layers of both sTKI and trivial KI melt first under ultrafast laser pulses in the low‑carrier‑frequency regime.\n- Kondo screening collapse is controlled by per‑layer deposited energy, not peak field or fluence; melting begins when absorbed energy ≈ 17 E_Hyb.\n- The auxiliary‑boson mean‑field slab model predicts melted vs intact Kondo screening with 81 % accuracy for ω ≤ 5 t_c/ħ.",
     "timestamp": "2026-12-09"
+  },
+  "2612.13704": {
+    "title": "Distinguishability Geometry of Phase Transitions: A Structural Theory from First Principles",
+    "summary": "- DG defines phases as connected components of an accessibility structure, removing the need for a pre‑chosen order parameter.\n- The Landau order parameter arises from the automorphism group of DG, and conventional Landau theory is recovered in the macroscopic, observer‑independent limit.\n- The framework predicts apparatus‑dependent transition temperatures and finite‑size scaling, confirmed by paraffin experiments showing identical crystallization times but distinct boundary temperatures across sensors.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13780": {
+    "title": "A critical size for heteroclinic switching in active nematics",
+    "summary": "- Heteroclinic cycle between two orthogonal aligned states drives the transition from first instability to chaos.\n- Exact, parameter‑free theory predicts loss of cycle stability, period divergence, and noise‑induced logarithmic switching, confirmed by simulations.\n- Cycle exists only in domains <15–87 correlation lengths; larger domains support shear bands and lead to period‑doubling chaos.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13789": {
+    "title": "Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion",
+    "summary": "- Combined DFT and interpretable symbolic regression to screen single‑atom MXene catalysts for methane‑to‑methanol conversion.\n- Identified Co@Mo₂CS₂, Co@V₂CS₂, Fe@V₂CS₂ as promising; Co@V₂CS₂ shows the lowest C–H activation barrier (40 eV).\n- Developed compact, physically interpretable descriptors via SISSO that predict reaction energetics without explicit methane adsorption calculations.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13823": {
+    "title": "Microscopic Origin of Loop Currents in the Kagome Hubbard Model",
+    "summary": "- Short‑range antiferromagnetic spin fluctuations generate both charge density wave and loop‑current order.\n- Loop currents emerge as a descendant of charge order, remaining robust against long‑range Coulomb, doping, and electron‑phonon coupling.\n- The study links time‑reversal symmetry breaking and charge order to a common electronic mechanism in kagome metals.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13830": {
+    "title": "Eighty years of computing and billions of years of evolution: time is information",
+    "summary": "- Functional information depends only on the count of sequential elementary steps, independent of substrate.\n- Time measured in steps equates to information; biological evolution (~10^9 yr) and digital evolution (~80 yr) involve ~3×10^18 steps.\n- Complexity doubles every ~3×10^17 steps; further gains will plateau as parallelism expands.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13837": {
+    "title": "A panorama of the fractional quantum Hall effect through the lens of bootstrap",
+    "summary": "- Continuous bootstrap sweeps filling fraction ν across the LLL, yielding analytic μ(ν) via convex duality.\n- Resolves compressibility features: negative compressibility between incompressible states, smooth gapless behavior at ν = ½, and incompressible steps at ν = 1/3 and 2/\n- Matches monolayer graphene μ(ν) data within 5 meV without adjustable parameters.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13844": {
+    "title": "Observation of superlubric sliding ferroelectricity",
+    "summary": "- Superlubric sliding ferroelectricity observed in MoS₂/hBN/MoS₂, retaining ~25 % of bilayer MoS₂ polarization at room temperature.\n- Stacking‑energy barrier and switching energy drop by ~10×, enabling ferroelectric‑field‑effect‑transistor memory operation.\n- 180",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13861": {
+    "title": "Continuous Thermal Evolution from Reweighted Minimally Entangled Typical Thermal States",
+    "summary": "- Combines METTS sampling with MBAR to obtain continuous‑temperature thermal observables from a coarse grid.\n- Provides direct access to free energies and entropies while retaining minimal entanglement scaling.\n- Validated against solvable models, exact diagonalization, QMC, and applied to the $J_1$–$J_2$ Heisenberg model on a triangular lattice.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13881": {
+    "title": "Exchange dictates the phase diagram of twisted bilayer MoTe2",
+    "summary": "- Exchange‑driven bond fluctuations from dual‑gated Coulomb repulsion generate a moiré Kekulé order and topological superconductivity (chiral p‑ and f‑wave) near fractional IQAH states.\n- At 2/3 hole filling, Hartree‑Fock yields a commensurate Kekulé‑Y anomalous Hall crystal, explaining the reentrant Hall response.\n- Conventional RPA misses these bond fluctuations; functional RG captures the common microscopic origin of density‑wave and superconducting instabilities.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.13895": {
+    "title": "Tunnelling two-level systems in glasses arise locally without spatial geometry",
+    "summary": "- TLS originate from local few‑particle hops in soft cages, not from long‑range spatial geometry.\n- Removing spatial geometry eliminates dipolar fields yet preserves TLS and acoustic scattering; defect density is set by preparation.\n- Low‑loss amorphous materials can be engineered by controlling preparation rather than relying on spatial elasticity.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.14115": {
+    "title": "Inverse Faraday and inverse Cotton-Mouton effects in nonrelativistic magnets: Spin and orbital responses with spin point group analysis",
+    "summary": "- Developed a second‑order response theory for inverse Faraday/Cotton‑Mouton effects that includes spin, atomic orbital, and itinerant orbital contributions.\n- Used spin‑point‑group symmetry to derive selection rules, showing that allowed spin and orbital",
+    "timestamp": "2026-12-10"
+  },
+  "2612.14459": {
+    "title": "Electron correlation effects on the intrinsic anomalous Hall and Nernst effect",
+    "summary": "- Green’s‑function + DMFT framework for intrinsic AHC/ANC, including finite‑temperature orbital‑magnetization correction.\n- Applied to Haldane‑Hubbard model; confirms method in non‑interacting limit and explores correlated regimes.\n- Conventional Mott relation for AHC derivative fails, while generalized ANC–spectral Hall relation remains valid.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.14666": {
+    "title": "Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice",
+    "summary": "- 2D SSH dimerization of a square‑lattice altermagnet produces topological altermagnons with chirality‑split bands.\n- Diagonal edges and corners become chirality‑selective, whereas axial edges must host both chiralities by symmetry.\n- Conventional invariants (e.g., second Stiefel–Whitney) miss this phase; chirality‑resolved invariants are required for diagnosis.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.14668": {
+    "title": "Phase-inversion Duality in the Percolating Metal-Insulator Transition of a Correlated Oxide",
+    "summary": "- VO₂ thin films display coexistence of metallic and insulating phases, with metallic fraction rising continuously across a hysteretic transition.\n- Conductivity versus phase‑fraction plots reveal Keller‑Dykhne‑Mendelson phase‑inversion symmetry and Efros‑Shklovskii‑Straley scaling, confirming 2D percolation duality.\n- Correlated square‑lattice resistor‑network simulations reproduce the hysteresis, linking spinodal nucleation to percolative conduction in neuromorphic Mott devices.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.14797": {
+    "title": "Tunable Electron-Hole Asymmetry in a Bilayer Moir\\'e Wigner Crystal",
+    "summary": "- Bilayer moiré Wigner crystal at 2/3 filling exhibits tunable electron‑hole asymmetry via interlayer tunneling.\n- Weak tunneling produces a layer‑polarized crystal where holes form Bethe‑lattice strings, reversing single‑layer asymmetry; strong tunneling restores coherence and single‑layer asymmetry, erasing quasiparticle weight.\n- Neural‑network variational Monte Carlo maps layer‑polarized, layer‑coherent Wigner crystals, and a Fermi liquid, and predicts scanning‑probe signatures of local charge fluctuations.",
+    "timestamp": "2026-12-10"
+  },
+  "2612.15028": {
+    "title": "Orbital localization dependence in full-cell dynamical mean-field theory of an infinite-layer nickelate",
+    "summary": "- Full‑cell DMFT with all orbitals reduces Ni 3dₓ²₋ᵧ² mass‑enhancement variation to 4–11% across localization schemes.",
+    "timestamp": "2026-12-10"
   }
 }
