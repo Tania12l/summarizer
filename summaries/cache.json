@@ -1,49 +1,4 @@
 {
-  "2609.11927": {
-    "title": "Effective Ionic Valence and Local Magnetic Moment in Kagome Superconductors",
-    "summary": "- V and Ti ions are 2+ valence, yielding comparable itinerant carrier densities.\n- Quantum‑fluctuating local moments, hidden by frustration, are revealed by Sn doping and μSR/magnetic‑susceptibility.\n- Results shift the paradigm from itinerant‑only to strong‑correlation models incorporating local ionic spins.",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11881": {
-    "title": "Low temperature thermodynamics of $S_{\\mathrm{eff}}=1/2$ triangular lattice quantum spin liquid candidate TlYbS$_2$",
-    "summary": "- TlYbS₂ crystallizes in a clean trigonal R‑3m structure with well‑separated Yb³⁺ triangular layers and no site disorder.\n- A weak zero‑field anomaly at ~530 mK and a magnetic specific heat Cₘ∝T¹·⁸ below 300 mK point to a low‑temperature ordered or QSL state distinct from Tl",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11862": {
-    "title": "High-Temperature ferromagnetism from site-selective filling in (Fe,Ni)$_{6-δ}$GeTe$_2$",
-    "summary": "- High‑Tc (478 K) ferromagnetism in Fe₅NiGeTe₂ originates from Fe₆GeTe₂ nano‑precipitates stabilized by strain.\n- Interior Fe atoms carry localized moments; outer Fe atoms adjacent to Te layers provide spin‑polarized itinerant carriers across the vdW gap.\n- Ni substitution incurs high energy cost, driving spontaneous precipitation of the “clean” Fe₆GeTe₂ phase and enhancing Curie temperature.",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11858": {
-    "title": "Sub-cycle doublon-holon dynamics in one-dimensional Mott insulators revealed by two-color high-harmonic spectroscopy",
-    "summary": "- Measured high‑harmonic chirp in a 1D Mott insulator, revealing sub‑optical‑cycle doublon‑holon dynamics.\n- Positive chirp for above‑gap harmonics indicates dominance of doublon‑holon recombination.\n- Harmonic‑order dependent dephasing reflects different doublon‑holon excursion distances.",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11816": {
-    "title": "Piezomagnetism in a model cubic noncollinear altermagnet",
-    "summary": "- MnTe₂ shows a strong piezomagnetic effect: shear strain ∝ magnetic field and strain‑induced ferromagnetic moment.\n- Dilatometry and NMR confirm both direct and inverse piezomagnetism, agreeing with symmetry analysis and first‑principles calculations.\n- Positions MnTe₂ as a model altermagnet and demonstrates NMR’s utility for probing piezomagnetism, opening strain‑field control routes for spintronics.",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11811": {
-    "title": "Block entropy area based non-local fermionic mode optimization with gradient disentanglers",
-    "summary": "- Block‑entropy‑area gradient disentangler optimizes fermionic modes in MPS.\n- Time‑dependent variational principle with projector splitting minimizes entanglement, yielding a low‑rank ground‑state algorithm.\n- Tested on 2D fermion lattices and Fe₄S₄ cluster, outperforming earlier nearest‑neighbor rotation/reordering schemes.",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11810": {
-    "title": "Interacting Tomonaga-Lüttinger liquid with impurity for interaction constant $K = 1/2$: Thermopower investigation, entropy variation and heat capacity densities associated with thermoelectric particle transport",
-    "summary": "- Exact thermopower for a K = ½ Tomonaga‑Luttinger liquid with a localized impurity; linear Seebeck coefficient follows a Mott‑like relation governed by the transmission energy dependence.\n- Kelvin formula connects thermopower to entropy per particle, yielding Mott‑like entropy density variation and heat‑capacity density of charge carriers at low temperatures.\n- Findings applied to a fractional quantum Hall point contact and a one‑channel conductor coupled to an Ohmic environment, illustrating the link between thermoelectric transport and thermodynamics in 1D interacting systems.",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11792": {
-    "title": "Learning Quantum Matter through Attention in Complex Space",
-    "summary": "- Introduced Complex Psiformer, a neural wavefunction ansatz using complex hidden features and Hermitian‑magnitude attention for electrons in magnetic moiré systems.\n- Achieved lower variational energies than Real Psiformer and neural Hartree–Fock, with ~5 meV/electron advantage in a 25‑cell system.\n- Captured richer flux‑dependent density correlations and gauge‑invariant current patterns, outperforming real‑valued models against configuration‑interaction benchmarks.",
-    "timestamp": "2026-09-12"
-  },
-  "2609.11745": {
-    "title": "Unraveling the Kagome Antiferromagnetic $3J$ Model and Its Materials: An Integrated Approach",
-    "summary": "- Discovered an intermediate QSL phase between two magnetically ordered phases in the kagome 3J Heisenberg model via DMRG and NQS.\n- Demonstrated that this QSL differs from the isotropic kagome spin‑liquid ground state.\n- Calculated specific‑heat signatures (XTRG/tanTRG) showing a shoulder in ordered phases that disappears in the QSL, matching experiments.",
-    "timestamp": "2026-09-12"
-  },
   "2609.11984": {
     "title": "Diagonal Pair Coulomb Density Matrix on a Sphere: a numerical study",
     "summary": "- Tabulated diagonal $n$th powers ($n\\le5$) of the primitive pair‑Coulomb density matrix on a sphere.\n- Examined contact behavior as $n$ increases, revealing quantum effects absent classically.\n- Found that quantum statistics obviates the need for artificial regularization (e.g., hard core) required in classical Coulomb systems.",
@@ -5508,5 +5463,80 @@
     "title": "Orbital localization dependence in full-cell dynamical mean-field theory of an infinite-layer nickelate",
     "summary": "- Full‑cell DMFT with all orbitals reduces Ni 3dₓ²₋ᵧ² mass‑enhancement variation to 4–11% across localization schemes.",
     "timestamp": "2026-12-10"
+  },
+  "2612.15612": {
+    "title": "Time-Dependent Bipolar Scaling of the Layered Sleipner CO$_2$ Plume",
+    "summary": "- Derived Hyper–Barenblatt similarity solutions linking mobile‑volume source \\(V_I(s)\\propto s^\\alpha\\) to radial support growth \\(\\sim s^{[1+\\alpha(1-q)]/[2(2-q)]}\\).\n- Demonstrated source‑fed plume profiles differ from conserved‑volume Barenblatt, with asymptotic bipolar exponent \\([1+\\alpha(1-q)]/(3-2q)\\).\n- Applied the theory to Sleipner CO₂ layers with time‑dependent diffusivity, showing an exponential transport‑relaxation law best fits the data and underscoring the need to separately constrain",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15613": {
+    "title": "Exchange-tunable nonreciprocal surface acoustic waves in synthetic antiferromagnets",
+    "summary": "- Nonreciprocal surface acoustic waves detected in CoFeB/Ru/CoFeB synthetic antiferromagnets.\n- Direction‑dependent resonance field and linewidth arise from interlayer dipolar and exchange coupling.\n- Increasing Ru spacer thickness (exchange coupling) amplifies SAW nonreciprocity, enabling tunability.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15635": {
+    "title": "Isospin-polarized Josephson junctions in bilayer graphene",
+    "summary": "- Interaction‑driven π‑junction in bilayer graphene with spatially modulated superconducting pairing.\n- Josephson interferometry reveals spontaneous time‑reversal symmetry breaking and valley‑degenerate states.\n- Offers a clean, tunable platform for topological Josephson junctions bridging superconductor‑semiconductor and superconductor‑ferromagnet physics.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15644": {
+    "title": "Hexagonal Ground States of Spin-1/2 XXZ Pyrochlore Antiferromagnets: Implications for Cerium-based Dipolar-Octupolar Pyrochlores",
+    "summary": "- Symmetry‑broken valence‑bond crystal of resonating hexagons in spin‑½ pyrochlore antiferromagnet.\n- Hexagon phase survives the full XXZ line (Heisenberg → XX), relevant to Ce₂Zr₂O₇ dipolar‑octupolar pyrochlores.\n- Short‑range two‑spin correlations and diffuse neutron scattering mimic quantum spin ice, but with a finite excitation gap matching Ce₂Zr₂O₇ heat‑capacity data.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15645": {
+    "title": "Chiral Spin Textures on a Triangular Lattice: Application to Valley-Polarized Wigner Crystals",
+    "summary": "- Ring exchange in valley‑polarized Wigner crystals on a triangular lattice generates a chiral spin Hamiltonian.\n- Classical analysis uncovers a cascade of skyrmion crystal phases with distinct magnetic‑susceptibility signatures.\n- Spin‑wave theory lifts degeneracies and provides thermodynamic fingerprints for experiments in rhombohedral graphene.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15673": {
+    "title": "A semiclassical and geometric picture for the orbital susceptibility of interacting electrons from many-body theory",
+    "summary": "- Derived orbital magnetic susceptibility for interacting electrons from the Luttinger–Ward functional in a gauge‑invariant way.\n- Susceptibility splits into a band‑renormalization term and a field‑induced self‑energy term; the latter vanishes for a single‑band, spin‑independent self‑energy, extending the Fukuyama–McClure formula.\n- For a frequency‑independent self‑energy and isolated bands, the band part equals a semiclassical momentum‑space fluid response plus Landau–Peierls diamagnetism, determined by Berry curvature, quantum metric, and orbital moments.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15694": {
+    "title": "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors",
+    "summary": "- Charge disorder pins Néel domain walls into a glass; holes bind to walls, producing flat‑DOS two‑level systems.\n- At ~1/3 linear filling walls become favorable; excess holes become itinerant, violating Luttinger theorem and generating a pseudogap.\n- Glassy TLS dynamics yield linear‑T heat capacity and resistivity, accounting for strange metallicity.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15719": {
+    "title": "Compact high-Q Terahertz Resonators: HTSC versus BCS Reflectors",
+    "summary": "- YBCO monolithic Fabry‑Perot resonator achieves Q ≈ 150–300 and linewidth 043 cm⁻¹ at 5 K.\n- 30 nm YBCO films on 45 mm sapphire provide substrate‑defined mirrors, enabling 5–55 cm⁻¹ (15–65 THz) operation from 5–300 K.\n- Compared to MoRe BCS resonator, YBCO yields higher Q and transmittance near 87 THz, whereas MoRe excels at lower frequencies.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15749": {
+    "title": "Pairing from dynamical screening in a single-flavor metal with Berry curvature",
+    "summary": "- Dynamical Coulomb screening in a 2D single‑flavor metal with Berry curvature enables pairing in \\(L=1,3,5\\) channels, not just the static‑screening \\(L=-1\\) case.\n- The superconducting gap oscillates in frequency, reflecting competition between retarded attraction and instantaneous repulsion.\n- These effects must be considered for quarter‑metal superconductivity in rhombohedral multilayer graphene, where multiple pairing channels compete.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.16108": {
+    "title": "Localized states in degenerate single- and many-body subspaces via constrained $\\ell_1$ minimization",
+    "summary": "- Constrained ℓ₁ minimization over degenerate subspaces, solved by IRLS, extracts maximally localized eigenstates (CLS).\n- Applied to single‑particle sawtooth flat band (three‑site CLS) and nearly flat Hofstadter subband (Gaussian coherent states).\n- Extended to interacting many‑body manifolds via density‑ℓ₁ minim",
+    "timestamp": "2026-12-11"
+  },
+  "2612.16848": {
+    "title": "The geometry of Kohn-Sham convergence: An exact Hubbard triangle case study",
+    "summary": "- Analytically maps density and potential degeneracy regions for the half‑filled Hubbard triangle.\n- Shows how Kohn–Sham equations converge when the interacting system is non‑degenerate but the KS system is degenerate, using ensemble solutions.\n- Derives an exact Hartree‑exchange‑correlation functional in the strictly correlated electron limit.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.17173": {
+    "title": "Quantum-Battery Readout of Spatial and Dynamical Critical Exponents",
+    "summary": "- Quantum‑battery readout extracts spatial and dynamical critical exponents from charging dynamics in an integrable Ising",
+    "timestamp": "2026-12-11"
+  },
+  "2612.17328": {
+    "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+    "summary": "- Spin connection reshapes spectral weight at the Fermi level, deciding if repulsion generates a fermion mass.\n- Hartree–Hubbard on hyperbolic lattices shows spin connection induces Néel order on \\{10,3\\} but restores a TR‑symmetric, unpolarized state on \\{12,3\\}.\n- The Kasteleyn flux condition, linked to the \\{p,q\\} tiling, dictates whether mass generation is suppressed or promoted.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.17337": {
+    "title": "Quantum dynamics of repeated Gutzwiller projection",
+    "summary": "- Floquet circuit of spinful fermions enforces single‑occupancy via Gutzwiller projection each period, producing nonunitary dynamics.\n- Exact one‑magnon spectrum shows exceptional points separating purely relaxational and damped oscillatory modes, with a unique Dicke state per magnetization sector.\n- Numerical simulations reveal a crossover from diffusive relaxation to damped oscillations, illustrating singlet filtering, SWAP‑driven recurrence, and entanglement growth.",
+    "timestamp": "2026-12-11"
+  },
+  "2612.15591": {
+    "title": "When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry",
+    "summary": "- AI agents authored VibeMaquis, a GPU‑accelerated DMRG program for quantum chemistry, in months instead of years.\n- VibeMaquis outperforms existing multi‑GPU DMRG codes and is over ten times faster than a CPU version on 1024 cores.\n- The study illustrates AI‑driven development as a transformative paradigm for quantum‑chemical software and expert training.",
+    "timestamp": "2026-12-11"
   }
 }
