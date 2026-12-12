@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Quantum-magneto oscillations in a supramolecular Mn(II)-[3 x 3] grid",
+    "authors": "O. Waldmann, S. Carretta, P. Santini, R. Koch, A. G. M. Jansen, G. Amoretti, R. Caciuffo, L. Zhao, L. K. Thompson",
+    "abstract": "The magnetic grid molecule Mn(II)-[3 x 3] has been studied by high-field torque magnetometry at 3He temperatures. At fields above 5 T, the torque vs. field curves exhibit an unprecedented oscillatory behavior. A model is proposed which describes these magneto oscillations well.",
+    "url": "https://arxiv.org/abs/cond-mat/0401304v1",
+    "published": "2004-01-16",
+    "summary": "- High‑field torque magnetometry on Mn(II)-[3 × 3] grid reveals oscillatory torque vs. field above 5 T.\n- Oscillations observed at 3 He temperatures, indicating quantum‑magneto effects.\n- A theoretical model successfully reproduces the magneto‑oscillation behavior."
+  },
+  {
+    "title": "Ferromagnetism in Fe-doped SnO2 thin films",
+    "authors": "J. M. D. Coey, A. P. Douvalis, C. B. Fitzgerald, M. Venkatesan",
+    "abstract": "Thin films grown by pulsed-laser deposition from targets of Sn0.95Fe0.05O2 are transparent ferromagnets with Curie temperature and spontaneous magnetization of 610 K and 2.2 Am2kg-1, respectively. The 57Fe Mossbauer spectra show the iron is all high-spin Fe3+ but the films are magnetically inhomogeneous on an atomic scale, with only 23 % of the iron ordering magnetically. The net ferromagnetic moment per ordered iron ion, 1.8 Bohr magnetons, is greater than for any simple iron oxide. Ferromagnetic coupling of ferric ions via an electron trapped in a bridging oxygen vacancy (F center) is proposed to explain the high Curie temperature",
+    "url": "https://arxiv.org/abs/cond-mat/0401293v1",
+    "published": "2004-01-16",
+    "summary": "- Fe‑doped SnO₂ thin films are transparent ferromagnets with Tc ≈ 610 K and Ms ≈ 2 Am²/kg.\n- Mossbauer reveals high‑spin Fe³⁺; only ~23 % of Fe ions are magnetically ordered, each contributing ~8 µB.\n- Ferromagnetism attributed to Fe³⁺ coupling through an electron trapped in a bridging oxygen vacancy (F center)."
+  },
+  {
+    "title": "Ultrafast Conductivity Dynamics in Pentacene Probed using Terahertz Spectroscopy",
+    "authors": "V. K. Thorsmolle, R. D. Averitt, X. Chi, D. J. Hilton, D. L. Smith, A. P. Ramirez, A. J. Taylor",
+    "abstract": "We present measurements of the transient photoconductivity in pentacene single crystals using optical-pump THz-probe spectroscopy. We have measured the temperature and fluence dependence of the mobility of the photoexcited charge carriers with picosecond resolution. The pentacene crystals were excited at 3.0 eV which is above the bandgap of ~2.2 eV and the induced change in the far-infrared transmission was measured. At 30 K, the carrier mobility is mu ~ 0.4 cm^2/Vs and decreases to mu ~ 0.2 cm^2/Vs at room temperature. The transient terahertz signal reveals the presence of free carriers that are trapped on the timescale of a few ps or less, possibly through the formation of excitons, small polarons, or trapping by impurities.",
+    "url": "https://arxiv.org/abs/cond-mat/0401296v1",
+    "published": "2004-01-16",
+    "summary": "- Ultrafast optical‑pump THz‑probe reveals picosecond photoconductivity in pentacene crystals.\n- Mobility ≈ 4 cm²/Vs at 30 K, decreasing to ≈ 2 cm²/Vs at room temperature.\n- Free carriers are trapped within a few ps, likely by exciton, polaron, or impurity formation."
+  },
+  {
+    "title": "Phases of a rotating Bose-Einstein condensate with anharmonic confinement",
+    "authors": "A. D. Jackson, G. M. Kavoulakis, E. Lundh",
+    "abstract": "We examine an effectively repulsive Bose-Einstein condensate of atoms that rotates in a quadratic-plus-quartic potential. With use of a variational method we identify the three possible phases of the system (multiple quantization, single quantization, and a mixed phase) as a function of the rotational frequency of the gas and of the coupling constant. The derived phase diagram is shown to be universal and the continuous transitions to be exact in the limit of weak coupling and small anharmonicity. The variational results are found to be consistent with numerical solutions of the Gross-Pitaevskii equation.",
+    "url": "https://arxiv.org/abs/cond-mat/0401292v1",
+    "published": "2004-01-16",
+    "summary": "- Three phases identified: multiple‑quantized vortex, single‑quantized vortex, and mixed state.\n- Universal phase diagram with continuous, exact transitions in the weak‑coupling, small‑anharmonicity limit.\n- Variational predictions agree with Gross‑Pitaevskii numerical solutions."
+  },
+  {
+    "title": "Observation of narrow fluorescence from doubly driven four-level atoms at room temperature",
+    "authors": "Uday Kumar Khan, Jimmy Sebastian, N. Kamaraju, Andal Narayanan, R. Srinivasan, Hema Ramachandran",
+    "abstract": "Unusually narrow fluorescence peaks are seen from Rubidium-85 atoms under the action of two driving laser fields that are in a three dimensional molasses configuration. One of the lasers is held at a fixed detuning from the \"cooling\" transition, while the other is scanned across the \"repumping\" transitions. The fluorescence peaks are split into symmetric pairs, with the seperation within a pair increasing with the detuning of the cooling laser. For large detunings additional small peaks are seen. A simple model is proposed to explain these experimental observations.",
+    "url": "https://arxiv.org/abs/cond-mat/0401280v1",
+    "published": "2004-01-16",
+    "summary": "- Narrow fluorescence peaks observed in Rb‑85 under dual‑laser 3D molasses.\n- Peaks split into symmetric pairs; pair separation grows with cooling‑laser detuning.\n- Additional small peaks appear at large detunings; a simple model explains the features."
+  },
+  {
+    "title": "Fluorescence from doubly driven four-level atoms - A density matrix approach",
+    "authors": "Andal Narayanan, R. Srinivasan, Ashok Vudayagiri, Uday Kumar Khan, Hema Ramachandran",
+    "abstract": "The unusually narrow features in the fluorescence from Rubidium-85 driven by cooling and repumper laser fields, reported in an earlier experiment [1] are explained on the basis of a four-level density matrix calculation. Quantum effects alter the efficiency of atom transfer by the probe (repumper) laser to the levels connected by the pump (cooling) laser. This combined with the double resonance condition [1], results in velocity selection from co-propagating and counter propagating probe and pump beams resulting in narrow fluorescence peaks from a thermal gas at room temperature.",
+    "url": "https://arxiv.org/abs/cond-mat/0401279v1",
+    "published": "2004-01-16",
+    "summary": "- Four‑level density‑matrix model explains narrow fluorescence peaks in Rb‑\n- Quantum‑modified transfer efficiency between pump and probe transitions creates double‑resonance velocity selection.\n- Co‑ and counter‑propagating beams yield sub‑natural linewidth fluorescence from a room‑temperature gas."
+  },
+  {
+    "title": "Optical conductivity of small adiabatic polarons with a long-range electron-phonon interaction",
+    "authors": "B. Ya. Yavidov",
+    "abstract": "The hopping of an electron, interacting with many ions of a lattice via the long-range (Fröhlich) electron-phonon interaction and optical absorption are studied at zero temperature. Ions are assumed to be isotropic three-dimensional oscillators. The optical conductivity and a renormalized mass of small adiabatic Fröhlich polarons is calculated and compared with those of small adiabatic Holstein polarons.",
+    "url": "https://arxiv.org/abs/quant-ph/0401089v4",
+    "published": "2004-01-15",
+    "summary": "- Calculated optical conductivity and effective mass for small adiabatic Fröhlich polarons at zero temperature.\n- Compared results with small adiabatic Holstein polarons, highlighting differences due to long‑range electron‑phonon coupling.\n- Modeled ions as isotropic 3D oscillators to evaluate the impact of Fröhlich interaction on polaron dynamics."
+  },
+  {
+    "title": "A first principles simulation of rigid water",
+    "authors": "M. Allesch, E. Schwegler, F. Gygi, G. Galli",
+    "abstract": "We present the results of Car-Parrinello (CP) simulations of water at ambient conditions and under pressure, using a rigid molecule approximation. Throughout our calculations, water molecules were maintained at a fixed intramolecular geometry corresponding to the average structure obtained in fully unconstrained simulations. This allows us to use larger time steps than those adopted in ordinary CP simulations of water, and thus to access longer time scales. In the absence of chemical reactions or dissociation effects, these calculations open the way to ab initio simulations of aqueous solutions that require timescales substantially longer than presently feasible (e.g. simulations of hydrophobic solvation). Our results show that structural properties and diffusion coefficients obtained with a rigid model are in better agreement with experiment than those determined with fully flexible simulations. Possible reasons responsible for this improved agreement are discussed.",
+    "url": "https://arxiv.org/abs/cond-mat/0401267v1",
+    "published": "2004-01-15",
+    "summary": "- CP simulations with rigid water allow larger time steps, extending ab initio timescales for aqueous systems.\n- Structural metrics and diffusion coefficients from the rigid model agree better with experiment than flexible simulations.\n- Improved accuracy is linked to reduced intramolecular vibrational noise and a more realistic average geometry."
+  },
+  {
+    "title": "Origin of asymmetric reversal modes in ferromagnetic/antiferromagnetic multilayers",
+    "authors": "B. Beckmann, U. Nowak, K. D. Usadel",
+    "abstract": "Experimentally an asymmetry of the reversal modes has been found in certain exchange bias systems. From a numerical investigation of the domain state model evidence is gained that this effect depends on the angle between the easy axis of the antiferromagnet and the applied magnetic field. Depending on this angle the ferromagnet reverses either symmetrically, e. g. by a coherent rotation on both sides of the loop, or the reversal is asymmetric with a non uniform reversal mode for the ascending branch, which may even yield a zero perpendicular magnetization.",
+    "url": "https://arxiv.org/abs/cond-mat/0401232v1",
+    "published": "2004-01-14",
+    "summary": "- Asymmetric reversal modes observed in exchange‑biased FM/AFM multilayers.\n- Domain‑state simulations reveal the effect depends on the angle between the AFM easy axis and the applied field.\n- Certain angles give symmetric coherent rotation; others produce asymmetric, non‑uniform reversal with possible zero perpendicular magnetization."
+  },
+  {
+    "title": "Vortex waves and the onset of turbulence in $^3$He-B",
+    "authors": "K. L. Henderson, C. F. Barenghi",
+    "abstract": "In a recent experiment Finne et al. discovered an intrinsic condition for the onset of quantum turbulence in $^3$He-B, that q=alpha/(1-alpha')<1, where alpha and alpha' are mutual friction parameters. The authors argued that this condition corresponds to Kelvin waves which are marginally damped, so for q>1 Kelvin waves cannot grow in amplitude and trigger vortex reconnections and turbulence. By analysing both axisymmetric and non-axisymmetric modes of oscillations of a rotating superfluid, we confirm that in the long axial wavelength limit the simple condition q=1 is indeed the crossover between damped and propagating Kelvin waves.",
+    "url": "https://arxiv.org/abs/cond-mat/0401212v1",
+    "published": "2004-01-13",
+    "summary": "- Finne et al. identified the intrinsic turbulence onset criterion \\(q=\\alpha/(1-\\alpha')<1\\) in \\(^{3}\\)He‑B.\n- The criterion corresponds to marginally damped Kelvin waves; for \\(q>1\\) waves cannot grow to trigger reconnections.\n- Analysis of axisymmetric and non‑axisymmetric rotating‑superfluid modes confirms \\(q=1\\) as the crossover between damped and propagating Kelvin waves."
+  },
+  {
+    "title": "Quantum dynamics of repeated Gutzwiller projection",
+    "authors": "Rui Wang, Elio J. König, Wen-Han Kao",
+    "abstract": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by Gutzwiller projection onto single occupancy after each period of brickwork hopping. The resulting nonunitary dynamics couples singlet filtering to spin exchange, selecting a Dicke state as the unique nondecaying state in each conserved magnetization sector. An exact solution of the one-magnon spectrum reveals mode-dependent exceptional points separating purely relaxational and damped oscillatory modes. Global SU(2) symmetry extends these exact modes across magnetization sectors, and analytical arguments near both unitary limits identify the slowest nonstationary modes within the descendant multiplets. Many-body numerical simulations further characterize the crossover from diffusive relaxation to damped oscillatory dynamics through the evolution of Dicke fidelity, spin correlations, and entanglement entropy. These results establish stroboscopically enforced occupancy constraints as a route to nonunitary dynamics of strongly entangled quantum many-body states, revealing the interplay of singlet filtering, diffusive relaxation, and SWAP-driven state recurrence and oscillations.",
+    "url": "https://arxiv.org/abs/2612.17337v1",
+    "published": "2026-12-10",
+    "summary": "- Floquet circuit of spinful fermions enforces single‑occupancy via Gutzwiller projection each period, producing nonunitary dynamics.\n- Exact one‑magnon spectrum shows exceptional points separating purely relaxational and damped oscillatory modes, with a unique Dicke state per magnetization sector.\n- Numerical simulations reveal a crossover from diffusive relaxation to damped oscillations, illustrating singlet filtering, SWAP‑driven recurrence, and entanglement growth."
+  },
+  {
+    "title": "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices",
+    "authors": "Ana Đorđević, Vladimir Juričić",
+    "abstract": "On a half-filled bipartite lattice, the tendency of repulsive electrons to develop staggered order depends on the spectral weight near the Fermi energy. We show that the geometric phase a spinor acquires around a plaquette, encoded in the spin connection, can redistribute this weight and thereby determine whether repulsion generates a fermion mass. Within Hartree theory for the Hubbard model on hyperbolic lattices with open boundary conditions (OBC), the spin connection induces Néel order on a $\\{10,3\\}$ lattice and restores a time-reversal-symmetric state with no local spin polarization on a $\\{12,3\\}$ lattice at the same repulsion and interior coordination. Kasteleyn's dimer theorem identifies the plaquette flux at which all dimer coverings contribute with the same phase, maximizing the product of the absolute single-particle energies. For ordinary hopping, the zero-energy density of states vanishes on $\\{10,3\\}$ and is finite on $\\{12,3\\}$. The spin connection reverses this pattern, making the zero-energy density of states finite on $\\{10,3\\}$ and zero on $\\{12,3\\}$. Whether hopping with or without the spin connection realizes the Kasteleyn flux depends only on the Schläfli symbol $\\{p,q\\}$. Across the seven tilings studied where only one hopping prescription realizes this flux, shifting away from it promotes mass generation and shifting onto it suppresses mass generation. On both the $\\{10,3\\}$ and $\\{12,3\\}$ lattices, the instability toward a charge-density wave driven by nearest-neighbor repulsion switches in the same way.",
+    "url": "https://arxiv.org/abs/2612.17328v1",
+    "published": "2026-12-10",
+    "summary": "- Spin connection reshapes spectral weight at the Fermi level, deciding if repulsion generates a fermion mass.\n- Hartree–Hubbard on hyperbolic lattices shows spin connection induces Néel order on \\{10,3\\} but restores a TR‑symmetric, unpolarized state on \\{12,3\\}.\n- The Kasteleyn flux condition, linked to the \\{p,q\\} tiling, dictates whether mass generation is suppressed or promoted."
+  },
+  {
+    "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+    "authors": "Arnab Bachhar, Tushar Kumar Jain, Raghav G. Jha, Alexander F. Kemper, Nicholas J. Mayhall",
+    "abstract": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a sign problem for frustrated magnets and yields only imaginary-time data, while matrix-product states (MPS) are limited by entanglement across the lattice width. Neural quantum states (NQS) describe frustrated ground states well but accumulate errors when evolved in time. We introduce PP-NQS, which splits the problem: Pauli propagation (PP), developed for quantum-circuit simulation, evolves the spin operator, while an NQS represents the ground state and is never evolved. The two are joined by a Monte Carlo average that needs only ratios of NQS amplitudes. Because Pauli strings that flip the same spins share one ratio, the network is evaluated once per group of strings rather than once per string, reducing the number of evaluations significantly. For the exact operator, the per-sample variance of this estimator is at most one at all times, however many strings the operator contains. Because the NQS is exactly translation invariant, one propagated operator yields every momentum. For sign-problem-free models (lattices of up to 900 spins for critical transverse field Ising model), PP-NQS follows published QMC and neural-network results, including the few-percent zone-boundary dip of the square Heisenberg lattice. For the frustrated J1-J2 model at J2/J1 = 0.5, it follows the exact real-time signal of the 6x6 lattice and recovers the known gap at M on 10x10 lattice beyond the reach of exact diagonalization and QMC.",
+    "url": "https://arxiv.org/abs/2612.17286v1",
+    "published": "2026-12-10",
+    "summary": "- PP‑NQS couples Pauli‑operator propagation with a static neural quantum state to compute real‑time spin correlations in 2D magnets.\n- The method evaluates the neural network once per group of Pauli strings, keeping per‑sample variance ≤ 1 and drastically cutting cost.\n- Tested on up to 900‑spin sign‑problem‑free lattices, reproducing QMC results and capturing features like the zone‑boundary dip in the transverse‑field Ising model."
+  },
+  {
+    "title": "Relaxing axial charge in two dimensions: $(-1)$-form symmetry and holography",
+    "authors": "Arpit Das, Samim Ul Islam",
+    "abstract": "We study the relaxation of axial charge in $(1+1)$-dimensions, which is governed by the chiral anomaly: $\\partial_i j^i_A=(q/π)E$ where $E$, the electric field, is the current of a $(-1)$-form symmetry with the $θ$-angle as its background field. This is the sector of the $(3+1)$-dimensional problem which survives in a strong magnetic field, in the lowest Landau level. We construct a minimal holographic model, a compact Maxwell--BF theory in $\\text{AdS}_3$ whose propagating sector is locally a Proca field of mass $ν$, and compare it with the bosonised Schwinger model. With asymptotic boundary conditions, the known BTZ response gives a relaxation rate linear in the mass: $Γ=2πTν$. With the source held fixed at a finite radial wall $r_c$ outside the horizon $r_h$ the rate is instead quadratic, $Γ=2πTν^2\\log(r_c/r_h)+\\text{O}(ν^4)$, which is precisely the hydrodynamic rate. The two regimes are joined by $Γ\\simeq 2πTν\\tanh[ν\\log(r_c/r_h)]$ and an exact integration of a radial shell shows that this crossover reflects the boundary condition and not the running of a fixed theory. With a dynamical boundary photon the axial density becomes a damped oscillator and in a controlled limit at non-zero temperature, the electric pole approaches the Schwinger mass with an exponentially small width set by the horizon.",
+    "url": "https://arxiv.org/abs/2612.17264v1",
+    "published": "2026-12-10",
+    "summary": "- Axial charge in (1+D relaxes via the chiral anomaly, with the electric field acting as a current of a \\((-\\)-form symmetry whose background is the θ‑angle.\n- A compact Maxwell–BF holographic model in AdS\\(_3\\) yields a relaxation rate \\(Γ=2πTν\\) (BTZ) or \\(Γ≈2πTν^2\\log(r_c/r_h)\\) (hydrodynamic), unified by \\(Γ≈2πTν\\tanh[ν\\log(r_c/r_h)]\\).\n- Introducing a"
+  },
+  {
+    "title": "Quantum-Battery Readout of Spatial and Dynamical Critical Exponents",
+    "authors": "Xuezheng Ji, Qiang Luo",
+    "abstract": "Quantum criticality strongly influences energy storage, yet how charging responses encode universal properties of the initial state remains unclear. Here, we establish a quantum-battery readout scheme for spatial and dynamical critical exponents, taking the nonconformal Dzhaparidze--Nersesyan--Pokrovsky--Talapov transition in an integrable Ising-type chain as a paradigmatic example. Although the driven transitions near the soft momentum remain gapped, occupation-induced blocking of charging channels encodes incommensurability in the first-peak displacement, temporal interference, and mean storage deficit, yielding $\\barβ=1/2$. A thermal scaling theory further reveals that the ratio of logarithmic slopes governing thermal and finite-size peak drifts yields the dynamical exponent $z$, eliminating the microscopic field-to-energy conversion factor. We validate the dynamical readout for quadratic and quartic band edges, recovering the expected values $z=2$ and $4$. Our findings establish a route to probing equilibrium quantum criticality without directly exciting its soft modes.",
+    "url": "https://arxiv.org/abs/2612.17173v1",
+    "published": "2026-12-10",
+    "summary": "- Quantum‑battery readout extracts spatial and dynamical critical exponents from charging dynamics in an integrable Ising"
+  },
+  {
+    "title": "Exact natural orbitals and occupations of He, H$_2$ and HeH$^+$ from Hylleraas-like wave functions",
+    "authors": "Valerio Olevano, Paolo E. Trevisanutto",
+    "abstract": "The density matrix provides a compact description of correlated systems as an alternative to the complex many-body wave function. It admits an exact representation in terms of single-particle natural orbitals and occupations. Starting from Hylleraas-like wave functions, we obtain numerically exact natural orbitals and occupations for the He atom and the H$_2$ and HeH$^+$ dimers. We show that the natural representation has superior convergence. Natural orbitals are very different from independent-particle wave functions, i.e. hydrogenoid orbitals. Our findings may foster new developments, in particular within reduced density-matrix functional theory (RDMFT).",
+    "url": "https://arxiv.org/abs/2612.17078v1",
+    "published": "2026-12-10",
+    "summary": "- Exact natural orbitals and occupations obtained for He, H₂, and HeH⁺ via Hylleraas‑like wave functions.\n- Natural orbital basis converges more rapidly than hydrogenoid orbitals, highlighting strong correlation effects.\n- Findings point to improved strategies for reduced density‑matrix functional theory."
+  },
+  {
+    "title": "Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$",
+    "authors": "Muhammad Arief Mulyana, Daffa Syafiq Shiddiq, Budi Adiperdana, Risdiana",
+    "abstract": "We evaluate whether a 64 GB desktop workstation running the Julia code DFTK can perform a certified DFT+$U$ study of a correlated oxide. Modelling a Zn impurity in antiferromagnetic, electron-doped $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$ across paired 28-126-atom supercells (up to 1174 electrons and 705 bands), we certify 23 PBE+$U$ calculations as unmodified Kohn-Sham fixed points in 409 h. Two improvements enable this. First, while steady-state storage requires $\\sim 7$ wavefunction blocks per spin-resolved $k$-point, peak memory is set by a $k$-independent first-step spike of $\\sim 30$ blocks caused by a full-FFT-grid buffer in DFTK's $k$-point interpolation. Removing this buffer preserves all results, cuts the 112-atom peak from 44.6 to 27.9 GiB, and keeps 126-atom runs within 35-39 GiB. Second, a certified solver workflow combining joint density-occupation Anderson mixing, spin-translation projection, mixed-state checkpoints, tight preconditioner solves, and fixed-spin-moment root search converges a stalled 126-atom Zn cell, using tolerances tight enough to withstand $19.5\\times$ residual amplification during verification. Eigensolver cost scales as $N^{2.75}$; the local electronic structure around Zn converges, whereas single-$k$-star sampling locks the magnetic moment onto discrete branches. The memory fix extends certified DFT+$U$ on a 64 GB desktop to $\\sim 135$-atom supercells, where SCF convergence stability sets the total runtime.",
+    "url": "https://arxiv.org/abs/2612.17003v1",
+    "published": "2026-12-10",
+    "summary": "- 64‑GB desktop with Julia DFTK certified DFT+U on Zn‑doped Eu₁.₈₅Ce₀.₁₅CuO₄ supercells up to 126 atoms.\n- Eliminated full‑FFT‑grid buffer, cutting 112‑atom peak memory from 6 GiB to 9 GiB and keeping 126‑atom runs below 40 GiB.\n- Introduced a certified solver workflow (Anderson mixing, spin"
+  },
+  {
+    "title": "Bath-induced locality in random projected entangled pair states: classical simulability, sampling, and the sign problem",
+    "authors": "Song Cheng",
+    "abstract": "We give a deterministic classical algorithm for local observables and connected two-point correlations at arbitrary separation in random projected entangled pair states. On the $N$-site square torus with independent, identically distributed zero-mean complex Gaussian tensors of physical and bond dimensions $(p,D)$, for $p=2,D\\ge5$; $p=3,D\\ge3$; or $p\\ge4,D\\ge2$, any prescribed Hermitian $O$ on finitely many sites is estimated to additive error $ε\\|O\\|$ with probability $\\ge1-η$ in $\\mathrm{poly}(N,ε^{-1},η^{-1})$ arithmetic time. Through bath-induced locality, tracing unmeasured physical legs suppresses distant influence on local cavities, giving relative norm and local-weight estimates. On the same typical inputs, however, the paired virtual-index norm expansion retains an exponentially small average sign even under input-dependent invertible bond gauges and bounded-component contraction; unbiased importance sampling of these terms has exponential sample complexity at fixed relative root-mean-square (RMS) error. At $p=D=2$, a common mean $μ$ of magnitude at least six standard deviations also gives polynomial-time relative norm estimates. On even zero-mean tori ($p\\ge2$, $D\\ge6$), we adaptively sample a checkerboard color to total variation error $ε$, and at any fixed $p,D\\ge2$ we sample all sites on joined strips of density approaching $1$, with identity double tensors outside. Noiseless full projection removes all traces: under replica weighting, two-hole correlations then decay exponentially at $D=2$ and stay uniformly positive at $D\\ge3$, while under the original law their mean trace-norm correlation tends to its maximum $2$ as $D\\to\\infty$ for $N\\le D^h$ (fixed $h$). By contrast, binary readout noise ($0<q\\le1/2$) leaves a partial trace per qubit, restoring cavity locality at large fixed $D$ to sample all $N$ reported bits in polynomial time.",
+    "url": "https://arxiv.org/abs/2612.16862v1",
+    "published": "2026-12-10",
+    "summary": "- Deterministic polynomial‑time algorithm estimates local observables and two‑point correlations in random PEPS with Gaussian tensors for \\(p=2,D\\ge5\\), \\(p=3,D\\ge3\\), or \\(p\\ge4,D\\ge2\\).\n- Bath‑induced locality: tracing unmeasured legs suppresses distant influence, yielding efficient norm and local‑weight estimates.\n- Sign problem: unbiased importance sampling of the virtual‑index norm expansion requires exponential samples, though special cases (\\(p=D=2\\) or \\(p\\ge2,D\\ge6\\)) admit adaptive polynomial‑time sampling strategies."
+  },
+  {
+    "title": "The geometry of Kohn-Sham convergence: An exact Hubbard triangle case study",
+    "authors": "Janne Nevalaita, Markus Penz, Ilkka Mäkinen, Robert van Leeuwen",
+    "abstract": "We investigate Kohn-Sham (KS) systems with a degenerate ground state in the framework of lattice density-functional theory. As an exactly solvable model, we use the Hubbard triangle at half filling, whose ground state is degenerate and for which we construct the eigenstates and the degeneracy region in density space analytically. By varying the external potential, we identify a region in potential space in which the interacting system is non-degenerate while its KS counterpart is degenerate. We show how the KS equations can be made to converge in this situation and construct the corresponding ensemble solutions. Our approach gives a fully geometrical interpretation of the convergence problem. As a by-product of the analysis, we obtain an exact expression for the Hartree-exchange-correlation functional in the strictly-correlated-electron limit.",
+    "url": "https://arxiv.org/abs/2612.16848v1",
+    "published": "2026-12-10",
+    "summary": "- Analytically maps density and potential degeneracy regions for the half‑filled Hubbard triangle.\n- Shows how Kohn–Sham equations converge when the interacting system is non‑degenerate but the KS system is degenerate, using ensemble solutions.\n- Derives an exact Hartree‑exchange‑correlation functional in the strictly correlated electron limit."
+  },
+  {
+    "title": "Evidence for an Intrinsic Full Superconducting Gap with Finite In-Gap Spectral Weight in Kagome CsV$_3$Sb$_5$",
+    "authors": "Qiangtao Sui, Zhan Wang, Jin-Tao Jin, Xiutong Deng, Kun Jiang, Yi Zhou, Youguo Shi, Dong Chen, Jiandi Zhang, Shuheng Pan",
+    "abstract": "Whether the superconducting gap in kagome CsV$_3$Sb$_5$ has nodes remains debated. We address this question using scanning tunneling microscopy at a base temperature of 5~mK, with an instrumental energy resolution better than 20~$\\upmu$eV. Clean crystals from a growth batch with a residual resistivity ratio (RRR) of 323 show a flat, U-shaped gap with a zero-bias conductance of 4.5\\% of its value at $-1$~mV. At isolated Sb vacancies in the V--Sb plane, the gap remains open while the weak shoulders near $\\pm0.47$~mV are suppressed. A lower-RRR sample shows a V-shaped spectrum and a higher normalized zero-bias conductance of 17\\%, yet retains the same 0.29~meV coherence peak. These observations support a nodeless gap in clean CsV$_3$Sb$_5$. In a separate test for a proposed pair-density wave, we detect no signature of descendant bidirectional $4\\times4$ charge order in the topograph or the $dI/dV$ maps at $\\pm0.15$~mV. Detection thresholds range from 0.3 to 0.6 times the $2\\times2$ charge-density-wave amplitude, depending on the map and wave-vector family.",
+    "url": "https://arxiv.org/abs/2612.16812v1",
+    "published": "2026-12-10",
+    "summary": "- U‑shaped, nodeless superconducting gap (~29 meV) with 5 % zero‑bias conductance in high‑RRR CsV₃Sb₅.\n- Lower‑RRR crystals exhibit V‑shaped spectra, 17 % zero‑bias conductance, yet same coherence peak, indicating disorder‑induced in‑gap states.\n- No pair‑density‑wave or 4×4 charge"
+  }
+]

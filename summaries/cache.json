@@ -5538,5 +5538,35 @@
     "title": "When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry",
     "summary": "- AI agents authored VibeMaquis, a GPU‑accelerated DMRG program for quantum chemistry, in months instead of years.\n- VibeMaquis outperforms existing multi‑GPU DMRG codes and is over ten times faster than a CPU version on 1024 cores.\n- The study illustrates AI‑driven development as a transformative paradigm for quantum‑chemical software and expert training.",
     "timestamp": "2026-12-11"
+  },
+  "2612.17286": {
+    "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+    "summary": "- PP‑NQS couples Pauli‑operator propagation with a static neural quantum state to compute real‑time spin correlations in 2D magnets.\n- The method evaluates the neural network once per group of Pauli strings, keeping per‑sample variance ≤ 1 and drastically cutting cost.\n- Tested on up to 900‑spin sign‑problem‑free lattices, reproducing QMC results and capturing features like the zone‑boundary dip in the transverse‑field Ising model.",
+    "timestamp": "2026-12-12"
+  },
+  "2612.17264": {
+    "title": "Relaxing axial charge in two dimensions: $(-1)$-form symmetry and holography",
+    "summary": "- Axial charge in (1+D relaxes via the chiral anomaly, with the electric field acting as a current of a \\((-\\)-form symmetry whose background is the θ‑angle.\n- A compact Maxwell–BF holographic model in AdS\\(_3\\) yields a relaxation rate \\(Γ=2πTν\\) (BTZ) or \\(Γ≈2πTν^2\\log(r_c/r_h)\\) (hydrodynamic), unified by \\(Γ≈2πTν\\tanh[ν\\log(r_c/r_h)]\\).\n- Introducing a",
+    "timestamp": "2026-12-12"
+  },
+  "2612.17078": {
+    "title": "Exact natural orbitals and occupations of He, H$_2$ and HeH$^+$ from Hylleraas-like wave functions",
+    "summary": "- Exact natural orbitals and occupations obtained for He, H₂, and HeH⁺ via Hylleraas‑like wave functions.\n- Natural orbital basis converges more rapidly than hydrogenoid orbitals, highlighting strong correlation effects.\n- Findings point to improved strategies for reduced density‑matrix functional theory.",
+    "timestamp": "2026-12-12"
+  },
+  "2612.17003": {
+    "title": "Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$",
+    "summary": "- 64‑GB desktop with Julia DFTK certified DFT+U on Zn‑doped Eu₁.₈₅Ce₀.₁₅CuO₄ supercells up to 126 atoms.\n- Eliminated full‑FFT‑grid buffer, cutting 112‑atom peak memory from 6 GiB to 9 GiB and keeping 126‑atom runs below 40 GiB.\n- Introduced a certified solver workflow (Anderson mixing, spin",
+    "timestamp": "2026-12-12"
+  },
+  "2612.16862": {
+    "title": "Bath-induced locality in random projected entangled pair states: classical simulability, sampling, and the sign problem",
+    "summary": "- Deterministic polynomial‑time algorithm estimates local observables and two‑point correlations in random PEPS with Gaussian tensors for \\(p=2,D\\ge5\\), \\(p=3,D\\ge3\\), or \\(p\\ge4,D\\ge2\\).\n- Bath‑induced locality: tracing unmeasured legs suppresses distant influence, yielding efficient norm and local‑weight estimates.\n- Sign problem: unbiased importance sampling of the virtual‑index norm expansion requires exponential samples, though special cases (\\(p=D=2\\) or \\(p\\ge2,D\\ge6\\)) admit adaptive polynomial‑time sampling strategies.",
+    "timestamp": "2026-12-12"
+  },
+  "2612.16812": {
+    "title": "Evidence for an Intrinsic Full Superconducting Gap with Finite In-Gap Spectral Weight in Kagome CsV$_3$Sb$_5$",
+    "summary": "- U‑shaped, nodeless superconducting gap (~29 meV) with 5 % zero‑bias conductance in high‑RRR CsV₃Sb₅.\n- Lower‑RRR crystals exhibit V‑shaped spectra, 17 % zero‑bias conductance, yet same coherence peak, indicating disorder‑induced in‑gap states.\n- No pair‑density‑wave or 4×4 charge",
+    "timestamp": "2026-12-12"
   }
 }
