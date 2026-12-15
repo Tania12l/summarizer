@@ -1,89 +1,4 @@
 {
-  "2609.16045": {
-    "title": "Maxwell-J$\\\"u$ttner averaged nonaffine theory of relativistic shear viscosity",
-    "summary": "- Extends relativistic nonaffine shear‑viscosity theory to a Maxwell‑Jüttner averaged framework for massive classical gases.\n- Replaces a single Lorentz factor by its equilibrium momentum average, producing a finite‑mass enhancement function of ζ = mc²/(k_BT).\n- Derives nonrelativistic/ultrarelativistic limits, validates hard‑sphere scaling, and shows the memory kernel is distinct from a simple relaxation time.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16084": {
-    "title": "Topological superconductors and Majorana fermions based on $X$-wave magnets with $X=p,d,f,g,i $",
-    "summary": "- Altermagnets (d, g, i) stabilize chiral \\(p_{x}+ip_{y}\\) superconductivity (class D) with Chern number 1; the i‑wave case yields two chiral edge modes (Chern .\n- Odd‑parity magnets (p, f) stabilize \\(p\\)‑ or \\(f\\)‑wave topological superconductivity (class DIII) with Majorana flat bands, characterized by a winding number.\n- The superconducting phase diagram is governed by magnetic‑order strength, chemical potential, and the ratio of on‑site to nearest‑neighbor interactions; \\(",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16124": {
-    "title": "Anderson localization in topological metals",
-    "summary": "- 3D Weyl semimetals preserve long‑range entanglement and resist Anderson localization under disorder.\n- 2D/3D Dirac and 3D nodal‑line semimetals do not retain this protection and become localized.\n- The conclusion is derived from unquantized anomaly responses and decorated domain‑wall arguments.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16137": {
-    "title": "Optical and magnetic signatures of drive-enhanced coherence in phase-disordered superconducting bilayers",
-    "summary": "- Drive‐induced stiffness oscillations in bilayers boost low‑frequency \\(1/\\omega\\) optical conductivity.\n- Symmetric layer drive strengthens interlayer phase locking and counterflow magnetic response; antisymmetric drive does not.\n- Drive symmetry thus diagnoses whether enhanced optical signatures imply genuine magnetic screening, informing YBCO experiments.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16143": {
-    "title": "Mode-selective phonon effects on magnetism and superconductivity in trilayer nickelates",
-    "summary": "- Strong EPC from out‑of‑plane oxygen breathing modes with layer‑dependent symmetry.\n- Phonon‑mediated screening reshapes magnetic fluctuations, selectively enhancing or suppressing SDW and \\(s_{\\pm}\\) superconductivity.\n- Negative isotope coefficients for magnetism arise, matching experimental observations.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16147": {
-    "title": "Quantum Critical Solids",
-    "summary": "- Floppy quantum solids with zero transverse phonon velocity acquire a relevant cubic elastic nonlinearity for \\(d<4\\), driving a strongly‑coupled Lifshitz quantum critical point in \\(d=3\\).\n- The transition is generically first‑order, yet a Ginzburg region near the transition exposes the critical exponents of the Lifshitz point.\n- In \\(d=2\\) the cubic term vanishes; quartic interactions become marginal, producing only weak logarithmic singularities.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16172": {
-    "title": "Two-Dimensional Materials toward CMOS-Compatible Scalable Quantum Hardware",
-    "summary": "- 2D materials offer atomically thin, van der Waals interfaces that can reduce fabrication‑induced decoherence in solid‑state qubits.\n- Their compatibility with CMOS processes suggests scalable, manufacturable quantum hardware.\n- The paper assesses both the opportunities and limitations of integrating 2D materials into CMOS‑compatible quantum chips.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16261": {
-    "title": "Breaking the Wiedemann-Franz limit in thermoelectrics via separated flat bands",
-    "summary": "- Uses energy‑dependent scattering in flat‑band materials (e.g., monolayer Ni₃In) to decouple electronic thermal and electrical conductivities, violating the Wiedemann‑Franz law.\n- Achieves a boxcar‑shaped transport distribution near the Fermi level, yielding high Seebeck coefficient and conductivity while suppressing electronic heat conduction.\n- Analyzes ~50 000 data sets in a zT vs. S² plot to identify anomalously low Lorenz numbers, highlighting new physics or measurement artifacts.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16277": {
-    "title": "Current - voltage characteristics in magnetic field for layered superconductor with intrinsic pinning of Josephson vortices",
-    "summary": "- Transverse Hall voltage Uy measured in Nd₂₋ₓCeₓCuO₄ films under orthogonal E and B fields.\n- Josephson vortices across CuO₂ layers exhibit exponential jc(B) from intrinsic pinning, unlike Abrikosov vortices.\n- Depinning at Bc triggers vortex creep, which transitions to flux‑flow at Bf.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16311": {
-    "title": "An improved auxiliary boson method for quantum dots with finite Coulomb interaction U",
-    "summary": "- Refines Kotliar–Ruckenstein auxiliary‑boson method for finite‑\\(U\\) quantum dots in the Kondo regime.\n- Enhances accuracy of strong‑correlation treatment while keeping analytical tractability.\n- Benchmarks against NRG confirm reliable transport predictions for nanoscale systems.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16438": {
-    "title": "Analytical solutions to the non-equilibrium Green's functions in large-$q$ SYK models",
-    "summary": "- Closed‑form Green’s functions for every time block in a large‑\\(q\\) SYK quench between non‑commuting \\(q/2\\)-body Hamiltonians.\n- Exact temperature update rule derived from a simple proportionality \\(\\epsilon_1 \\propto \\epsilon_0\\).\n- Proof that heating is inevitable (second law) via a Cauchy–Schwarz inequality.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16587": {
-    "title": "Hartree-Fock Density-Matrix Renormalization Group for Very Long Chains",
-    "summary": "- Reformulates Hartree–Fock as a DMRG sweep of a single Slater determinant with density–density interactions.\n- Compresses occupied states and long‑range Coulomb terms separately, reducing each sweep to a small local Fock problem while retaining exchange.\n- Enables converging 100 000‑electron hydrogen chains (8 M basis functions) in ~2 h on a 64‑GB Mac mini, with work per sweep scaling linearly with chain length.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.17080": {
-    "title": "La substitution studies on the heavy-fermion superconductor CeRh$_2$As$_2$",
-    "summary": "- La substitution expands the lattice (~‑3 GPa), lowers the Kondo scale (T*max↓) while preserving Ce³⁺ valence and non‑Fermi‑liquid behavior.\n- Both Tc and T₀ drop below 1 K for x > 05, showing strong disorder‑induced pair breaking.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16108": {
-    "title": "Large-scale quantum simulations of dissipative spin-1/2 Heisenberg chains",
-    "summary": "- Simulated 50‑site dissip",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16130": {
-    "title": "Single-Instance Observables in the Sachdev-Ye-Kitaev Model",
-    "summary": "- Diagrammatic expansion for thermal expectation values of low‑weight Majorana strings in a fixed SYK realization, organized in powers of \\(N^{-1/2}\\) and evaluable with classical resources polynomial in \\(N\\).\n- Extension to arbitrary imaginary‑time and short real‑time correlations, with excellent agreement to exact diagonalization up to \\(N=24\\) in the four‑body SYK model.\n- Application to the Maldacena–Qi model reveals a nearby SYK‑like Hamiltonian whose thermofield double state has higher fidelity with the MQ ground state than the original SYK thermofield double.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16132": {
-    "title": "Exact group invariant scar towers in two dimensional gauge theories",
-    "summary": "- Constructed exact scar towers in 2D gauge theories with two flavors of massless fermions via a gauge‑neutral η‑pairing operator.\n- Scar states exhibit low entanglement, long‑range pair correlations, and map under charge conjugation to a coherent flavor mode with Josephson‑like dynamics.\n- Finite fermion masses mix the protected pair and destroy the tower, but the construction applies universally across many lattice field theories.",
-    "timestamp": "2026-09-16"
-  },
-  "2609.16140": {
-    "title": "Designs without disorder: unitary $k$-designs from a single-site bulk defect",
-    "summary": "- A single O(bulk defect in an integrable XXZ chain produces approximate unitary k‑designs via a two‑Pauli‑kick protocol with temporal sampling.\n- Design formation is governed by symmetry‑preserving Pauli strings with a specific domain‑wall count; exhaustive search finds many such kicks in the chaotic regime but none in the integrable limit.\n- The mechanism remains effective for weak bulk defects as system size increases, whereas boundary defects do not generate designs.",
-    "timestamp": "2026-09-16"
-  },
   "2609.17646": {
     "title": "Robust and Efficient AI Frameworks for Scalable Material Design and Property Prediction",
     "summary": "- Introduces AI frameworks (CrysXPP, CrysGNN, CrysMMNet) for scalable, transferable crystal property prediction via unsupervised/self‑supervised graph learning and multimodal text integration.\n- Presents TGDMat, a text‑guided joint diffusion model that generates crystal lattices, atomic types, and coordinates while embedding textual structural knowledge.\n- Aims to accelerate crystalline materials discovery by reducing reliance on costly DFT calculations and limited labeled data.",
@@ -5468,5 +5383,100 @@
     "title": "MacMahon necklaces meet Motzkin spin chains",
     "summary": "- Colored Motzkin chains with periodic boundaries possess a highly degenerate zero‑energy ground‑state manifold organized by MacMahon necklaces (cyclic equivalence of unmatched color sequences).\n- Each necklace labels a pair of ground states (up‑type and down‑type), plus balanced and maximally unmatched product states, yielding an exact count and charge‑sector distribution.\n- The paper constructs explicit ground‑state wavefunctions, determines their momenta, verifies the counting numerically, and derives exact spin‑wave excitations for necklaces with one flat step.",
     "timestamp": "2026-12-14"
+  },
+  "2612.19060": {
+    "title": "Multi-Harmonic Josephson Dynamics from Symmetry-Invariant Conversion Channels with an Application to CP-Sensitive Cooper-Pair Conversion",
+    "summary": "- Basis‑invariant framework for multi‑harmonic Josephson dynamics via symmetry‑allowed conversion channels classified by integer phase‑winding numbers.\n- Two winding‑number channels (q = 1, in a neutron–antineutron Cooper‑pair system produce single‑ and double‑pair conversions with ΔB = −4, −\n- Harmonic interference modifies transition probabilities, oscillation timescales, current‑phase relations, and CP‑sensitive responses.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19133": {
+    "title": "Finite Temperature Axion Electrodynamics, Dyons, and Anomalies in Topological Insulators",
+    "summary": "- Derived finite‑temperature static surface Hall conductivity and charge penetration for a 3D topological/axion insulator with a complex bulk Dirac mass.\n- Showed higher Landau levels cancel via an anticommuting symmetry, leaving the lowest level equivalent to a Dirac monopole partial wave at boundary angle \\(-\\theta\\).\n- Found the effective axion angle becomes a smooth \\(2\\pi\\)-periodic function of \\(\\theta\\), crossing over from linear thermal smoothing near \\(\\theta=\\pi\\) to a global \\(\\sin\\theta\\) law above the bulk mass scale, confirmed by finite‑bandwidth slab calculations.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19149": {
+    "title": "Strongly screened Yukawa fluids: Benchmark thermodynamics and the soft-to-hard interaction crossover",
+    "summary": "- MD simulations of strongly screened Yukawa fluids (κ = 5–confirm a hard‑sphere variational reference with high precision for excess energy and pressure.\n- The ion‑sphere model fails; Rosenfeld‑Tarazona scaling remains valid but with a modified thermal term, and an effective inverse‑power‑law exponent is extracted.\n- Excess entropy from the variational approach and MD data agree, providing benchmarks for complex plasmas, colloids, and soft‑to‑hard interaction crossover systems.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19156": {
+    "title": "Equilibrium thermodynamics across continuous spectral dimensions",
+    "summary": "- Built a smooth family of lattice dispersions for continuous spectral dimension \\(D>0\\) that reproduces the nearest‑neighbor spectrum at each integer \\(D\\).\n- Determined free‑energy limits for spherical, collective, large‑\\(n\\) \\(O(n)\\), and ideal‑boson models, revealing spectral‑moment thresholds at \\(D=2\\) and \\(D=4\\).\n- Analyzed the \\(D\\to4\\) crossover: the dimension derivative of \\(\\log\\) susceptibility/d",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19161": {
+    "title": "A denominator-weighted thermodynamic formalism for the Collatz map",
+    "summary": "- Introduces a denominator‑weighted thermodynamic formalism for the Collatz map, using logarithms of reduced denominators as a non‑additive potential.\n- Derives an explicit two‑branch pressure with first‑order coexistence, exponential suppression of intermediate sectors, and critical fluctuations via a centered cyclic deletion counting scheme.\n- Provides finite‑interval Haar transfer error bounds, shows multiplicative survival equals exact non‑descent beyond a polynomial cutoff, and connects the pressure to integer trajectory statistics.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19162": {
+    "title": "Emptiness formation in the XXZ spin chain: a hydrodynamic solution",
+    "summary": "- Constructed the full hydrodynamic instanton for the emptiness formation probability in the gapless XXZ chain at zero field.\n- Determined down‑spin density, imaginary‑time current, and explicit frozen‑region boundaries for fully polarized up or down sectors.\n- Showed the instanton action reproduces the known leading EFP rate, extending the hydrodynamic method to non‑Galilean integrable systems.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19201": {
+    "title": "Living Mechanical Metamaterials Access an Inverse-Ashby Regime, Self-heal, and Power Wireless Sensing",
+    "summary": "- Living mechanical metamaterials fuse architected lattices with fungal growth, achieving an inverse‑Ashby regime where stiffness ↑ while density ↓ over 30 days.\n- Active fungal colonization drives mechanical evolution; heat‑killed controls show minimal change, and the material self‑heals damage via regrowth.\n- A triboelectric lattice variant enables self‑powered wireless sensing, integrating energy harvesting with sensing.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19205": {
+    "title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
+    "summary": "- Developed high‑dimensional neural network potentials for amorphous Si/graphene interfaces, graphene, and bulk Si trained on DFT/ab‑initio data.\n- Achieved test RMSE of ~1 meV/atom (energies) and ~100 meV/Å (forces) with minimal generalization gaps.\n- Validated on independent structures, confirming transferability for large‑scale simulations of Si/graphene heterostructures.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19247": {
+    "title": "Girvin-MacDonald-Platzman Algebras in Multiband Systems",
+    "summary": "- Extends the GMP algebra theorem from single‑band to multiband systems.\n- Projected density operators split into single‑band GMP algebras iff \\(n\\mid C_{\\text{tot}}\\); otherwise folded Landau levels appear.\n- Alternative element‑wise closing algebras resemble GMP and occur only for Landau‑level multiplets with nonzero Berry curvature.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19262": {
+    "title": "A Magnetotransport Database for Nonmagnetic Materials Based on First-Principles Calculations",
+    "summary": "- Developed a searchable first‑principles database of finite‑field magnetoresistance, Hall effect, and angular dependence for 702 nonmagnetic metals/semimetals.\n- Calculations combine DFT, Wannier Hamiltonians, and semiclassical Boltzmann transport to yield Fermi surfaces and transport properties resolved by field direction, rotation plane, temperature, chemical‑potential shift, and resistivity component, with Fourier descriptors for angular responses.\n- Validated against Bi, YSb, MoAlB, and predicted WAlB MR; found cubic materials exhibit the lowest angular anisotropy, while noncubic systems show broader anisotropy distributions.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19367": {
+    "title": "Orbital current, excitonic, and flux phases in an interacting two-dimensional topological model",
+    "summary": "- Flux (loop‑current) phase appears for generic complex order‑parameter phase, breaking time‑reversal and inversion and producing a finite anapole moment.\n- Competing phases: a topological semi‑metal with orbital currents but no net bond charge transport, and a gapped excitonic phase that preserves time‑reversal symmetry.\n- The phase diagram varies with interaction strength, hybridization, band splitting, doping, and temperature; transitions can be continuous or first‑order, with large specific‑heat jumps at hidden‑order transitions.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19441": {
+    "title": "Interplay of moir\\'e confinement and quantum geometry in paired Wigner crystals",
+    "summary": "- Honeycomb moiré confinement stabilizes paired Wigner crystals at νₘ=1/3 and 1/\n- Exact diagonalization and variational analysis map the problem to a two‑electron quantum‑dot system.\n- Strong correlations, moiré potential, and band quantum geometry favor chiral spin‑triplet pairs with one unit of orbital angular momentum.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19450": {
+    "title": "Long-lived spin demons in layered altermagnetic metals",
+    "summary": "- Predict long‑lived spin‑demons in layered altermagnets as acoustic plasmon modes from out‑of‑phase band oscillations.\n- Show that magnetic field plus altermagnetism (or suppressed interlayer tunneling) raises quality factors to tens, producing sharp energy‑loss peaks.\n- Find these modes survive to a few % \\(T_F\\) and should be observable in quasi‑2D altermagnets such as KV₂Se₂O and RbV₂Te₂O.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19526": {
+    "title": "Full diagonalization scheme for correlated quantum systems based on cluster-projected matrix product state with tree network",
+    "summary": "- Tree‑tensor‑network CPMPS builds the Hilbert space site‑by‑site, grouping nearby‑energy eigenstates into branches to keep each subspace dimension ≤ D.\n- Memory and runtime scale as O(N d D²) and O(d^N D²), dramatically improving over dense diagonalization O(d^{2N})/O(d^{3N}).\n- Applied to a 30‑site spin‑½ Heisenberg chain (2³⁰ states), yielding full density‑of‑states profiles and arbitrarily long‑time real‑time dynamics.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19638": {
+    "title": "Microscopic mechanism for itinerant altermagnetism",
+    "summary": "- Superexchange between sublattices drives itinerant altermagnetism, shown by Curie–Weiss susceptibility and finite compressibility.\n- In the critical regime altermagnetic correlations decay exponentially; anisotropic exchange yields a 2D Ising‑like transition with spin‑dependent Fermi surfaces.\n- Strong inter‑sublattice repulsion produces intermediate‑temperature orbital order and a possible metal–insulator transition.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19847": {
+    "title": "Rigorous lower bound on the Mott gap in the Hubbard model on arbitrary graphs",
+    "summary": "- Explicit Mott‑gap lower bound Δ = √[(U/2 – W)² – 2W²] for U > 2(1+√W on any graph.\n- Derived via Peierls‑type energy‑entropy argument on closed space‑time trajectories; bound is volume‑independent and requires no many‑body spectral gap.\n- Implies T = 0 incompressibility for |μ – U/2| < Δ, exponentially small flux‑induced energy change on a torus, and analogous results for the attractive Hubbard model.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.19904": {
+    "title": "Continuous-time quantum Monte Carlo method for the transverse-field Ising model: algorithmic developments and benchmarks",
+    "summary": "- Introduced time‑only and geometric cluster updates to the continuous‑time QMC for the transverse‑field Ising model, improving efficiency over the original Wolff cluster.\n- Benchmarked the method against discrete‑time simulations, confirming accurate results for observables, criticality, and imaginary‑time dynamics in 2D.\n- Demonstrated robustness in the frustrated \\(J_1\\)-\\(J_2\\) model, suggesting applicability to more complex fermion‑spin systems.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.20042": {
+    "title": "Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems",
+    "summary": "- Neural‑network backflow RVB ansatz learns a backflow transformation of the pairing matrix, extending standard NQS.\n- Exactly reproduces ground states of the Kitaev honeycomb and rotated cluster models, where conventional NQS fail.\n- With a $\\mathbb{Z}_2$ Dirac spin‑liquid bias, achieves state‑of‑the‑art variational energy for the $J_1$–$J_2$ Heisenberg model on a $10\\times10$ lattice at $J_2/J_1=5$.",
+    "timestamp": "2026-12-15"
+  },
+  "2612.20410": {
+    "title": "Self-Intercalation induced Triple-$Q$ Noncoplanar Magnetic Order with Local Scalar Spin Chirality in van der Waals Cr$_{4.92}$Te$_{8}$",
+    "summary": "- Self‑intercalation in Cr₄.₉₂Te₈ generates four inequivalent Cr sublattices, enabling tunable exchange pathways.\n- The compound orders ferromagnetically below 165",
+    "timestamp": "2026-12-15"
   }
 }
