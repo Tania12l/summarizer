@@ -1,54 +1,4 @@
 {
-  "2609.20813": {
-    "title": "Statistics, 't Hooft Anomaly, and the Else-Nayak Index: a careful comparison of concepts",
-    "summary": "- Highlights flaws in using symmetry patch operators to link anomalies with topological statistics.\n- Demonstrates that symmetric hopping operators (commuting with symmetry) establish a one‑to‑one correspondence between statistics and anomalies.\n- Interprets this relation through boundary matter coupled to a DW gauge field, where symmetry equals residual gauge invariance after fixing the background.",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20802": {
-    "title": "Locally optimized variational evolution for quantum many-body systems",
-    "summary": "- Variational evolution principle replaces global fidelity with a cost on local reduced density matrices, targeting local observables’ intrinsic complexity.\n- Implemented via locally optimized matrix‑product states, producing closed‑form equations of motion that preserve short‑time coherence and exploit thermalisation.\n- Quantum‑classical hybrid algorithm validated on Quantinuum H2 and IBM Heron processors, reproducing characteristic local dynamics.",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20767": {
-    "title": "Spacetime Dynamics of Altermagnetic Magnons",
-    "summary": "- Real‑space spreading of a localized spin excitation shows a cross‑shaped pattern inside an otherwise circular wavefront, revealing altermagnetic order.\n- Finite next‑nearest‑neighbor coupling \\(J_2\\) splits magnon branches and induces direction‑dependent group velocities; reversing the sign of \\(J_2\\) rotates the anisotropic pattern by \\(90^\\circ\\) and boosts propagation speeds.\n- These spacetime dynamics provide a complementary, real‑space probe for identifying unconventional magnetic order in solids and synthetic quantum systems.",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20755": {
-    "title": "Engineering Weak Universality with Quantum Dots",
-    "summary": "- Quantum‑dot architectures realize Ashkin‑Teller and XYZ/8‑vertex models using resonator‑mediated and Coulomb interactions.\n- Tunable critical exponents along the Ashkin‑Teller and eight‑vertex lines, linked by a duality between local order and topological strings.\n- Measurable exponent shifts (~10 % for Ashkin‑Teller, larger for eight‑vertex) in short chains, surpassing experimental uncertainties.",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20597": {
-    "title": "Lyapunov-controlled thermalization: an exact real-time example",
-    "summary": "- KMS satisfaction after a drive stops does not guarantee equilibrium; hidden memory persists.\n- In a large‑N, large‑q SYK quench, post‑quench correlators are thermal, yet a second quench reveals initial‑state memory via pre‑quench‑time correlators.\n- The decay of this nonequilibrium witness is governed by the Lyapunov exponent λ_L, setting the timescale for effective thermal indistinguishability.",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20526": {
-    "title": "Multiconfigurational Analysis of Local Electronic Structure of $\\mathrm{RuO_2}$ Using Relativistic Embedded Clusters",
-    "summary": "- SA‑CASSCF/NEVPT2+SOC on RuO₂ shows 4d orbit",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20502": {
-    "title": "Unconstrained compact lattice QED$_{2+1}$ coupled to phonons: Gauss sectors, orthogonal semimetal, and deconfined criticality",
-    "summary": "- Unconstrained compact QED$_{2+1}$ with phonons favors the physical Gauss sector, driving confinement and symmetry breaking.\n- An orthogonal semimetal (OSM) phase appears where fermions shed gauge charge, mixing Gauss sectors; enforcing Gauss’s law destabilizes OSM and introduces AFM/VBS monopoles.\n- Transitions from OSM to AFM/VBS display deconfined quantum criticality, showing that deconfinement in compact QED$_{2+1}$ is unstable to AFM or V",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20472": {
-    "title": "Collective Charge-\\(2e\\) Bosonic Excitations in Charge-Ordered Systems",
-    "summary": "- Defines “bichargons”: two degenerate, gapped bosonic modes carrying ±2 e charge in a charge‑ordered state.\n- Thermal bichargons give a Seebeck response when",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20434": {
-    "title": "Non-Thermal Effects in Fermionic Atoms Coupled to Open Cavities",
-    "summary": "- Fermionic Fermi‑Hubbard model coupled to an open cavity reaches a non‑thermal steady state with a non‑thermal distribution.\n- This distribution cancels the heat current between fermions and cavity, and in some regimes an effective low‑frequency temperature can be defined.\n- Weak Hubbard interactions drive a crossover to equilibrium, while cavity fluctuations reshape the mean‑field superradiance phase diagram.",
-    "timestamp": "2026-09-19"
-  },
-  "2609.20432": {
-    "title": "Emergent Surface Kondo Flat Band Driven by Competing Interactions in a Topological Ferromagnet",
-    "summary": "- Magnetism drives spontaneous spatial separation of distinct correlated electronic phases within a single crystal.\n- Bulk UAsS is a metallic ferromagnet with moderate band renormalization and a topological electronic structure featuring nodal lines and Weyl points.\n- Surface‑sensitive ARPES and STM/STS uncover a Kondo flat band, revealing a strongly correlated surface state absent in the bulk.",
-    "timestamp": "2026-09-19"
-  },
   "2609.20908": {
     "title": "Deformation-induced amorphous complexion transitions elevate strength and ductility",
     "summary": "- Plastic deformation at room temperature creates amorphous intergranular films in CuZr nanocrystals, mainly at incoherent twin boundaries.\n- These films show short‑ to medium‑range order gradients, forming metallic‑glass‑like cores that enhance strength and toughness.\n- The transition doubles yield strength, fracture strain, and tensile toughness versus a reference alloy.",
@@ -5473,5 +5423,50 @@
     "title": "Angle-dependent magnetoresistance and size effects in ultraclean CaVO$_3$ thin films",
     "summary": "- Linear, angle‑dependent MR up to 7 T with a dominant two‑fold symmetry, indicating strong thin‑film effects.\n- MR amplitudes are markedly larger than bulk: 58 % (perpendicular), 48 % (transverse), 22 % (longitudinal) at 5 K.\n- Fine angular features (few‑percent, four‑ and two‑fold) arise from Fermi‑surface anisotropy and surface scattering.",
     "timestamp": "2026-12-17"
+  },
+  "2612.29440": {
+    "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+    "summary": "- Lattice surgery on Hopf‑algebra surface codes implements Hopf–Frobenius operations (multiplication, coaction) via patch merge and split.\n- Boundary defect variations produce H‑comodule Frobenius algebras; compatible sectors assemble into a weak Hopf algebra, recovering twisted, quasi‑Hopf, and superalgebra structures (e.g., D₄, double‑semion).\n- The resulting surgery maps serve as tensors for symmetry operators and Hamiltonians, enabling simulation of gapped phases and transitions on logical qudits.",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29417": {
+    "title": "Continuous non-invertible symmetries in the Potts model",
+    "summary": "- 1+1D Q‑state Potts (Q≥hosts continuous non‑invertible symmetries from quantum permutation groups.\n- These symmetries commute with the Hamiltonian off‑criticality and survive disorder, explaining extra excited‑state degeneracies.\n- For Q≥5 they lead to Hilbert‑space fragmentation.",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29407": {
+    "title": "Broad Hierarchy of Relaxation Times at the Edge of Ergodicity Breaking in the Imbrie Model",
+    "summary": "- GPU‑accelerated Chebyshev propagation simulates exact long‑time dynamics of the Imbrie model up to \\(L=30\\), resolving each spin’s relaxation time \\(\\tau_j\\).\n- At strong disorder \\(W\\), \\(\\tau_j\\) follows a broad power‑law \\(P(\\tau_j)\\propto\\tau_j^{-z}\\) (\\(1<z\\le2\\)); typical \\(\\tau_j\\sim1/W\\) and size‑independent up to \\(W_c\\simeq5\\), then grows exponentially with \\(",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29366": {
+    "title": "Trapping and lensing of magnons from real-space quantum geometry",
+    "summary": "- Real‑space symplectic quantum metric of magnons governs trapping and lensing in collinear ferromagnets.\n- Rotating anisotropy axes (no spin tilt) generates this metric; its trace at band minima yields a potential whose sign depends on the partner dispersion.\n- In linear spin‑wave theory on a square lattice, a single rotated axis binds magnons only for orthogonal neighbors, and the metric also causes beam deflection proportional to the binding‑energy coupling.",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29365": {
+    "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",
+    "summary": "- QC‑AFQMC couples quantum‑generated trial states in an active space with classical phaseless AFQMC to reach full‑space ground states.\n- Improving trial‑state quality (high ground‑state overlap) lowers both energy error and the number of imaginary‑time steps needed.\n- Hydrogen‑chain benchmarks demonstrate that near‑unity trial overlap yields rapid cost reductions, enabling scalable, high‑accuracy treatment of large strongly correlated systems.",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29354": {
+    "title": "Search for a gapped $\\mathbb{Z}_2$ spin liquid at the stripe-to-spiral transition of the triangular-lattice $J_1$-$J_2$ Heisenberg antiferromagnet",
+    "summary": "- Uses a coarse‑grained PEPS ansatz to map the stripe‑to‑spiral transition in the spin‑½ J₁–J₂ triangular‑lattice Heisenberg model for J₂/J₁ ≥\n- Finds stripe order survives up to J₂/J₁ ≈ 45, then smoothly evolves into a 120° spiral as J₂/J₁→∞, with an ordered moment ≈ 60 % of the classical value.\n- Provides no evidence for a gapped Z₂ spin liquid; magnetic order persists across the transition, contradicting large‑N predictions.",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29331": {
+    "title": "Classification of quantum codes from symmetry and duality",
+    "summary": "- Classifies equivariant quantum codes satisfying Poincaré duality, extending beyond commutative translation symmetry.\n- Proves these codes are equivalent to copies of homological (toric‑like) codes via constant‑depth Clifford circuits, even in hyperbolic space.\n- Gives constructive proof with explicit depth bounds, generalizing to prime‑dimensional qudits and metacheck stabilizer codes.",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29239": {
+    "title": "Effective exchange magnetic field of a spin-asymmetric Anderson impurity",
+    "summary": "- Calculated exchange field of spin‑polarized Anderson impurity with NRG, covering intermediate valence where perturbation fails.\n- Compared and improved perturbative formulas, showing their limited validity.\n- Established a quantitative benchmark for extracting exchange fields from spectroscopic measurements.",
+    "timestamp": "2026-12-18"
+  },
+  "2612.29097": {
+    "title": "Topological magnetization and the energetics of spin skyrmions in moiré Chern bands",
+    "summary": "- Skyrmion/antiskyrmion energies in Chern insulators: \\(E_{\\pm}=4\\pi\\rho_s\\mp\\mathcal{M}_T\\), with \\(\\mathcal{M}_T\\) odd in winding number.\n- Developed efficient Hartree‑Fock methods to compute spin stiffness \\(\\rho_s\\) and topological magnetization \\(\\mathcal{M}_T\\).\n- In twisted monolayer‑bilayer graphene (\\(C=\\pm2\\)), \\(\\mathcal{M}_T\\approx4\\pi\\rho_s\\), making skyrmions energetically favorable for one doping sign.",
+    "timestamp": "2026-12-18"
   }
 }
