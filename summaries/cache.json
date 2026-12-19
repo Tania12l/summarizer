@@ -5468,5 +5468,10 @@
     "title": "Topological magnetization and the energetics of spin skyrmions in moiré Chern bands",
     "summary": "- Skyrmion/antiskyrmion energies in Chern insulators: \\(E_{\\pm}=4\\pi\\rho_s\\mp\\mathcal{M}_T\\), with \\(\\mathcal{M}_T\\) odd in winding number.\n- Developed efficient Hartree‑Fock methods to compute spin stiffness \\(\\rho_s\\) and topological magnetization \\(\\mathcal{M}_T\\).\n- In twisted monolayer‑bilayer graphene (\\(C=\\pm2\\)), \\(\\mathcal{M}_T\\approx4\\pi\\rho_s\\), making skyrmions energetically favorable for one doping sign.",
     "timestamp": "2026-12-18"
+  },
+  "2612.29188": {
+    "title": "Hidden Order Near the Spin-1/2 Honeycomb Lifshitz Point in Metallic Ce2Zn17",
+    "summary": "- Ce₂Zn₁₇ realizes a spin‑½ honeycomb J₁–J₂ antiferromagnet near the Lifshitz point (J₂/J₁≈via RKKY interactions, exhibiting hidden order.\n- A 59 K transition shows no magnetic Bragg peaks; in‑plane pseudospins are neutron‑invisible, while c‑axis excitations reveal k = 0 antiferromagnetism with higher‑rank multipoles.\n- Inelastic neutron spectra fit anisotropic XXZ models with large 1/S corrections, indicating interlayer couplings stabilize the in‑plane order",
+    "timestamp": "2026-12-19"
   }
 }
