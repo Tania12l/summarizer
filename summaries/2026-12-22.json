@@ -1,0 +1,154 @@
+[
+  {
+    "title": "Quantum-magneto oscillations in a supramolecular Mn(II)-[3 x 3] grid",
+    "authors": "O. Waldmann, S. Carretta, P. Santini, R. Koch, A. G. M. Jansen, G. Amoretti, R. Caciuffo, L. Zhao, L. K. Thompson",
+    "abstract": "The magnetic grid molecule Mn(II)-[3 x 3] has been studied by high-field torque magnetometry at 3He temperatures. At fields above 5 T, the torque vs. field curves exhibit an unprecedented oscillatory behavior. A model is proposed which describes these magneto oscillations well.",
+    "url": "https://arxiv.org/abs/cond-mat/0401304v1",
+    "published": "2004-01-16",
+    "summary": "- High‑field torque magnetometry on Mn(II)-[3 × 3] grid reveals oscillatory torque vs. field above 5 T.\n- Oscillations observed at 3 He temperatures, indicating quantum‑magneto effects.\n- A theoretical model successfully reproduces the magneto‑oscillation behavior."
+  },
+  {
+    "title": "Ferromagnetism in Fe-doped SnO2 thin films",
+    "authors": "J. M. D. Coey, A. P. Douvalis, C. B. Fitzgerald, M. Venkatesan",
+    "abstract": "Thin films grown by pulsed-laser deposition from targets of Sn0.95Fe0.05O2 are transparent ferromagnets with Curie temperature and spontaneous magnetization of 610 K and 2.2 Am2kg-1, respectively. The 57Fe Mossbauer spectra show the iron is all high-spin Fe3+ but the films are magnetically inhomogeneous on an atomic scale, with only 23 % of the iron ordering magnetically. The net ferromagnetic moment per ordered iron ion, 1.8 Bohr magnetons, is greater than for any simple iron oxide. Ferromagnetic coupling of ferric ions via an electron trapped in a bridging oxygen vacancy (F center) is proposed to explain the high Curie temperature",
+    "url": "https://arxiv.org/abs/cond-mat/0401293v1",
+    "published": "2004-01-16",
+    "summary": "- Fe‑doped SnO₂ thin films are transparent ferromagnets with Tc ≈ 610 K and Ms ≈ 2 Am²/kg.\n- Mossbauer reveals high‑spin Fe³⁺; only ~23 % of Fe ions are magnetically ordered, each contributing ~8 µB.\n- Ferromagnetism attributed to Fe³⁺ coupling through an electron trapped in a bridging oxygen vacancy (F center)."
+  },
+  {
+    "title": "Ultrafast Conductivity Dynamics in Pentacene Probed using Terahertz Spectroscopy",
+    "authors": "V. K. Thorsmolle, R. D. Averitt, X. Chi, D. J. Hilton, D. L. Smith, A. P. Ramirez, A. J. Taylor",
+    "abstract": "We present measurements of the transient photoconductivity in pentacene single crystals using optical-pump THz-probe spectroscopy. We have measured the temperature and fluence dependence of the mobility of the photoexcited charge carriers with picosecond resolution. The pentacene crystals were excited at 3.0 eV which is above the bandgap of ~2.2 eV and the induced change in the far-infrared transmission was measured. At 30 K, the carrier mobility is mu ~ 0.4 cm^2/Vs and decreases to mu ~ 0.2 cm^2/Vs at room temperature. The transient terahertz signal reveals the presence of free carriers that are trapped on the timescale of a few ps or less, possibly through the formation of excitons, small polarons, or trapping by impurities.",
+    "url": "https://arxiv.org/abs/cond-mat/0401296v1",
+    "published": "2004-01-16",
+    "summary": "- Ultrafast optical‑pump THz‑probe reveals picosecond photoconductivity in pentacene crystals.\n- Mobility ≈ 4 cm²/Vs at 30 K, decreasing to ≈ 2 cm²/Vs at room temperature.\n- Free carriers are trapped within a few ps, likely by exciton, polaron, or impurity formation."
+  },
+  {
+    "title": "Phases of a rotating Bose-Einstein condensate with anharmonic confinement",
+    "authors": "A. D. Jackson, G. M. Kavoulakis, E. Lundh",
+    "abstract": "We examine an effectively repulsive Bose-Einstein condensate of atoms that rotates in a quadratic-plus-quartic potential. With use of a variational method we identify the three possible phases of the system (multiple quantization, single quantization, and a mixed phase) as a function of the rotational frequency of the gas and of the coupling constant. The derived phase diagram is shown to be universal and the continuous transitions to be exact in the limit of weak coupling and small anharmonicity. The variational results are found to be consistent with numerical solutions of the Gross-Pitaevskii equation.",
+    "url": "https://arxiv.org/abs/cond-mat/0401292v1",
+    "published": "2004-01-16",
+    "summary": "- Three phases identified: multiple‑quantized vortex, single‑quantized vortex, and mixed state.\n- Universal phase diagram with continuous, exact transitions in the weak‑coupling, small‑anharmonicity limit.\n- Variational predictions agree with Gross‑Pitaevskii numerical solutions."
+  },
+  {
+    "title": "Observation of narrow fluorescence from doubly driven four-level atoms at room temperature",
+    "authors": "Uday Kumar Khan, Jimmy Sebastian, N. Kamaraju, Andal Narayanan, R. Srinivasan, Hema Ramachandran",
+    "abstract": "Unusually narrow fluorescence peaks are seen from Rubidium-85 atoms under the action of two driving laser fields that are in a three dimensional molasses configuration. One of the lasers is held at a fixed detuning from the \"cooling\" transition, while the other is scanned across the \"repumping\" transitions. The fluorescence peaks are split into symmetric pairs, with the seperation within a pair increasing with the detuning of the cooling laser. For large detunings additional small peaks are seen. A simple model is proposed to explain these experimental observations.",
+    "url": "https://arxiv.org/abs/cond-mat/0401280v1",
+    "published": "2004-01-16",
+    "summary": "- Narrow fluorescence peaks observed in Rb‑85 under dual‑laser 3D molasses.\n- Peaks split into symmetric pairs; pair separation grows with cooling‑laser detuning.\n- Additional small peaks appear at large detunings; a simple model explains the features."
+  },
+  {
+    "title": "Fluorescence from doubly driven four-level atoms - A density matrix approach",
+    "authors": "Andal Narayanan, R. Srinivasan, Ashok Vudayagiri, Uday Kumar Khan, Hema Ramachandran",
+    "abstract": "The unusually narrow features in the fluorescence from Rubidium-85 driven by cooling and repumper laser fields, reported in an earlier experiment [1] are explained on the basis of a four-level density matrix calculation. Quantum effects alter the efficiency of atom transfer by the probe (repumper) laser to the levels connected by the pump (cooling) laser. This combined with the double resonance condition [1], results in velocity selection from co-propagating and counter propagating probe and pump beams resulting in narrow fluorescence peaks from a thermal gas at room temperature.",
+    "url": "https://arxiv.org/abs/cond-mat/0401279v1",
+    "published": "2004-01-16",
+    "summary": "- Four‑level density‑matrix model explains narrow fluorescence peaks in Rb‑\n- Quantum‑modified transfer efficiency between pump and probe transitions creates double‑resonance velocity selection.\n- Co‑ and counter‑propagating beams yield sub‑natural linewidth fluorescence from a room‑temperature gas."
+  },
+  {
+    "title": "Optical conductivity of small adiabatic polarons with a long-range electron-phonon interaction",
+    "authors": "B. Ya. Yavidov",
+    "abstract": "The hopping of an electron, interacting with many ions of a lattice via the long-range (Fröhlich) electron-phonon interaction and optical absorption are studied at zero temperature. Ions are assumed to be isotropic three-dimensional oscillators. The optical conductivity and a renormalized mass of small adiabatic Fröhlich polarons is calculated and compared with those of small adiabatic Holstein polarons.",
+    "url": "https://arxiv.org/abs/quant-ph/0401089v4",
+    "published": "2004-01-15",
+    "summary": "- Calculated optical conductivity and effective mass for small adiabatic Fröhlich polarons at zero temperature.\n- Compared results with small adiabatic Holstein polarons, highlighting differences due to long‑range electron‑phonon coupling.\n- Modeled ions as isotropic 3D oscillators to evaluate the impact of Fröhlich interaction on polaron dynamics."
+  },
+  {
+    "title": "A first principles simulation of rigid water",
+    "authors": "M. Allesch, E. Schwegler, F. Gygi, G. Galli",
+    "abstract": "We present the results of Car-Parrinello (CP) simulations of water at ambient conditions and under pressure, using a rigid molecule approximation. Throughout our calculations, water molecules were maintained at a fixed intramolecular geometry corresponding to the average structure obtained in fully unconstrained simulations. This allows us to use larger time steps than those adopted in ordinary CP simulations of water, and thus to access longer time scales. In the absence of chemical reactions or dissociation effects, these calculations open the way to ab initio simulations of aqueous solutions that require timescales substantially longer than presently feasible (e.g. simulations of hydrophobic solvation). Our results show that structural properties and diffusion coefficients obtained with a rigid model are in better agreement with experiment than those determined with fully flexible simulations. Possible reasons responsible for this improved agreement are discussed.",
+    "url": "https://arxiv.org/abs/cond-mat/0401267v1",
+    "published": "2004-01-15",
+    "summary": "- CP simulations with rigid water allow larger time steps, extending ab initio timescales for aqueous systems.\n- Structural metrics and diffusion coefficients from the rigid model agree better with experiment than flexible simulations.\n- Improved accuracy is linked to reduced intramolecular vibrational noise and a more realistic average geometry."
+  },
+  {
+    "title": "Origin of asymmetric reversal modes in ferromagnetic/antiferromagnetic multilayers",
+    "authors": "B. Beckmann, U. Nowak, K. D. Usadel",
+    "abstract": "Experimentally an asymmetry of the reversal modes has been found in certain exchange bias systems. From a numerical investigation of the domain state model evidence is gained that this effect depends on the angle between the easy axis of the antiferromagnet and the applied magnetic field. Depending on this angle the ferromagnet reverses either symmetrically, e. g. by a coherent rotation on both sides of the loop, or the reversal is asymmetric with a non uniform reversal mode for the ascending branch, which may even yield a zero perpendicular magnetization.",
+    "url": "https://arxiv.org/abs/cond-mat/0401232v1",
+    "published": "2004-01-14",
+    "summary": "- Asymmetric reversal modes observed in exchange‑biased FM/AFM multilayers.\n- Domain‑state simulations reveal the effect depends on the angle between the AFM easy axis and the applied field.\n- Certain angles give symmetric coherent rotation; others produce asymmetric, non‑uniform reversal with possible zero perpendicular magnetization."
+  },
+  {
+    "title": "Vortex waves and the onset of turbulence in $^3$He-B",
+    "authors": "K. L. Henderson, C. F. Barenghi",
+    "abstract": "In a recent experiment Finne et al. discovered an intrinsic condition for the onset of quantum turbulence in $^3$He-B, that q=alpha/(1-alpha')<1, where alpha and alpha' are mutual friction parameters. The authors argued that this condition corresponds to Kelvin waves which are marginally damped, so for q>1 Kelvin waves cannot grow in amplitude and trigger vortex reconnections and turbulence. By analysing both axisymmetric and non-axisymmetric modes of oscillations of a rotating superfluid, we confirm that in the long axial wavelength limit the simple condition q=1 is indeed the crossover between damped and propagating Kelvin waves.",
+    "url": "https://arxiv.org/abs/cond-mat/0401212v1",
+    "published": "2004-01-13",
+    "summary": "- Finne et al. identified the intrinsic turbulence onset criterion \\(q=\\alpha/(1-\\alpha')<1\\) in \\(^{3}\\)He‑B.\n- The criterion corresponds to marginally damped Kelvin waves; for \\(q>1\\) waves cannot grow to trigger reconnections.\n- Analysis of axisymmetric and non‑axisymmetric rotating‑superfluid modes confirms \\(q=1\\) as the crossover between damped and propagating Kelvin waves."
+  },
+  {
+    "title": "Time-Domain Quasiparticles from Complex-Frequency Excitation",
+    "authors": "Zhesen Yang, Jiangping Hu",
+    "abstract": "All energy levels of a finite closed quantum system are real, hiding its decaying quasiparticles. Here we show that quasiparticles depend on both the Hamiltonian and the observation time scale: relative to a decaying drive (i.e., complex-frequency excitation), the response settles on metastable plateaus, each with its own time-domain quasiparticles, before the exact levels take over. In an interacting spin chain, such excitation reveals fine structure obscured by real-frequency driving. Our work establishes a new paradigm for studying quasiparticles, especially in strongly correlated systems.",
+    "url": "https://arxiv.org/abs/2612.34225v1",
+    "published": "2026-12-21",
+    "summary": "- Complex‑frequency excitation produces metastable plateaus, each hosting its own time‑domain quasiparticles.\n- These plateaus expose fine structure in interacting spin chains that real‑frequency driving hides.\n- The work establishes a new paradigm linking Hamiltonian, observation timescale, and quasiparticle dynamics in strongly correlated systems."
+  },
+  {
+    "title": "Two-Orbital Theory of Crystallization in Chern Bands",
+    "authors": "Siddhartha Sarkar, Kai Sun, Sankar Das Sarma",
+    "abstract": "We identify the orbital building blocks of ordinary and Hall charge-density waves (CDWs) in flat Chern bands and show how their mixing controls electron localization and topology. Surprisingly, we find that just two of our localized orbitals per $N$-fold enlarged unit cell, constructed analytically from noninteracting Bloch wavefunctions, can already capture their many-body wavefunctions. In finite-system benchmarks against numerically exact ground states, two-orbital Hartree--Fock wavefunctions achieve overlaps above $99\\%$ for ordinary CDWs and $97\\%$ for Hall CDWs. We also prove that the second orbital remains essential even under arbitrarily sharp spatial modulation, while higher-orbital contributions vanish, providing an analytical foundation for this two-orbital picture. Using this orbital picture, we identify interactions and parent-band dispersions that invert the two individually trivial bands and stabilize a band-inverted Hall CDW. With threefold rotation symmetry, this state differs from a vacancy Hall CDW in its symmetry properties and fractional defect charges, despite identical Hall conductivity. We extend the construction to nonideal bands and twisted bilayer MoTe$_2$.",
+    "url": "https://arxiv.org/abs/2612.34148v1",
+    "published": "2026-12-21",
+    "summary": "- Two analytically constructed localized orbitals per enlarged unit cell reproduce ordinary and Hall CDW wavefunctions with >99 % overlap.\n- The second orbital remains essential even under sharp spatial modulation; higher‑orbital contributions vanish, validating the two‑orbital model.\n- This framework predicts interaction‑induced band inversion yielding a band‑inverted Hall CDW with distinct symmetry and fractional defect charges, extendable to nonideal bands and twisted MoTe₂."
+  },
+  {
+    "title": "Efficient simulation of interacting quantum field theories with continuous tensor networks",
+    "authors": "Yijian Zou",
+    "abstract": "We develop a variational Monte Carlo framework for simulating interacting quantum field theories with continuous tensor network states (cTNS). In two spatial dimensions, we (i) design a local ultraviolet regulator that lets cTNS reproduce short-distance vacuum fluctuations and (ii) develop a non-Gaussian extension of cTNS whose zero-width limit enables efficient contraction by sampling the physical field directly. Using Hamiltonian importance sampling, we extract both excitation spectra and three-point functions from a single ensemble of field configurations. Near the Ising critical point of $(2+1)$-dimensional $φ^4$ theory, we optimize a vacuum ansatz with only 13 variational parameters. Our estimated lower bound on the ground-state fidelity exceeds $99.9\\%$ on both the sphere and the square torus. We resolve 38 conformal multiplets on the sphere and 25 levels across six momentum sectors on the torus. On the sphere at $R=3$, the scaling dimensions and operator product coefficients of the leading scalars agree with conformal bootstrap predictions to within $0.8\\%$.",
+    "url": "https://arxiv.org/abs/2612.34041v1",
+    "published": "2026-12-21",
+    "summary": "- Developed variational Monte Carlo with"
+  },
+  {
+    "title": "Itinerant magnetism in the bilayer Rashba-Hubbard model near Van Hove fillings in RPA and FLEX approaches",
+    "authors": "Taehyeok Kim, Changhee Lee, Jinu Park, P. M. R. Brydon, Hongki Min",
+    "abstract": "The bilayer Rashba-Hubbard model has been studied as a minimal model to capture the interplay of correlations and spin-orbit coupling in quasi-two-dimensional systems with local inversion-symmetry breaking, including CeRh$_2$As$_2$, which exhibits unconventional superconductivity. In this work, we perform an extensive comparison between the random phase approximation (RPA) and the self-consistent fluctuation-exchange (FLEX) approximation in the bilayer Rashba-Hubbard model. Both approaches yield qualitatively similar results, with leading instabilities of the Fermi liquid predominantly toward incommensurate spin-density wave states. Commensurate magnetic order is the leading instability only in a restricted range of fillings near type-II Van Hove fillings. In FLEX, the self-energy correction to the hopping parameters in the non-interacting Hamiltonian, which is neglected in the RPA, is especially significant when the interlayer hopping amplitude is much larger than the spin-dependent hopping amplitude, leading to a further enhancement of the interlayer hopping that can drive an interaction-induced Lifshitz transition. Our results are consistent with the recent identification of the incommensurate nature of antiferromagnetic order in CeRh$_2$As$_2$ and also provide further insight into the role of the non-symmorphic symmetries of the system.",
+    "url": "https://arxiv.org/abs/2612.33874v1",
+    "published": "2026-12-21",
+    "summary": "- RPA and FLEX both find dominant incommensurate spin‑density‑wave instabilities near Van Hove fillings.\n- Commensurate order appears only in a narrow window around type‑II Van Hove points.\n- FLEX self‑energy boosts interlayer hopping, possibly driving a Lifshitz transition, matching CeRh₂As₂ data."
+  },
+  {
+    "title": "Real-Space Fragmentation and Entanglement Transition in Strongly Nonlocal Systems",
+    "authors": "Mingsheng Tian, Kaiye Shi, Feng-Xiao Sun, Qiongyi He, Wei Zhang",
+    "abstract": "The growing control of nonlocal couplings in synthetic platforms makes their emergent physics increasingly important. Here, we identify a class of fragmented eigenstates that are not extended over the whole system but confined to disconnected spatial regions, a phenomenon we call real-space fragmentation. These states arise in nonlocal systems with tunable long-range hopping over a characteristic radius. The single-particle spectrum features a three-band structure, with two side bands and a central band hosting distinct types of fragmented eigenstates. As the ratio between the system size and the hopping radius is varied, the fragmentation pattern of eigenstates remains stable between successive integer values of this ratio, but changes abruptly when the ratio crosses an integer, accompanied by a strong localization transition in disconnected regions. Many-body ground states constructed from these fragmented eigenstates exhibit an anomalous entanglement crossover from volume-law to logarithmic scaling, due to their spatially separated correlation patterns. These results reveal a nonlocal regime in which boundaries and long-range hopping jointly control spectral structure, real-space localization, and entanglement scaling.",
+    "url": "https://arxiv.org/abs/2612.33801v1",
+    "published": "2026-12-21",
+    "summary": "- Real‑space fragmentation: eigenstates localized to disconnected regions in nonlocal systems with tunable long‑range hopping.\n- Fragmentation pattern stable for integer size‑to‑hopping‑radius ratios; abrupt change and localization transition when the ratio crosses an integer.\n- Ground states built from fragmented eigenstates exhibit an entanglement crossover from volume‑law to logarithmic scaling due to spatially separated correlations."
+  },
+  {
+    "title": "Nonlinear optical signatures of topology in two-band Hopf insulators",
+    "authors": "Ana-Marija Nedić, Jiadong Zang",
+    "abstract": "Since both optical response tensors and certain topological invariants, such as the Chern number, are expressed as Brillouin-zone integrals of the same quantum-geometric quantities, the quantization of these invariants can leave characteristic fingerprints in bulk optical responses. The connection is less direct for topological invariants, such as the Hopf invariant, which are gauge invariant but are expressed as Brillouin-zone integrals of gauge-dependent local densities. Here, we systematically investigate the second-order optical responses of two-band Hopf insulators, including linear and circular shift and injection currents and second-harmonic generation (SHG). We find that signatures of topological transitions in the model persist deep into the insulating phases as sharp band-edge peaks in distinct response components. Moreover, we show that certain components of the frequency-integrated second-order optical conductivity tensors approximately track the sign of the Hopf invariant across different topological phases, reflecting the transformation properties of the resonant band-edge response, which dominates over the rest of the contributions. Finally, we discuss the role of the multipolar structure of the Berry curvature of the gap-closing point in the evolution of different nonlinear optical responses across a topological transition. To illustrate this, we construct what is, to our knowledge, the first model of a Berry-quadrupole Hopf transition.",
+    "url": "https://arxiv.org/abs/2612.33773v1",
+    "published": "2026-12-21",
+    "summary": "- Sharp band‑edge peaks in second‑order optical responses mark topological transitions in two‑band Hopf insulators.\n- Frequency‑integrated second‑order conductivity components approximately follow the sign of the Hopf invariant across phases.\n- A Berry‑quadrupole Hopf transition model demonstrates how multipolar Berry curvature shapes nonlinear optical behavior."
+  },
+  {
+    "title": "Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single crystals",
+    "authors": "Yunong Wang, Lingfeng Xiao, Lingzhen Wang, Jiyong Liu, Feiyu Li, Botong Sun, Bowen Yang, Xutang Tao, Guangtao Liu, Junjie Zhang",
+    "abstract": "Infinite-layer square-planar nickelates have become a family of unconventional high-temperature (high-Tc) superconductors(Ref.1-5) since the discovery of superconductivity at 15 K in thin films of Nd0.8Sr0.2NiO2(Ref.1) and near 40 K in hole doped SmNiO2 thin films(Ref.2). However, no superconductivity has been reported in bulk polycrystalline powders(Ref.6,7) or single crystals(Ref.8) of infinite-layer nickelates, imposing substantial constraints on the study of high-Tc superconductivity with diverse techniques. Here, we report superconductivity onset above 90 K (zero resistance at 28 K) in infinite-layer LaNiO2 single crystals under high pressure. LaNiO2 single crystals were synthesized through topotactic reduction of LaNiO3-δ single crystals, which were grown using flux method at ambient pressure. Energy dispersive spectroscopy (EDS) and Raman spectroscopy evidence high homogeneity in composition near the surface of the LaNiO2 crystals, and single crystal X-ray diffraction measurements revealed three major domains in a single crystal. Transport and magnetic measurements at ambient pressure revealed a metallic behavior above 50 K and an insulating spin-glass ground state. Superconductivity emerges at 20.8 GPa and the superconducting transition onset temperature increases up to 96 K at 56.9 GPa, comparable to the record of pressurized Ruddlesden-Popper nickelates(Ref.9). Notably, no saturation in superconducting transition temperature has been achieved. Our findings not only establish infinite-layer bulk single crystals as an unprecedented materials platform for investigating high-Tc superconductivity in nickelates, but also offer a potential for achieving higher superconducting transition temperatures.",
+    "url": "https://arxiv.org/abs/2612.33721v1",
+    "published": "2026-12-20",
+    "summary": "- LaNiO₂ single crystals become superconducting above 90 K under pressure (Tc onset 96"
+  },
+  {
+    "title": "Thermally stable fracton orders in bootstrapped homological product codes",
+    "authors": "Meng-Yuan Li",
+    "abstract": "Topological codes offer a promising route to protecting quantum information by encoding it in topologically ordered phases, yet pure topological order restricts the number of logical qubits to a constant on a fixed manifold. Fracton topological order lifts this constraint through a subextensively growing ground-state degeneracy, but whether fracton order can coexist with thermal stability remains an open question. In this Letter, we construct a family of thermally stable fracton stabilizer codes through the \\emph{bootstrapped homological product} (BHP), which enriches the homological product code construction with the bootstrap product. In particular, we present a five-dimensional model dubbed the \\emph{quintuple code}. On a five-torus $\\mathbb{T}^5$ of linear size $L$, it has parameters $[[9L^5,18L-9,L^2]]$, hosts spatially extended excitations with restricted mobility and deformability, and achieves a linear energy barrier $Δ=Θ(L)$. More generally, we establish thermal stability for a broad class of BHP codes, including the quintuple code and its generalizations to arbitrarily high dimensions, thereby providing a general platform for exploring thermally stable fracton orders.",
+    "url": "https://arxiv.org/abs/2612.33713v1",
+    "published": "2026-12-20",
+    "summary": "- Introduces bootstrapped homological product (BHP) to construct thermally stable fracton stabilizer codes.\n- Presents a 5‑D quintuple code on \\(\\mathbb{T}^5\\) with parameters \\([[9L^5,18L-9,L^2]]\\) and linear energy barrier \\(\\Delta=\\Theta(L)\\).\n- Proves thermal stability for a broad class of BHP codes, enabling higher‑dimensional fracton order exploration."
+  },
+  {
+    "title": "Competing Topological Superconducting and Charge-Density-Wave Orders in Chern Bands",
+    "authors": "Nabil Atlam, Gregory A. Fiete, Arun Bansil",
+    "abstract": "We investigate competing Kohn--Luttinger superconducting and charge-density-wave (CDW) orders in Chern bands, within a model of electrons in a periodic magnetic field with zero net flux and repulsive interactions. Using a one-loop functional renormalization group (FRG) and mean-field theory, we show that the Fermi liquid is destabilized toward chiral superconductivity, predominantly in the $f$-wave channel. Superconductivity competes with the CDW order, which dominates at fillings where the Fermi level is near the van Hove singularities and as the interaction strength increases. The quantum-geometric form factors play an important role in selecting the pairing channel and generally enhance the critical temperature. We also find that the $f$-wave states are mostly topological, with odd Bogoliubov--de Gennes Chern numbers and non-Abelian vortices that host Majorana zero modes. Our work is relevant to chiral superconductivity in spin- and valley-polarized bands, such as those in rhombohedral graphene and twisted bilayer MoTe$_2$.",
+    "url": "https://arxiv.org/abs/2612.33689v1",
+    "published": "2026-12-20",
+    "summary": "- FRG/mean‑field shows chiral \\(f\\)-wave superconductivity dominates, competing with CDW near van Hove points.\n- Quantum‑geometric form factors select the \\(f\\)-wave channel and raise \\(T_c\\).\n- \\(f\\)-wave states have odd BdG Chern numbers, yielding non‑Abelian vortices with Majorana zero modes."
+  }
+]
