@@ -1,49 +1,4 @@
 {
-  "2609.30265": {
-    "title": "Upper critical dimension for dirty Weyl semimetal-to-metal quantum phase transitions",
-    "summary": "- Lower and upper critical dimensions for the disorder‑driven Weyl semimetal‑to‑metal transition are \\(d_{\\ell}=2\\) and \\(d_{u}=4\\).\n- Numerical ADOS yields a correlation‑length exponent \\(\\nu\\approx5\\) for \\(d\\ge4\\) and a dynamic exponent \\(z\\approx d/2\\) for \\(d\\ge3\\).\n- Field‑theoretic RG confirms \\(z=d/2\\) exactly, enabling analytical treatment near both critical dimensions.",
-    "timestamp": "2026-09-26"
-  },
-  "2609.30202": {
-    "title": "Incipient superconductivity and tunable Chern insulators in twisted Bernal bilayer-trilayer graphene",
-    "summary": "- Incipient superconductivity emerges from a displacement‑field‑driven trivial insulator at ν = −2, showing a sharp transition and critical current but no zero resistance.\n- Chern insulators with |C| ≤ 3 form at integer/fractional moiré fillings for electron doping over 05°–50°, tunable by twist angle and carrier density.\n- In‑plane magnetic field expands the superconducting pocket beyond",
-    "timestamp": "2026-09-26"
-  },
-  "2609.30162": {
-    "title": "From dimensional reduction to tetramerization in mixed ferro-antiferro breathing pyrochlores",
-    "summary": "- Classical Monte Carlo and Gaussian approximation show thermal order‑by‑disorder selects a collinear Type‑I \\(X=(1,0,\\) state via a strong first‑order transition.\n- Pseudofermion FRG and DMRG reveal a nonmagnetic window with nearly ideal tetramer correlations on antiferromagnetic tetrahedra, while the structure factor still peaks at \\(X\\).\n- A third‑order effective Hamiltonian and exact diagonalization confirm that reversing inter‑tetrahedron coupling drives a uniform tetramer selection, matching the high‑temperature expansion of local singlet dynamics.",
-    "timestamp": "2026-09-26"
-  },
-  "2609.30142": {
-    "title": "Disorder-induced quantum Fisher information in topological quantum systems",
-    "summary": "- Disorder leaves the toric‑code ground state unchanged but boosts the QFI for estimating perturbations when a separable probe evolves under the disordered Hamiltonian.\n- In the ordered case, optimal product probes give a transient quartic‑time scaling of QFI, with quadratic and cubic terms vanishing.\n- The disorder‑enhanced QFI remains high over a range of perturbation strengths, encoding times, and survives dephasing, bit‑flip, and amplitude‑damping noise.",
-    "timestamp": "2026-09-26"
-  },
-  "2609.30124": {
-    "title": "Characterizing quasiparticles in strongly correlated systems using nonlinear spectroscopy in quantum simulators",
-    "summary": "- Nonlinear spectroscopy and fluctuation protocols identify quasiparticle charge sign without synthetic gauge fields.\n- Second‑order density/current responses and third‑order cumulants distinguish electron‑ vs hole‑like carriers; hole‑doping in a Fermi‑Hubbard ladder reverses the sign, matching Hall coefficient behavior.\n- The method applies to hard‑core bosons, where finite‑momentum, finite‑frequency drives reveal carrier sign and are amplified near resonant collective modes.",
-    "timestamp": "2026-09-26"
-  },
-  "2609.30101": {
-    "title": "Leg-Tied Tensor Network States: Entanglement Beyond Virtual Bonds",
-    "summary": "- LETTA shares physical legs among tensors, directly encoding long‑range correlations while a virtual MPS backbone captures short‑range entanglement.\n- Uses a deterministic DMRG‑style variational algorithm with exact contractions over active tie‑boundary sets.\n- Outperforms same‑bond‑dimension MPS on 2D J₁–J₂ Heisenberg and 3D transverse‑field Ising models, reaching larger‑MPS accuracy with ~10× fewer parameters.",
-    "timestamp": "2026-09-26"
-  },
-  "2609.30066": {
-    "title": "Beyond Bond Gauge: Exact Tensor-Network Tangent Spaces at Weighted Graph States",
-    "summary": "- Exact tangent‑space characterization for weighted graph state PEPS (q ≥ , with non‑bond gauge variations given by",
-    "timestamp": "2026-09-26"
-  },
-  "2609.30025": {
-    "title": "Orientational Ordering of Janus Particle Arrays as Classical Compass Spin Systems",
-    "summary": "- Janus particle orientations map to classical compass spins with bond‑dependent interactions, modeled by a 120° compass and Kern–Frenkel potentials.\n- Monte Carlo simulations reveal a low‑temperature sixfold ordered phase, a high‑temperature disordered phase, and an intermediate quasi‑long‑range regime with two BKT transitions driven by thermal order‑by‑disorder.\n- Adding higher‑order terms alters the emergent anisotropy: a quadratic term reverses the sixfold selection, while a cubic term lifts the degeneracy and selects lattice‑aligned directions observed experimentally.",
-    "timestamp": "2026-09-26"
-  },
-  "2609.29472": {
-    "title": "Selective strain tuning of nonequilibrium multiferroic dynamics in BiFeO$_\\text3$",
-    "summary": "- Tensile strain suppresses ultrafast photoinduced reduction of ferroelectric displacement in BiFeO₃.\n- Antiferrodistortive oxygen‑octahedra rotation (magnetic order) remains strain‑insensitive.\n- Strain acts as a selective control knob for ultrafast multiferroic dynamics.",
-    "timestamp": "2026-09-26"
-  },
   "2609.30284": {
     "title": "Von Neumann's Two Quantum Entropies",
     "summary": "- Von Neumann introduced two quantum entropies (1927 and to define thermodynamic entropy.\n- The 1927 entropy (von Neumann entropy) vanishes for pure states and is best viewed as an entanglement measure.\n- The 1929 entropy, nonzero for almost all pure states, should be regarded as the true thermodynamic entropy.",
@@ -5333,5 +5288,90 @@
     "title": "Nonlinear Competition between Ferromagnetic and Altermagnetic orders in Itinerant Multiorbital Systems",
     "summary": "- Quartic Ginzburg–Landau terms dictate whether ferromagnetic and altermagnetic orders exclude each other or coexist, producing bicritical/tetracritical phase diagrams.\n- The vector nature of the order parameters yields distinct coexistence states: noncollinear, collinear uncompensated, or ferrimagnetic configurations.\n- Weak spin–orbit coupling and crystalline symmetry split noncollinear states and allow symmetry‑allowed mixing of FM and altermagnetic fluctuations, showing quadratic response alone is insufficient.",
     "timestamp": "2026-12-24"
+  },
+  "2612.39781": {
+    "title": "Reply to the Comment on \"Observation of Kardar-Parisi-Zhang universal scaling in two dimensions\"",
+    "summary": "- Refutes Bloch et al.’s claim that 2D KPZ scaling is absent, showing their scaling collapse depends on a narrow coherence threshold and a fitted multiplicative normalization.\n- Demonstrates that the full coherence dataset (without normalization) still collapses onto the expected 2D KPZ scaling, except at very short length and time scales.\n- Concludes that Bloch et al.’s exponential‑time/Gaussian‑space scaling is an artifact of selective data filtering and normalization, not a genuine physical behavior.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39786": {
+    "title": "A Pfaffian Weight Formula for Simulations of Interacting Majorana Zero Modes",
+    "summary": "- Presents a Pfaffian weight formula that resolves the sign problem in interaction‑expansion QMC for Majorana zero modes.\n- Applies the method to a time‑reversal symmetric Zigzag Majorana‑Hubbard model, mapping it to a Kitaev honeycomb magnet.\n- Enables efficient simulation of large interacting Majorana lattices, surpassing determinant‑based QMC limitations.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39795": {
+    "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+    "summary": "- Stacking (α vs β) changes high‑frequency phonon modes: α has 3 meV separation, β 2 meV, with opposite‑phase vs in‑phase C motion and differing C‑atom vibrational weights.\n- 300 K MLMD shows α‑C₂NP remains structurally stable (neighbour distances < 30 Å over 20 ps).\n- Biaxial strain (~4–6 %) reverses the α/β band‑gap ordering in C₂PSb and Si₂PSb,",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39802": {
+    "title": "Exact matrix product states for fractional Chern insulators in ideal bands",
+    "summary": "- Exact MPS for CFT model states of fractional Chern insulators in ideal Chern‑1 bands derived via hybrid Wannier basis and Kähler potential absorption.\n- Laughlin state’s orbital entanglement spectrum largely reproduces the lowest Landau level spectrum; Kähler modulation reshuffles higher levels but keeps low‑lying structure intact.\n- Entanglement entropy varies with orbital‑cut position due to local occupation modulation, while correlation length stays near the LLL value but shows a kink from an incommensurate‑commensurate transition.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39805": {
+    "title": "Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries",
+    "summary": "- Symmetry projection onto point‑group sectors removes ground‑state mixing, yielding a universal TEE from a single wavefunction.\n- For \\(C_3\\)-symmetric Abelian phases, the existence of a suitable sector depends only on ground‑state degeneracy; symmetry‑equivalent cuts give the mixing correction at one system size.\n- Exact diagonalization of perturbed \\(\\mathbb{Z}_2\\) toric‑code and doubled‑semion models confirms the method’s robustness, making symmetry projection an efficient topological‑order probe.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39821": {
+    "title": "Entropy-driven crossovers in topological systems",
+    "summary": "- Entropy of low‑energy excitations drives a crossover from a charge‑ordered state to a fractional Chern insulator in rhombohedral graphene, explaining the Hall conductance shift from \\(e^2/h\\) to \\(2e^2/(3h)\\) at \\(\\nu=2/3\\).\n- Exact diagonalization combined with the Kubo formula reproduces this temperature‑dependent Hall conductance trend in both rhombohedral graphene and a triangular‑lattice model.\n- A new framework is introduced that uses many‑body free energies and Kubo‑calculated conductance to identify entropy‑driven crossovers and their potential link to thermodynamic phase transitions.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39868": {
+    "title": "The shape of rare charge fluctuations in quantum ground states",
+    "summary": "- Investigates rare U(charge measurement outcomes in quantum ground states, focusing on large deviations from the expected subsystem density.\n- Finds charge bunching at subsystem boundaries, producing nontrivial density profiles with extended zero or saturated regions in the scaling limit.\n- Introduces an imaginary‑time hydrodynamic framework linking the effective Lagrangian to ground‑state energy with an imaginary twist, relating to limit‑shape phenomena and random‑matrix theory.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39890": {
+    "title": "The hydrogen-deuterium isotope effect in the silicon T center: Microscopic mechanisms from first principles",
+    "summary": "- Deuteration of the silicon T center lengthens the excited‑state lifetime from 89 µs (H) to 5 µs (D) by suppressing nonradiative decay ~20×.\n- First‑principles calculations attribute the isotope effect mainly to nonlinear electron‑phonon coupling; anharmonicity alone is insufficient.\n- Photon yield at zero stress rises from ~15 %",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39892": {
+    "title": "The Andreev Singlet-Triplet Qubit",
+    "summary": "- Introduces the Andreev singlet‑triplet (AST) qubit: two quantum dots in series between superconducting leads, with supercurrent dependent on qubit state.\n- Spin‑orbit coupling and crossed Andreev reflection generate a phase‑dependent effective field that couples singlet and triplet states, enabling initialization, readout, and single‑qubit gates via Pauli spin blockade.\n- Provides first‑order protection against detuning and phase noise, and allows long‑range two‑qubit coupling through a shared Josephson junction without altering phase biases.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.39916": {
+    "title": "Autoencoders Unlock Hidden Thermodynamic Structure from Nanodiffraction Images of Amorphous Metals",
+    "summary": "- VAE maps Cu‑Zr nanodiffraction to a compact latent space preserving diffraction rings and anisotropies.\n- Latent clusters correlate with potential energy, allowing linear regression to predict energy from diffraction data.\n- VAE‑based predictions outperform traditional metrics (structure factor, variance, angular symmetries).",
+    "timestamp": "2026-12-25"
+  },
+  "2612.40099": {
+    "title": "Momentum-Dependent Quantum Fisher Information as a Fidelity Bound",
+    "summary": "- Momentum‑averaged QFI of local observables gives a fidelity bound on approximating a state by a \\(k\\)-site entangled state.\n- In the SSH chain and 1D Hubbard model, QFI signals entanglement only at nonzero momentum, yielding nontrivial fidelity constraints.\n- Establishes a link between quantum state geometry and entanglement, guiding future experimental studies in fermionic systems.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.40153": {
+    "title": "Shear Softening Reveals Hidden Quadrupolar Fluctuations in an Antiferromagnet without Structural Symmetry Breaking",
+    "summary": "- Shear elasticity reveals hidden quadrupolar fluctuations in a two‑sublattice XY‑spin antiferromagnet without breaking structural symmetry.\n- Transverse staggered magnetic fluctuations couple to a uniform electric‑quadrupole response that strengthens as easy‑axis anisotropy weakens, while AF order remains robust.\n- A quantitative relation between transverse staggered susceptibility and shear‑softening enables detection of these fluctuations, with magnetic field orientation enhancing or suppressing the response.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.40156": {
+    "title": "Field-induced intermediate phases via quantum-entropic competition in the triangular supersolid magnet K$_2$Co(SeO$_3$)$_2$",
+    "summary": "- Two spin‑supersolid states melt into the up‑up‑down plateau through intermediate crossovers, showing hierarchical symmetry breaking.\n- A low‑field polarity crossover penetrates the Z₃‑broken UUD phase, linking to a Z₆ BKT transition above the Y‑type supersolid.\n- High‑field specific‑heat data reveal an extra transition, likely a bond‑nematic phase breaking lattice rotational symmetry.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.40171": {
+    "title": "From band spectra to spectral densities: an elementary introduction to the modern picture of electrons in solids, with a simple model of metallic hydrogen",
+    "summary": "- Spectral density \\(A({\\bf k},\\omega)\\) replaces sharp band energies with quasiparticle peaks, damping,",
+    "timestamp": "2026-12-25"
+  },
+  "2612.40288": {
+    "title": "Symmetry lowering controls the Kerr response in altermagnetic V$_{1/3}$NbS$_2$",
+    "summary": "- Local symmetry breaking in V₁/₃NbS₂ reshapes its altermagnetic electronic structure, producing spatially varying Kerr contrast.\n- Small structural changes (strain, disorder, interfaces) can reverse the Kerr sign, underscoring symmetry‑controlled Berry‑curvature effects.\n- The findings establish altermagnets as a platform for symmetry engineering, enabling tunable spintronic, topological, and nonlinear functionalities.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.40403": {
+    "title": "Fractional-power magnon damping in altermagnetic Fermi liquids",
+    "summary": "- Magnon linewidth scales as \\(q^{1+2/\\ell}\\) near \\(\\ell\\)-fold point nodes (\\(\\ell>2\\)) on the Fermi surface of altermagnets.\n- Spin‑flip particle‑hole pairs dominate magnon decay at nodal‑surface intersections where spin splitting vanishes.\n- First‑principles study of CrSb suggests larger Fermi pockets with fewer off‑axis crossings as optimal for observing the fractional power law.",
+    "timestamp": "2026-12-25"
+  },
+  "2612.40724": {
+    "title": "Spin waves, spin-lattice coupling and chirality in altermagnetic MnTe",
+    "summary": "- Raman scattering detects magnon and magnon‑phonon excitations in α‑MnTe below T_N = 307 K.\n- Two‑magnon spectrum fits spin‑wave theory; a weak A₂g component indicates chiral excitations.\n- Additional mode below T_N arises from single‑ion anisotropy modulated by lattice vibrations.",
+    "timestamp": "2026-12-25"
   }
 }
