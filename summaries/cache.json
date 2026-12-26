@@ -5373,5 +5373,50 @@
     "title": "Spin waves, spin-lattice coupling and chirality in altermagnetic MnTe",
     "summary": "- Raman scattering detects magnon and magnon‑phonon excitations in α‑MnTe below T_N = 307 K.\n- Two‑magnon spectrum fits spin‑wave theory; a weak A₂g component indicates chiral excitations.\n- Additional mode below T_N arises from single‑ion anisotropy modulated by lattice vibrations.",
     "timestamp": "2026-12-25"
+  },
+  "2612.41426": {
+    "title": "Resolving Higgs-Goldstone coupling with two-dimensional spectroscopy",
+    "summary": "- 2D spectroscopy isolates Higgs → 2 pseudo‑Goldstone decay via a rephasing echo.\n- In a bilayer antiferromagnet (O(N) theory), the third‑order nonlinear response produces an asymmetric echo peak that separates Higgs decay from other broadening.\n- The echo asymmetry provides a direct measurement of the amplitude–phase coupling strength.",
+    "timestamp": "2026-12-26"
+  },
+  "2612.41417": {
+    "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+    "summary": "- QFI lower bound directly tied to Goldstone‑mode dispersion in symmetry‑broken ground states.\n- Numerical method on finite Heisenberg clusters identifies local observables maximizing normalized QFI.\n- Kondo‑cluster study reveals spin‑fermion competition alters QFI, informing entanglement spectroscopy in ordered materials.",
+    "timestamp": "2026-12-26"
+  },
+  "2612.41411": {
+    "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+    "summary": "- Classifies constant‑depth logical gates on qLDPC codes using cohomology operations and topology.\n- Employs higher Pontryagin powers and CPⁿ primitives to realize the full diagonal Clifford hierarchy on symmetric‑product codes.\n- Enables individually addressable T, CS, CCZ gates on Θ(N¹⁄⁴) logical qubits with X‑distance Θ(N³⁄⁴) and Z‑distance Θ(N¹⁄⁴).",
+    "timestamp": "2026-12-26"
+  },
+  "2612.41373": {
+    "title": "A spectator-oscillator proof of a spectral gap for the bosonic Moore-Read parent Hamiltonian",
+    "summary": "- Spectator‑oscillator formalism proves a spectral gap for the bosonic Moore‑Read parent Hamiltonian at ν=\n- Establishes a uniform lower bound of 2/15 (in units of the three‑particle gap) on the plane and large spheres, independent of particle number.\n- Extends the method to Laughlin and fermionic Moore‑Read cases, yielding hand‑checkable gaps and a 1/100 planar bound for the fermionic ν=½ Hamiltonian.",
+    "timestamp": "2026-12-26"
+  },
+  "2612.41313": {
+    "title": "Analytic strong-coupling expansion of the Hubbard model: high-order series in the thermodynamic limit and real-frequency spectra",
+    "summary": "- Closed‑form strong‑coupling expansion of the 2D Hubbard model yields high‑order series for the grand potential and momentum‑resolved Green’s function in the thermodynamic limit.\n- Resummation to 12th order reproduces the equation of state and real‑frequency spectra, agreeing with DMFT and numerical linked‑cluster results for \\(U/t\\) from 2 to\n- Extension to two‑particle observables shows optical conductivity matching Lanczos data, while DMFT bubble underestimates dc conductivity by 30–45 % due to neglected vertex corrections.",
+    "timestamp": "2026-12-26"
+  },
+  "2612.41281": {
+    "title": "A hidden stage of magnetic recovery revealed by the transition profile",
+    "summary": "- Pumping FePSe₃ shifts and broadens the Néel transition edge, then recovers amplitude on nanosecond timescales while remaining broadened.\n- The edge sharpens only after microseconds, indicating domain coarsening rather than simple thermal relaxation.\n- The transition profile thus uncovers a hidden magnetic recovery stage invisible to single‑temperature measurements.",
+    "timestamp": "2026-12-26"
+  },
+  "2612.41159": {
+    "title": "Ubiquitous domain-wall magnetization in altermagnets",
+    "summary": "- Domain walls in d‑wave altermagnets ubiquitously acquire a net magnetic moment, breaking the symmetry‑protected compensation.\n- (walls produce a moment in the Néel‑vector rotation plane via nonrelativistic gradient coupling; (walls generate a relativistic moment normal to that plane.\n- The magnetized walls enable detection and control of altermagnetic domains, as the uniform state forbids such moments by a spin‑orbit quasi‑symmetry.",
+    "timestamp": "2026-12-26"
+  },
+  "2612.41006": {
+    "title": "Geometrically induced heavy fermions in a kagome-derived mosaic lattice",
+    "summary": "- Cs₃V₉Te₁₃, a kagome‑derived mosaic lattice, displays an enormous Sommerfeld coefficient, signaling heavy‑fermion behavior.\n- DFT + slave‑spin analysis reveals orbital‑selective renormalization: one V 3d orbital becomes strongly correlated while others remain itinerant.\n- The mosaic geometry imposes symmetry‑restricted interorbital hybridization, selectively reducing itinerancy of the most correlated orbital.",
+    "timestamp": "2026-12-26"
+  },
+  "2612.40748": {
+    "title": "Spectroscopic study on the relation between the $c-f$ hybridization and Planckian metallicity in Ni-substituted CeCoIn$_5$",
+    "summary": "- Ni doping suppresses superconductivity (disappears at \\(x=25\\)) while Planckian metallicity persists.\n- Optical, HAXPES, and resonant ARPES show enhanced \\(c\\!-\\!f\\) hybridization, Fermi‑surface expansion, and band‑shift, raising \\(J_{cf}D_c(E_F)\\).\n- The evolving electronic structure, rather than loss of Planckian behavior, appears to drive the suppression of superconductivity.",
+    "timestamp": "2026-12-26"
   }
 }
