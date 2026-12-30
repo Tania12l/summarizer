@@ -1,104 +1,4 @@
 {
-  "2609.38247": {
-    "title": "Accidental accuracy and formal consistency in $GW$+BSE: Exact benchmarks and regime-dependent error cancellation",
-    "summary": "- GW+BSE optical gaps appear accurate because an underestimated GW gap cancels an oversized bare‑exchange kernel, despite formal inconsistency.\n- Benchmarking the extended Hubbard dimer shows this cancellation is optimal only in the weak‑binding regime; the frozen‑W construction fails at all binding strengths.\n- For strongly bound excitons, static kernels break down, indicating the need for beyond‑static‑kernel physics.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38317": {
-    "title": "Hidden Angular Momentum Loop Currents in Symmetric Crystals",
-    "summary": "- Loop currents emerge from lattice dynamics, sustained by quantum and thermal fluctuations.\n- In a symmetric 2‑D elastic lattice, neighboring plaquettes carry opposite currents while site angular momentum averages to zero.\n- Directional elastic interactions in locally symmetry‑lowered environments organize these currents into a compensated, temperature‑persistent pattern.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38365": {
-    "title": "Geometry and Mechanics of Ribbon Gridshells",
-    "summary": "- Ribbon gridshells: thin-sheet metamaterial formed by long, narrow ribbons intersecting at prescribed angles.\n- Coarse-grained equations derived; solutions classified by ribbon intersection patterns, enabling arbitrary Gaussian curvature design.\n- Soft modes exhibit both rigid and anomalously soft behavior, confirmed by experiment and numerics.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38404": {
-    "title": "Energy-Efficient Non-Volatile Photonic Switching via Composition-Engineered Sn-Doped GST",
-    "summary": "- Sn alloying (5–10 at.%) cuts amorphization and crystallization energies, lowering programming energy.\n- 10 at.% Sn devices endure >1000 cycles with modest extinction‑ratio loss; >10 at.% Sn raises energy due to phase segregation.\n- Switching speed unchanged; encapsulation could mitigate PCM migration and void formation.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38451": {
-    "title": "Ab initio calculated diamagnetic and paramagnetic susceptibility of carbonate minerals",
-    "summary": "- DFT‑based calculations reproduce calcite’s diamagnetic susceptibility and AMS, validating the method for diamagnetic phases.\n- New intrinsic diamagnetic reference values are given for magnesite and dolomite, correcting for magnetic‑impurity contamination.\n- Fe²⁺/Mn²⁺ substitution models show paramagnetic anisotropy dominated by orbital magnetisation along the c‑axis, matching experimental trends.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38464": {
-    "title": "Morphodynamics of lipid vesicles under osmotic forcing",
-    "summary": "- Osmotic shock induces rapid buckling, wrinkle smoothing, then slow invagination of lipid vesicles, controlled by a single dimensionless parameter Γ.\n- Linear stability predicts buckling wavelength and growth rate; buckling time scales as Γ⁻², matching simulations.\n- Folding dynamics reverse elastic energy flow, with bending energy released and dissipated by membrane viscosity; folding time scales as Γ⁻²⁄³, confirming the continuum model.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38478": {
-    "title": "Stress-based structure optimization for a range-separated hybrid van der Waals density functional",
-    "summary": "- Ported AHBR RSH vdW‑DF to VASP, enabling robust stress‑based unit‑cell optimization for complex matter.\n- Validated AHBR‑VASP against AHBR‑QE on non‑covalent interactions, bulk cohesion, and distorted‑rocksalt metal monoxides.\n- Applied AHBR‑VASP to predict layer‑stacking motifs in the C₂N covalent‑organic framework, illustrating soft‑matter discovery.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38481": {
-    "title": "Results of Classical and Nonclassical theories of nucleation for ordering transition in barium titanate",
-    "summary": "- Compares classical and nonclassical nucleation theories for the ordering transition in BaTiO₃.\n- Applies a nonclassical model to the first‑order paraelectric cubic → ferroelectric tetragonal transition.\n- Shows that the nonclassical approach captures nucleation behavior in this phase change.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38509": {
-    "title": "Measures of Chaotic Advection in Simulations of Active Nematics",
-    "summary": "- Active MT bundles driven by ATP produce +½ defects that braid, generating chaotic advection quantified by topological entropy and Lyapunov exponent.\n- Continuum models compared: standard Beris‑Edwards (BE) versus Beris‑Edwards with nematic locking (BENL), which enforces collective rotation constraints.\n- BENL reproduces experimental defect dynamics and mixing metrics more accurately, supporting the nematic locking principle.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38520": {
-    "title": "Modeling density variations in two-dimensional microtubule-based active nematics",
-    "summary": "- Introduces a density‑explicit model for 2‑D microtubule active nematics, moving beyond constant‑density assumptions.\n- Generates simulations that reproduce experimental striation patterns and defect creation/annihilation dynamics.\n- Accurately captures behavior in confined geometries, such as circular wells.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38581": {
-    "title": "Theory of criticality-enabled $U(1)$ symmetry breaking in a class of 1+1D systems",
-    "summary": "- Shows spontaneous U(symmetry breaking at 1+1D Lifshitz critical points via two periodic scalars with Berry‑phase coupling.\n- Finds U(‑charged vertex \\(e^{i\\beta\\theta}\\) orders long‑range while conjugate \\(e^{i\\beta\\phi}\\) decays stretched‑exponentially (\\(\\propto|x|^{2/3}\\)).\n- Confirms predictions with large‑N theory, analytic \\(z\\neq1\\) criterion, and DMRG on an itinerant‑fermion chain, revealing long‑range U(",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38740": {
-    "title": "Sign problem and criticality in world-line quantum Monte Carlo methods",
-    "summary": "- World‑line QMC exhibits a sign problem for free fermions, tied to non‑analytic behavior of a hard‑core boson reference model.\n- The sign’s temperature/size dependence reflects the 2D Kosterlitz–Thouless transition of the boson system.\n- Phase‑transition information remains encoded in the sign statistics even when direct sign sampling becomes impractical.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38848": {
-    "title": "Quantum quenches of scar states in the Affleck-Kennedy-Lieb-Tasaki model via Clifford augmented tensor network simulation",
-    "summary": "- Clifford‑augmented MPS efficiently captures highly magical AKLT ground and scar states (high stabiliser Rényi entropy, low entanglement).\n- TDVP evolution shows string order in scar states decays after a quench to the Heisenberg Hamiltonian, with faster decay for larger bimagnon number.\n- The decay illustrates that symmetry‑preserving quenches can strongly affect topological string order even within the same Haldane phase.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.38973": {
-    "title": "Eigenstate thermalization at the edge of the many-body spectrum",
-    "summary": "- Incompatible local \\(\\mathbb{Z}_2\\) symmetries create exponentially large degeneracies yet preserve non‑integrability.\n- Extensive conserved quantities that are mutually incompatible do not destroy ETH.\n- ETH survives deep into the many‑body spectrum, enabling thermalization even near the ground state.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.39175": {
-    "title": "Tunability of the structural and magnetic transition in kagome material: PrIr$_3$B$_2$",
-    "summary": "- Temperature and pressure drive a monoclinic ↔ hexagonal structural transition, fully monoclinic at 280 K or 2 GPa.\n- Monoclinic lattice anomalies at ~250 K and ~110 K correlate with a second MIM transition and resistivity crossover, hinting at charge‑ordered partial Fermi‑surface gapping.\n- Antiferromagnetic ordering at 10 K opens a persistent superzone gap, underscoring robust magnetic and electronic order in the kagome lattice.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.39258": {
-    "title": "Multipartite entanglement hidden in vector-chiral correlations of spin-1/2 chains",
-    "summary": "- Established a bound on nearest‑neighbour vector chirality: QFI per spin ≤ k + 1 for k‑producible states, certifying entanglement depth.\n- Showed multipartite entanglement in J₁–J₂ XXZ spin‑½ chains using iDMRG and thermal pure quantum methods at zero and finite temperatures.\n- Suggested detection via spin‑current coupling to electric polarization, enabling dielectric loss spectroscopy to probe vector‑chiral entanglement.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.39303": {
-    "title": "Varying A-site radius and size disorder to tune magnetic ordering in compositionally complex perovskite oxides",
-    "summary": "- Synthesized single‑phase AM₇O₃ (12 cations) that ferrimagnetically orders 89–115 K.\n- Transition temperature varies with A‑site radius, size disorder, and valence electrons.\n- Demonstrates compositional tuning of magnetic ordering in complex perovskite oxides.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.39404": {
-    "title": "Chiral quantum chaos around exponentially many zero modes in the quantum breakdown model",
-    "summary": "- Zero‑dimensional, all‑to‑all quantum breakdown model shows Z₄ periodicity in fermion number, mirroring SYK symmetry classes.\n- Hosts exponentially many many‑body zero modes protected by a chiral index across all five chiral symmetry classes.\n- Spectral gap scaling and hard‑edge statistics reveal symmetry‑enriched quantum chaos.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.39417": {
-    "title": "Qantum Well Resonant Tunneling Diode Probe of Correlated States in Twisted Bilayer MoS$_2$",
-    "summary": "- Developed a quantum‑well resonant tunneling diode (QWRTD) to probe electronic states in ≈57° twisted bilayer MoS₂.\n- Detected a robust integer insulating state at ν = 1 across all displacement fields, and a displacement‑field‑induced fractional insulating state at ν = 3/4 for D < –75 mV/nm.\n- Temperature and magnetic‑field studies indicate the ν = 3/4 state is a generalized Wigner crystal, with similar correlated states observed in a device at ≈5°.",
-    "timestamp": "2026-10-01"
-  },
-  "2609.39418": {
-    "title": "Weyl superconductivity from Feshbach resonance in the three-dimensional repulsive Hubbard model",
-    "summary": "- 3D Fermi‑Hubbard model superconductivity driven by near‑resonant dopant bound states via a Feshbach‑type mechanism.\n- Strong‑coupling pairing yields a time‑reversal symmetry‑breaking \\(d_{x^2-y^2}+i d_{z^2}\\) order parameter.\n- The superconducting phase hosts gapless Weyl points and a calculable critical temperature.",
-    "timestamp": "2026-10-01"
-  },
   "2610.00100": {
     "title": "Transferable Graph Neural Network Surrogates for Molecular Dynamics Across Crystal Symmetries",
     "summary": "- Single GNN surrogate predicts atomic displacements for MD across FCC Al, BCC Fe, HCP Mg without forces or integration.\n- Achieves sub‑Ångström accuracy (~10⁻⁴ Å²) and stable nanosecond‑scale autoregressive propagation.\n- Reproduces thermodynamic and structural features (RDF, MSD, coordination shells) without symmetry‑specific tuning.",
@@ -5218,5 +5118,100 @@
     "title": "An Electric-Field Route to Chiral Magnon Splitting in Antiferromagnetic Insulators",
     "summary": "- Electric fields induce reversible chiral magnon splitting in collinear antiferromagnets, with a symmetry rule selecting allowed field directions.\n- In AB′‑stacked bilayer CrI₃, an out‑of‑plane field produces linear, momentum‑dependent splitting that separates right‑ and left‑handed magnon Dirac points near K.\n- Reversing the field swaps the energies and momenta of the split modes, offering a reconfigurable route for magnonic devices.",
     "timestamp": "2026-12-29"
+  },
+  "2612.45395": {
+    "title": "Fermisurf: A Large-Scale First-Principles Database, Open-Source Tools, and Machine-Learning Models for Fermi Surfaces",
+    "summary": "- FermisurfDB: 123 214 per‑band Fermi surfaces for 39 966 metals, with DOS, plasma energy, Fermi velocity, dHvA orbits, and topology.\n- ALIGNN neural network predicts DOS, plasma energy, and Fermi velocity with 2–3× lower error than their spread; dHvA orbits match experiment within 5% median deviation.\n- Open‑source tools and interactive app reveal symmetry‑driven topology and its correlation with electron‑phonon coupling.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45492": {
+    "title": "Long-lived many-body first-detection statistics from Stark localization",
+    "summary": "- Stark localization in a fermionic chain produces long-lived recurrence of the initial state under stroboscopic measurements.\n- The first‑detection probability increases with particle number and stays high at times not commensurate with the Stark period.\n- The quasi‑darkness of the initial state enables efficient coherent many‑body state preparation with negligible post‑selection.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45504": {
+    "title": "Driven Krylov complexity: bounded-drive Lanczos growth and Ising Kibble-Zurek ramps",
+    "summary": "- Introduces a covariant Krylov basis that minimizes short‑time spread for time‑dependent Hamiltonians.\n- Shows that a bounded drive of rank ≤2 yields bounded Lanczos growth; frequency content limits growth, giving an asymptotic upper bound on link averages.\n- Applies the framework to a linear Ising ramp, linking Kibble‑Zurek scaling of spread to the number of kinks and bounding the covariant spread by the mean minority‑spin count.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45516": {
+    "title": "Spin Waves in Dipolarly Coupled Synthetic Magnetic Nanostripes",
+    "summary": "- Dipolar‑coupled CoFeB nanostripes support acoustic and optical spin‑wave modes at zero wave vector, driven by shape anisotropy and dipolar pinning.\n- A–O mode splitting remains large for thick spacers, yet higher‑order modes in thick synthetic‑ferromagnetic stripes are suppressed.\n- In the synthetic‑antiferromagnetic case, nonreciprocal dipolar interaction yields asymmetric transverse profiles and distinct FMR mode families.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45522": {
+    "title": "Inversion of Characterization Data for Mixtures and Disordered Materials",
+    "summary": "- Inversion of disordered material structures is framed as posterior inference over structures, balancing likelihood from data and priors to resolve degeneracy.\n- Review spans classical crystallography to modern generative models, highlighting how learned priors increasingly drive automated structure determination for mixtures and disordered systems.\n- Discusses limitations, simulation‑experiment gaps, theoretical bounds, and benchmark needs to advance fully automated, disorder‑aware materials modeling.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45523": {
+    "title": "Quantum polaritonics with a single perovskite quantum dot in a microcavity",
+    "summary": "- Demonstrates polariton blockade with a single CsPbBr₃ quantum dot in a dielectric micropillar cavity, achieving strong coupling without fitting parameters.\n- Observes two‑polariton blockade and bunching near resonance, and entanglement of polariton modes at driving rates comparable to the linewidth.\n- Offers a realistic, resource‑efficient path to single‑quantum optical nonlinearities for quantum polaritonics.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45540": {
+    "title": "Electrical signatures of coherent neutral rotations in the $\\nu=2/3$ quantum Hall state",
+    "summary": "- Neutral SU(doublet of charge‑e/3 quasiparticles at ν=2/3 undergoes coherent rotations detectable via mean currents in weak tunneling.\n- Three‑contact interferometer shows detector currents depend on the overlap of quasiparticle superpositions; phase‑order changes can reverse upstream current.\n- Cubic‑order interference harmonics are proportional to the trace of ordered tunneling/rotation matrices; noncommuting rotations shift fringes while leaving two‑contact currents unchanged.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45545": {
+    "title": "How coalescence arrests pressure growth in a random energy ensemble",
+    "summary": "- Shared‑disorder trajectories coalesce, so beyond a horizon γ≈89 the pressure difference between any two fixed horizons vanishes and Gibbs parity becomes fully polarized.\n- In the independent model the quenched pressure scales as √L, the annealed pressure grows linearly, and 1‑RSB analysis yields the limiting multiplicity spectrum with critical point m\\*.\n- An explicit continuous horizon γ_sep(β) is derived for every β>0, guaranteeing strict pressure separation and balancing entropy against geometric contraction.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45546": {
+    "title": "Positive pressure after the Shannon entropy density vanishes in a coalescing system",
+    "summary": "- Uniform sampling of a coalescing system can miss the trajectories that set its pressure, shown for $2^L$ residues of the shortened $3x+1$ map.\n- Shannon entropy per initial bit drops to zero at $\\tau_c=\\log 3/\\log(4/$; for $\\tau_c<\\tau<2\\tau_c$ pressure is zero at low inverse temperature but positive at high inverse temperature.\n- Exponentially small‑mass classes dominate the Gibbs weight; explicit bounds keep disorder law intact, yielding positivity up to $\\tau=595$ and pressure vanishing from $\\tau=43$ onward.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45568": {
+    "title": "Electronic echoes in two-dimensional Fermi liquids: Nonlinear response and Fermi-surface memory",
+    "summary": "- Electronic echoes recover phase information of an initial density perturbation via nonlinear density spectroscopy in 2‑D Fermi liquids.\n- The fully retarded three‑point density susceptibility factorizes into a noninteracting part and three linear dielectric factors, revealing two nonlinear contributions: refocusing of particle‑hole excitations and coherent zero‑sound mixing.\n- An angular fidelity metric quantifies reconstruction of the Fermi‑surface deformation, depends on the Landau interaction parameter, and can be optimized by pulse shaping to suppress collective modes.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.45614": {
+    "title": "Excitons with collective spin-amplitude dynamics in an itinerant tetrahedral magnet",
+    "summary": "- Discovered itinerant magnetoexcitons in a tetrahedral magnetic state, exhibiting coupled spin‑amplitude and charge‑density fluctuations beyond linear spin‑wave theory.\n- Showed that spin‑orbit coupling gaps all Goldstone magnons while a subset of magnetoexcitons stays undamped below the particle‑hole continuum, even near an incommensurate instability.\n- Found that a Zeeman field lifts degeneracies and generates a pseudo‑Goldstone mode whose gap scales quadratically with the field, reflecting tetrahedral symmetry.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46059": {
+    "title": "Crystalline symmetry fractionalization",
+    "summary": "- Gauging crystalline symmetries in fractional quantum Hall states produces fracton topological order.\n- Restricted mobility of excitations limits braiding, so not all symmetry fluxes deconfine after gauging.\n- Lattice construction shows crystalline defects act as fractonic excitations.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46182": {
+    "title": "Exchange Coupling Stabilizes Interfacial Spin Chirality in Manganite-Ruthenate Heterostructures",
+    "summary": "- Exchange coupling at the manganite‑ruthenate interface stabilizes a noncoplanar spin texture with finite scalar chirality, yielding a Hall anomaly resembling a topological Hall effect.\n- The effect appears only in a narrow temperature range, depends on stacking order and interface structure, and is absent in either constituent alone.\n- By engineering interfacial asymmetry, the system can be switched between conventional anomalous Hall behavior and the THE‑like response, underscoring interfacial coupling as a design principle for topological magnetism.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46381": {
+    "title": "Physical content of fictitious quantum statistics: Lee-Yang zeros in the exchange parameter",
+    "summary": "- Lee–Yang zeros of \\(Z_N(\\xi,\\beta)\\) carry physical information even for non‑physical \\(\\xi\\).\n- Zeros at \\(\\xi=-1/j\\) form barriers; their shift quantifies fermion–boson energy gaps and separates single‑particle excitations from cluster dissociation.\n- The zero nearest \\(\\xi=0\\) determines the radius of convergence of \\(\\xi\\)‑expansions and can be obtained from simulations at \\(\\xi>0\\",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46576": {
+    "title": "Defect-Driven Electronic and Magnetic Reconstruction in $\\mathrm{Cr_2Si_2Te_6}$",
+    "summary": "- Post‑annealing creates ~9 % Te vacancies, raising Tc, strengthening anisotropy, and dropping resistance by ~10⁸×.\n- Defect‑induced localized states at EF enable 2D Mott variable‑range hopping and change low‑field MR from plateau to hysteretic butterfly.\n- First‑principles calculations confirm Te‑vacancy‑driven electronic reconstruction while preserving crystal symmetry.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46754": {
+    "title": "Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries",
+    "summary": "- Quantum \\(d\\)-dimensional systems with a global symmetry \\(G\\) restricted to the singlet sector are equivalent to classical \\((d+\\)-dimensional systems with a \\(G\\) subsystem symmetry acting at fixed imaginary time.\n- This equivalence yields a singlet Monte Carlo (SMC) algorithm that samples the classical system without breaking the subsystem symmetry, bypassing entangled singlet basis states.\n- Applying SMC to the singlet transverse‑field Ising model in 1D and 2D reveals a phase transition; the extracted critical exponents agree with analytical 1D results and are close to known 2D values, and the construction extends to any finite or compact Lie group.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46822": {
+    "title": "A pole--zero spectral principle and zeron pairing in correlated superconductors",
+    "summary": "- Establishes a pole–zero spectral principle: poles in a constrained sector map bijectively to zeros in the excluded sector.\n- Shows that two zerons in a repulsive Hubbard plaquette bind into a nearest‑neighbor spin singlet via virtual hopping.\n- Proposes this local zeron pairing as a possible mechanism for superconductivity in cuprates and nickelates.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46927": {
+    "title": "Gauge Fluctuations and Excitonic Instabilities of Two-Component Composite Fermi Liquids",
+    "summary": "- RPA analysis of Chern‑Simons gauge fluctuations on exciton condensation in two‑component composite Fermi liquids.\n- Two setups (C = 1 ↔ 1 and C = 1 ↔ –differ only by a Chern‑Simons sign; fixing the order‑parameter phase yields a divergent collective mode.\n- Allowing phase fluctuations removes the divergence, revealing that gauge fluctuations similarly suppress exciton condensation in both cases.",
+    "timestamp": "2026-12-30"
+  },
+  "2612.46949": {
+    "title": "Quantifying the proximity of TmZn$_2$GaO$_5$ to an emergent $U(1)$ quantum critical point",
+    "summary": "- TmZn₂GaO₅ fits a triangular‑lattice transverse‑field Ising model with Δ = 824 meV, J₁/Δ = 1, J₂/Δ = 04, placing it in the polarized phase near a U(quantum critical point.\n- Tensor‑network analysis shows quantum fluctuations enlarge the polarized region and reveal a nested three‑sublattice phase when antiferromagnetic J₂ dominates.\n- Neutron‑scattering and thermodynamic data fix the parameters; the K‑point excitation softens and",
+    "timestamp": "2026-12-30"
   }
 }
