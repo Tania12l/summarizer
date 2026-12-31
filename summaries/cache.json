@@ -1,94 +1,4 @@
 {
-  "2610.00100": {
-    "title": "Transferable Graph Neural Network Surrogates for Molecular Dynamics Across Crystal Symmetries",
-    "summary": "- Single GNN surrogate predicts atomic displacements for MD across FCC Al, BCC Fe, HCP Mg without forces or integration.\n- Achieves sub‑Ångström accuracy (~10⁻⁴ Å²) and stable nanosecond‑scale autoregressive propagation.\n- Reproduces thermodynamic and structural features (RDF, MSD, coordination shells) without symmetry‑specific tuning.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00110": {
-    "title": "Emergence of electronic modes and triplet pairing from spin-1 antiferromagnetic insulators in the Kanamori-Hubbard model",
-    "summary": "- Doping and temperature generate new electronic modes inside the gap of spin‑1 antiferromagnetic insulators in the two‑orbital Kanamori‑Hubbard model.\n- These modes exhibit momentum‑shifted spin‑mode dispersions; doping‑induced modes differ between orbitals, whereas temperature‑induced modes follow the low‑energy spin mode.\n- With weak inter‑orbital repulsion, doping induces onsite spin‑triplet pairing that opens a pair‑breaking gap, while temperature‑induced modes persist.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00124": {
-    "title": "Loading history and window geometry bound compact-state slip ranking during granular shear startup",
-    "summary": "- Compact neural score of stress, pressure, coordination, non‑affine motion, and force‑network metrics ranks near‑slip windows better than prevalence but weaker than loading‑history (elapsed strain) alone.\n- Recovery‑aware analysis keeps 4 % of activity‑gated events, favoring longer preceding intervals, yet remains compatible with a geometry‑null model.\n- No distinct short‑horizon precursor emerges beyond loading history; compact observables provide temporally aligned slip information but are bounded by loading‑history and window‑geometry effects.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00152": {
-    "title": "Quasi-static loading of granular media as a linear complementarity problem",
-    "summary": "- Casts quasi‑static granular response as a linear complementarity problem to handle friction‑induced incremental nonlinearity.\n- Derives the LCP including particle curvature, frictional contact stiffness, and displacement constraints.\n- Identifies eight pathologies (bifurcations and instabilities), including a newly reported continuous‑bounded bifurcation.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00192": {
-    "title": "Migration Flows: Population Scaling and Heavy Tails",
-    "summary": "- Migration between counties explains population scaling of mean intercity flows and heavy‑tailed net‑flow distributions.\n- Density‑dependent departure/arrival activities make mean flows scale with origin/destination populations; county‑pair net flows are Gaussian with SD ∝ mean.\n- Averaging over a correlation distribution yields an intermediate power law with a Gaussian cutoff, and a stochastic model generates the required variance distribution.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00273": {
-    "title": "Tunable flat bands and their signatures in electronic specific heat of an Aharonov-Bohm triangular quantum network",
-    "summary": "- Analytical condition for a momentum‑independent flat band in a triangular AB‑flux quantum network.\n- AB flux tunes the flat‑band energy position via interference and hopping asymmetry.\n- Flat‑band signature appears as a distinct feature in electronic specific heat, linking thermal response to band flatness.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00324": {
-    "title": "Causality violations in cluster GW+DMFT: Exact Lehmann moments and the necessity of non-local vertex corrections",
-    "summary": "- GW self‑energies exhibit causality violations; GW+DMFT, though incorporating exact local self‑energies, still fails to enforce causality.\n- The two‑site dimer hides the violation due to symmetry, while a frustrated three‑site ring exposes explicit Matsubara‑causality violations in both GW and GW+DMFT.\n- Exact Lehmann moments show that the high‑frequency tail requires non‑local irreducible vertex corrections; the local‑only truncation in GW+DMFT leaves non‑local RPA resonances uncorrected.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00326": {
-    "title": "Interior contacts in a narrow quantum Hall bar: a two-dimensional self-consistent screening calculation of the current distribution",
-    "summary": "- 2D self‑consistent Thomas‑Fermi‑Poisson calculation of density, filling factor, and current in a 3 µm GaAs/AlGaAs Hall bar with interior contacts.\n- Three regimes for interior contacts across the ν = 2 plateau: galvanically connected (compressible bulk), floating (Hall potential of incompressible bulk), isolated (closed incompressible rings).\n- Two‑terminal resistance between interior contacts rises sharply in floating/isolated regimes; isolation interval ends before the low‑field edge of the plateau and is set by the disappearance of the incompressible bulk.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00336": {
-    "title": "From Quantized Hall Plateaus to Topological Surfaces: Quantum Capacitance as a Unifying Probe",
-    "summary": "- Quantum capacitance directly probes the density of states of topological boundary modes, linking quantum Hall plateaus and Dirac surface states.\n- Self‑consistent screening splits the bulk into compressible/incompressible regions, yet plateaus stay quantised.\n- Local capacitance shows the bulk is field‑dependent and non‑uniform, challenging the assumption of a uniformly gapped bulk.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00351": {
-    "title": "Thermodynamic origins of multimode spinodal decomposition in multicomponent alloys",
-    "summary": "- Multicomponent alloys typically decompose in one pseudobinary mode because unlike elements mix, limiting unstable composition directions.\n- Balanced repulsive triangles and attractive–repulsive pairs can produce two comparable downhill directions, yielding locally varied solid solutions instead of distinct blocks.\n- A phase‑specific screen found Cu‑In‑Ir‑Ti as a candidate with nearly balanced modes, illustrating a design route for microstructures via spinodal decomposition.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00452": {
-    "title": "Anyon Proliferation and Anyon Superconductivity in Higgsing Transitions via Conformal Embeddings",
-    "summary": "- Higgsing via conformal embeddings reduces the gauge group yet preserves or enlarges topological order, enabling anyon proliferation.\n- In the \\(SO(N)_2 \\hookrightarrow SU(N)_1\\) family (\\(N\\ge3\\)), phases share the same intrinsic order but differ in global \\(U(\\) realization; odd \\(N\\) yields a non‑Abelian transition from a fermionic \\(1/N\\) Laughlin state to a charge‑\\(2e\\) anyon superconductor with the same \\(\\mathbb{Z}_N\\) topological order.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00534": {
-    "title": "Near-infrared magnetic linear and non-reciprocal directional dichroism in the chiral antiferromagnet SmFe3(BO3)4",
-    "summary": "- Near‑infrared magnetic linear dichroism appears below T_N and is tunable by rotating the AFM easy‑plane order with a magnetic field.\n- Non‑reciprocal directional dichroism is observed for 4f–4f transitions in a toroidal geometry, revealing strong electric‑magnetic dipole interference.\n- These optical anisotropies provide a route to image and time‑resolve the in‑plane AFM orientation in rare‑earth ferroborates.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00626": {
-    "title": "Mechanism of Incommensurate Magnetic Order in $\\mathrm{BaCo_2(AsO_4)_2}$: Interplay of Frustrated Further-Neighbor Exchanges and Bond-Directional Anisotropy",
-    "summary": "- Incommensurate spiral stabilized by J₂, J₃ frustration plus Γ, Γ′ anisotropies, without a dominant Kitaev term.\n- Extended J₁–K–Γ–Γ′–J₂–J₃ XXZ model, parameters from ab initio, phase diagram mapped with Luttinger‑Tisza and exact diagonalization.\n- Quantum order‑by‑disorder favors an out‑of‑plane FMₓ phase competing with the spiral, underscoring quantum fluctuation effects.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00681": {
-    "title": "The half-filled optical Su-Schrieffer-Heeger-Hubbard model with uniaxial strain",
-    "summary": "- Strain‐induced anisotropic hopping reduces BOW degeneracy from four to two patterns.\n- Phase diagram mapped in e‑ph vs Hubbard U space; critical temperature for BOW order identified.\n- Directional gap opening in BOW phase revealed via analytic continuation of the spectral function.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.00810": {
-    "title": "Local geometry of the Fermi surface and its effect on the electronic characteristics of normal metals",
-    "summary": "- Fine Fermi‑surface features (nearly cylindrical/paraboloidal strips, local flattenings) can strongly modify galvanomagnetic responses.\n- The resulting effects are highly sensitive to the propagation direction of high‑frequency disturbances and to the orientation of an external magnetic field.\n- Experimental observation of these direction‑dependent phenomena is feasible in both conventional and layered metallic systems.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.01337": {
-    "title": "Robustness of the Verwey transition against remanent strain-induced defects in magnetite",
-    "summary": "- Uniaxial compression of stoichiometric magnetite generates line‑like defects and remanent strain fields.\n- Despite this structural disorder, the Verwey transition temperature and its sharpness are unchanged.\n- Dark‑field X‑ray microscopy and AC magnetic susceptibility confirm the transition’s robustness to strain‑induced defects.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.01371": {
-    "title": "Na$_2$Ir$^\\text{IV}$Cl$_6$: The Missing Member of the Perfectly Cubic Vacancy Ordered $A_2$IrCl$_6$ Family, Another Potential $J_{eff}$ = $\\frac{1}{2}$ Ground State Candidate",
-    "summary": "- First synthesis of anhydrous Na₂IrCl₆ single crystals with a perfectly cubic fcc structure.\n- Shows antiferromagnetic ordering at 91 K and remains water‑free and thermally stable up to 453 K.\n- Offers a new platform to explore a potential J_eff = ½ ground state, contrasting with earlier monoclinic Na₂IrCl₆.",
-    "timestamp": "2026-10-02"
-  },
-  "2610.01551": {
-    "title": "Room-temperature Magnetoelastic Coupling in UIr$_4$Al$_{15}$",
-    "summary": "- Giant magnetoelastic coupling near room temperature in UIr₄Al₁₅, seen as lattice‑parameter and bond‑distance anomalies at the magnetic transition.\n- Structural distortions occur without symmetry breaking, directly linking magnetic alignment to subtle changes in atomic spacing and local bonding.\n- Provides a rare bulk intermetallic platform where magnetism and lattice are strongly intertwined, enabling magnetically responsive quantum materials and sensing applications.",
-    "timestamp": "2026-10-02"
-  },
   "2610.02167": {
     "title": "Polynomial-time classical and quantum simulation of quantum impurity models",
     "summary": "- Classical algorithms run in polynomial time to estimate ground‑state energy and partition function of quantum impurity models.\n- Complexity improved from quasipolynomial to polynomial for static properties.\n- Dynamical properties (nonequilibrium Green’s functions) are classically hard but efficiently computable on a quantum computer, capturing full quantum computational power.",
@@ -5213,5 +5123,105 @@
     "title": "Quantifying the proximity of TmZn$_2$GaO$_5$ to an emergent $U(1)$ quantum critical point",
     "summary": "- TmZn₂GaO₅ fits a triangular‑lattice transverse‑field Ising model with Δ = 824 meV, J₁/Δ = 1, J₂/Δ = 04, placing it in the polarized phase near a U(quantum critical point.\n- Tensor‑network analysis shows quantum fluctuations enlarge the polarized region and reveal a nested three‑sublattice phase when antiferromagnetic J₂ dominates.\n- Neutron‑scattering and thermodynamic data fix the parameters; the K‑point excitation softens and",
     "timestamp": "2026-12-30"
+  },
+  "2612.47200": {
+    "title": "HieraPG: Hierarchical Point-Group Experts for Precise Equivariant Crystal Property Prediction",
+    "summary": "- Introduces HieraPG, a hierarchical architecture that organizes point‑group‑equivariant experts by group–subgroup relations and fuses them with an O(backbone.\n- Proves point‑group equivariance of experts and end‑to‑end O(equivariance, using a geometry‑conditioned router to share information across related crystal classes.\n- Reduces MAE by 07%, 35%, and 56% on dielectric tensors, elastic stiffness, and Born charges versus the strongest baselines.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47201": {
+    "title": "Full Boltzmann-equation model of electron transport in direct-gap Ge$_{1-x}$Sn$_x$ alloys: acoustic bottleneck of energy relaxation in the $\\Gamma$ valley and its removal by electron-electron scattering",
+    "summary": "- Acoustic‑phonon bottleneck in the Γ valley yields τ_ε ≈ 5 µs vs. τ_m ≈ 4 ps at 14 Sn, 300 K.\n- Electron–electron scattering transfers energy to L electrons, cutting τ_ε to ~50 ps and extending the ohmic regime to 60–120 V/cm for 10¹⁶–10¹⁸ cm⁻³.\n- Full Boltzmann‑equ",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47208": {
+    "title": "Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system",
+    "summary": "- Predicted two boron‑rich tellurides (B₁₃Te R3m and B₆Te Cmce) up to 35 GPa; only B₁₃Te is dynamically and mechanically stable.\n- B₁₃Te is metallic, superhard (B ≈ 179 GPa, H ≈ 36 GPa) with stiffness and anisotropy increasing under compression.\n- Electron‑phonon coupling in B₁₃Te yields λ≈0 and Tc≈38–44 K, comparable to Mg",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47233": {
+    "title": "Hysteretic Charge Order from Flat-Band Susceptibility and Anharmonic Lattice Memory",
+    "summary": "- Flat‑band nesting near a van Hove singularity drives a stripe‑like charge‑density wave in rhombohedral multilayer graphene.\n- The CDW breaks translational and rotational symmetry and imprints onto an anharmonic lattice distortion, producing doping hysteresis, transport anisotropy, and magnetic‑field suppression.\n- The model links electronic order memory to metastable",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47234": {
+    "title": "Doping-hysteretic anisotropy in rhombohedral graphene",
+    "summary": "- Non‑magnetic, rotational‑symmetry‑breaking order in rhombohedral hexalayer graphene appears as extreme resistance anisotropy near a van Hove singularity.\n- The anisotropy exhibits hysteretic memory over wide doping sweeps, indicating a hidden electronic order.\n- It competes with orbital ferromagnetism: suppressed by valley polarization and re‑emerges near field compensation.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47337": {
+    "title": "From graph science to damage-tolerant design of lattice structures",
+    "summary": "- Graph‑network model replaces exhaustive FEM for damage‑tolerant lattice design.\n- Flags >99 % of failure‑causing damage cases, cutting FEM analysis to only flagged designs.\n- Optimized lattices stay within 2 % mass of full FEM designs, yielding large time savings.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47393": {
+    "title": "Thermal topology of square-root and $2^n$-root topological insulators",
+    "summary": "- Square‑root topological insulators inherit a quantized Uhlmann phase from a parent Hamiltonian; the Gibbs state restricted to the parent sector is a rescaled version of the parent with thermal weights set by the square‑root spectrum.\n- In 1D models (SSH, diamond chain) the full Uhlmann phase varies smoothly with temperature, while the parent sector exhibits a thermally driven topological transition with closed‑form critical temperatures; the residual sector is trivial",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47405": {
+    "title": "Electron hydrodynamics in materials from first principles",
+    "summary": "- Developed a first‑principles framework for electron hydrodynamics, deriving a viscous Boltzmann equation via Chapman‑Enskog theory and a gauge‑invariant hydrodynamic momentum.\n- Predicted viscosity tensors for graphene and phosphorene, matching experiments for graphene and revealing a two‑order‑of‑magnitude anisotropy in phosphorene driven by anisotropic effective mass.\n- Provided temperature‑dependent viscosity and Reynolds numbers, enabling microscopic interpretation of hydrodynamic transport and guiding material discovery for viscous electronic devices.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47413": {
+    "title": "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+    "summary": "- Heteroepitaxial Er‑doped CaWO₄ thin films grown on Si(via a 15 nm YSZ buffer by MBE.\n- XRD/TEM confirm epitaxial registry and crystalline quality on YSZ, Si, and SOI substrates.\n- Strain‑dependent shifts in the Er Y₁–Z₁ emission line link lattice strain to optical behavior.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47434": {
+    "title": "Non-monotonic polar order and density-fluctuation suppression in hydrodynamic pusher-puller mixtures",
+    "summary": "- Polar order peaks at intermediate pusher fraction, surpassing pure-pusher or pure-puller suspensions.\n- Pushers become more ordered than pullers in part of the mixed regime; mean active stress cancellation at 50:50 does not explain the enhancement.\n- Density fluctuations are largest in puller‑rich mixtures and diminish as pushers are added, so maximal polar order does not coincide with maximal density heterogeneity.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47540": {
+    "title": "Gapped boundaries of abelian anyon theories with no Lagrangian subgroup",
+    "summary": "- Shows a 2D lattice Hamiltonian can realize a topological order with no bulk condensable boson yet have a fully gapped boundary.\n- Constructs a commuting‑projector model for the three‑fermion theory on a half‑plane where all local operators act as scalars on the ground state.\n- Demonstrates that the standard correspondence between gapped boundaries and Lagrangian subgroups breaks down when the local operator algebra lacks a tensor‑product structure.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47851": {
+    "title": "Fiber-Optic Platform for Time-Resolved Neutron Scattering from Laser-Pumped Materials",
+    "summary": "- Laser‑pump neutron‑probe platform with cryogenic fiber‑optic insert for time‑resolved scattering of optically excited materials.\n- Event‑mode acquisition synchronized to pulsed diode laser; data reduction tracks \\(S(\\mathbf{Q},E;t)\\) and effective spin temperature via detailed balance.\n- Demonstrated on YbAlO₃: measured time evolution of the two‑spinon continuum after resonant Yb³⁺ excitation, mapping the excitation spectrum over time.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47861": {
+    "title": "Competing phases in a quadratic spin-Holstein model",
+    "summary": "- Quadratic spin-Holstein model maps to spinless fermions with quadratic electron‑phonon coupling, studied via variational non‑Gaussian ansatz.\n- Ground‑state phase diagram at half filling shows competing CDW, PS, and BOW phases; uniform superconductivity is only metastable.\n- Open‑boundary simulations reveal edge depletion and coexistence of CDW and BOW in the bulk, highlighting trapped‑ion platforms for exploring nonlinear fermion‑boson physics.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.47941": {
+    "title": "$\\mathcal{PT}$-symmetric Spin Textured Wigner Crystals",
+    "summary": "- Wigner crystals in a 2D λ‑jellium with time‑reversal symmetry form in‑plane spin vortex–antivortex textures, yielding zero net magnetization.\n- These spin‑textured WCs interpolate between electron liquid and out‑of‑plane ferromagnetic WCs while preserving combined PT symmetry.\n- Hartree‑Fock calculations show a lower Fock energy from reduced quantum distance in Kramers‑degenerate bands, driven by non‑Abelian quantum geometry at small transfer momenta.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.48118": {
+    "title": "The paramagnetic Mott transition and distinct local and nonlocal dynamics in Ni$_4$Nb$_2$O$_9$",
+    "summary": "- Paramagnetic Mott insulator identified in Ni₄Nb₂O₉ with half‑filled Ni e_g manifold.\n- Two identical Ni sublattices share local self‑energies but display distinct momentum‑dependent magnetic susceptibilities.\n- Sub‑lattice selective instability drives antiparallel polarization, accounting for ferrimagnetism and compensation point.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.48203": {
+    "title": "Absence of superconductivity in the half-filled $t$-$J$-$U$ model",
+    "summary": "- Proved that half‑filled $t$‑$J$‑$U$ model ground states lack superconducting off‑diagonal long‑range order.\n- Showed largest two‑particle reduced density matrix eigenvalue is $o(V)$ for any bipartite graph with $J\\Delta\\le4U$.\n- Excludes predicted $d$‑wave gossamer superconductivity on the square lattice; proof verified in Lean.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.48229": {
+    "title": "Single and Two-Spin Excitations in a Mixed-Spin $1/2$-$1$-$1/2$ Trimer Chain",
+    "summary": "- Gapped excitation spectrum of the 1/2–1–1/2 mixed‑spin trimer chain revealed by Lanczos diagonalization.\n- Identification of triplon‑1, triplon‑2, composite triplons, and triplon‑penton modes in single‑ and two‑spin dynamical responses.\n- Trimer and coupled‑trimer energy",
+    "timestamp": "2026-12-31"
+  },
+  "2612.48317": {
+    "title": "Chern Numbers from Classical Snapshots",
+    "summary": "- Chern number |C| fixes algebraic decay of snapshot overlap probability: exponent = 1/(|C| + .\n- Non‑Abelian replica field theory links band geometry to stiffness and |C| to WZW level.\n- Hofstadter simulations confirm scaling; bilayers with identical quantum metric but different |C| show distinct decay.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.48341": {
+    "title": "Optically-induced Increase of Magnon Coherence Time at Room Temperature",
+    "summary": "- Demonstrated that laser pulses extend magnon coherence time at room temperature in bulk hematite.\n- Attribution to optical nonlinear renormalization of magnon self‑energy, confirmed by macrospin simulations and many‑body theory.\n- Results support the use of magnons for scalable, fibre‑optic compatible quantum technologies.",
+    "timestamp": "2026-12-31"
+  },
+  "2612.48471": {
+    "title": "Integer slopes restore Luttinger's count in incommensurate metals",
+    "summary": "- Integer slopes of filling‑volume chords recover Luttinger’s count in incommensurate density‑wave metals.\n- Neighboring commensurate wavevectors enforce these slopes; two counts fix mediant fillings without a spectral gap.\n- Simulated quantum oscillations and a blind benchmark confirm the rule, linking orbit geometry to integer slopes.",
+    "timestamp": "2026-12-31"
   }
 }
