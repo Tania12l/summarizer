@@ -1,49 +1,4 @@
 {
-  "2610.02167": {
-    "title": "Polynomial-time classical and quantum simulation of quantum impurity models",
-    "summary": "- Classical algorithms run in polynomial time to estimate ground‑state energy and partition function of quantum impurity models.\n- Complexity improved from quasipolynomial to polynomial for static properties.\n- Dynamical properties (nonequilibrium Green’s functions) are classically hard but efficiently computable on a quantum computer, capturing full quantum computational power.",
-    "timestamp": "2026-10-03"
-  },
-  "2610.02097": {
-    "title": "A No-Go Theorem for Order-Two Clifford Electric-Magnetic Duality",
-    "summary": "- Z₂ toric code: any locality‑preserving Clifford realizing EM duality cannot be order‑two.\n- Z_N toric code: order‑two Clifford exists only for odd N; impossible for even N.\n- Shows emergent duality group law need not lift to a microscopic Clifford, via unavoidable string crossings.",
-    "timestamp": "2026-10-03"
-  },
-  "2610.02075": {
-    "title": "Universal Bound and Phase Transition in Many-Body Fermionic Non-Gaussianity",
-    "summary": "- Derived universal upper bound and Haar mean of magic Rényi entropy, showing typical Haar‑random states reach maximal density \\(\\ln(4/\\) per Majorana in the large‑system limit.\n- Showed that MRE can differ extensively between states with identical covariance matrices, revealing non‑Gaussianity beyond covariance.\n- Identified a first‑order transition in MRE density during imaginary/real‑time evolution under the SYK Hamiltonian, marked by a kink and permutation‑symmetry breaking, absent in the thermal free energy.",
-    "timestamp": "2026-10-03"
-  },
-  "2610.02006": {
-    "title": "Magnetic Phase Diagrams and Spin Hamiltonian of Monoclinic $α$-RuCl$_3$ from Angle-Dependent Torque Studies",
-    "summary": "- Monoclinic α‑RuCl₃ (≤100 µm) shows a 14 K magnetic transition, higher than the 7 K zigzag order in rhombohedral samples.\n- Torque magnetometry up to 16 T uncovers anisotropic phase diagrams with reduced symmetry and larger critical fields.\n- Field‑induced phases differ from rhombohedral counterparts, implying distinct spin‑Hamiltonian parameters.",
-    "timestamp": "2026-10-03"
-  },
-  "2610.01990": {
-    "title": "Frustration-induced multiferroicity in hauerite MnS2",
-    "summary": "- Below 48 K MnS₂ develops collinear AFM order, doubles the unit cell, breaks inversion symmetry, and shows up to 360 µC/m² ferroelectric polarization (type",
-    "timestamp": "2026-10-03"
-  },
-  "2610.01860": {
-    "title": "Approximation theorems for fermionic Gaussian states",
-    "summary": "- Quantitative monogamy of two‑point correlations in fermionic Gaussian states via Majorana covariance matrices.\n- Product‑state approximations for ground‑state and finite‑temperature energies on high‑degree graphs with error \\(O(D^{-1/2})\\).\n- Finite Gaussian de Finetti theorem (\\(O(k/n)\\) trace‑norm closeness) and \\(O(r^{-1})\\) decay of conditional mutual information, yielding \\(O(r^{-1/2})\\) trace‑norm recoverability.",
-    "timestamp": "2026-10-03"
-  },
-  "2610.01714": {
-    "title": "Complex magnetic phase diagrams in Tb$_2$IrAl$_4$Ge$_2$ and Er$_2$IrAl$_4$Ge$_2$",
-    "summary": "- Tb₂IrAl₄Ge₂ orders antiferromagnetically at 25 K, showing field‑induced metamagnetic transitions and nonlinear Hall effect.\n- Er₂IrAl₄Ge₂ undergoes three zero‑field transitions and hosts multiple low‑field, competing magnetic phases.\n- Both Ir‑based compounds expand the Ln₂MAl₄Ge₂ family, revealing diverse magnetic behavior in the Tb₂NiAl₄Ge₂‑type structure.",
-    "timestamp": "2026-10-03"
-  },
-  "2610.01600": {
-    "title": "Why polar excitons stay sharp: parity protection of the center-of-mass recoil channel in exciton-phonon scattering",
-    "summary": "- Fröhlich coupling generates a universal COM‑recoil channel at \\(q_*=\\sqrt{2M_{\\rm ex}\\hbar\\omega_{\\rm LO}}/\\hbar\\) that yields a \\(1s\\to1s\\) absorption rate ∝ \\(N_{\\rm LO}(T)\\).\n- The recoil linewidth scales as \\(\\gamma_{\\rm LO}^{\\rm recoil}\\propto\\mathcal{F}_{1s,1s}(q_*)^2\\) and vanishes for mass‑symmetric excitons (η≈due to destructive electron–hole interference, explaining the sharp perovskite exciton lines.\n- The observed 27",
-    "timestamp": "2026-10-03"
-  },
-  "2610.01594": {
-    "title": "Mass-asymmetry-controlled exciton dressing and dissociation in a quantum lattice model",
-    "summary": "- Equal‑mass excitons are protected from phonon dressing by an exchange selection rule, preventing polaronic cloud formation.\n- Increasing mass asymmetry breaks this rule, inducing a strong local polaronic dressing and an internal dressing crossover.\n- The dissociation boundary is set by the global balance of Coulomb binding and polaronic stabilization, largely independent of dressing, and the symmetry that blocks dressing also drives dissociation at strong coupling.",
-    "timestamp": "2026-10-03"
-  },
   "2610.02234": {
     "title": "Spectral Crossings Diagnose Multiply Quantized Vortex Splitting",
     "summary": "- Spectral zero‑energy crossings in a two‑component Haldane sphere reveal whether a charge‑\\(r\\) vortex is fused or split into \\(r\\) unit zeros.\n- The critical detuning scales as \\(|\\tau_c|\\sim N^{-(r+}\\) for a fused vortex and \\(\\sim N^{-2}\\) for resolved unit zeros, confirmed by Feshbach reduction and numerics for \\(r=1,2,3\\).\n- When a partially split cluster’s diameter \\(d\\) reaches the magnetic length \\(\\ell_B\\), the scaling crosses over, enabling spectroscopic inference of \\(d\\) below imaging resolution.",
@@ -5223,5 +5178,80 @@
     "title": "Integer slopes restore Luttinger's count in incommensurate metals",
     "summary": "- Integer slopes of filling‑volume chords recover Luttinger’s count in incommensurate density‑wave metals.\n- Neighboring commensurate wavevectors enforce these slopes; two counts fix mediant fillings without a spectral gap.\n- Simulated quantum oscillations and a blind benchmark confirm the rule, linking orbit geometry to integer slopes.",
     "timestamp": "2026-12-31"
+  },
+  "2612.49177": {
+    "title": "Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation",
+    "summary": "- Tucker decomposition of the electron‑phonon vertex in Wannier representation shares lattice‑vector bases across orbitals and displacements.\n- Provides 2–7× memory savings and 6–6× faster interpolation than SVD, maintaining superconductivity accuracy and improving silicon hole‑mobility.\n- Deterministic factorization with known reconstruction error, seamlessly replacing the vertex in standard workflows.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49180": {
+    "title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
+    "summary": "- LSM anomaly in 1D spin chains with \\(\\mathbb Z_n\\times\\mathbb Z_n\\) symmetry forces a gapless CFT with central charge \\(c\\ge n-1\\) (for prime‑power \\(n\\)).\n- For \\(n=2\\) the bound \\(c\\ge1\\) holds for any unitary CFT, not just rational ones.\n- The bound is saturated by the \\(SU(n)_1\\) WZW model, and similar bounds apply to other finite‑group anomalies.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49188": {
+    "title": "Conserved boundary charges for integrable boundary defects",
+    "summary": "- Explicitly built a bond‑dimension‑16 MPO projector onto edge‑mode sectors via nested Sklyanin double‑row transfer matrices, with Pauli‑string weight decaying exponentially into the bulk.\n- Showed this conserved edge charge yields infinite‑temperature boundary autocorrelations, deriving closed‑form Mazur bounds for both a spin‑½ impurity and a longitudinal field defect.\n- Demonstrated that a local unitary pulse flips the edge occupation with probability decaying exponentially with distance, with the localization length diverging at the unbinding threshold, connecting to known quasi‑local edge modes.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49193": {
+    "title": "Disentangling Disorder and Quantum Fluctuations in a Triangular Bilayer Antiferromagnet",
+    "summary": "- Broad excitation continuum in K₂Ni₂(SeO₃)₃ stems from both exchange disorder (Se positional disorder) and quantum fluctuations.\n- Exchange disorder redistributes spectral weight within the one‑magnon band while preserving sharp modes and the 1/3 magnetization plateau via local three‑fold symmetry.\n- Spin‑wave analysis shows disorder smears van Hove singularities in the two‑magnon continuum, intertwining disorder and quantum effects.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49207": {
+    "title": "Disorder-Induced Magnetization Plateaus in a Triangular Bilayer Quantum Magnet",
+    "summary": "- Spin‑½ Co²⁺ dimers on a triangular lattice with inter‑dimer exchange via dipolar (SeO₃)²⁻ polyanions.\n- Fractional magnetization plateaus at 1/3, 1/2, 2/3, 5/6 Hₛ; 1/3 and 2/3 relieve",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49218": {
+    "title": "Electronic Structure at the Metal-Organic Interface of Discrete NDI-T2 Oligomers on Ag",
+    "summary": "- LEIPES, UPS, and XPS show thickness‑dependent band bending (~6 eV) and bandgap narrowing at low coverage due to image‑charge effects.\n- Ionization energy and electron affinity are measured with ~02 eV precision, matching cyclic‑voltammetry values.\n- Thermally crystallized films exhibit similar electronic behavior to as‑cast films, with only a slight rise in ion",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49241": {
+    "title": "Winding number from quantum correlations at finite temperature",
+    "summary": "- Winding number ν = 0, ±1 of a finite‑temperature Kitaev wire is expressed as a sum of two‑point quantum correlations, independent of operator ordering.\n- Numerical evaluation of ν and fermion logarithmic negativity maps the thermal phase diagram; the quantum‑critical fan appears where ν deviates from its quantized values.\n- The study shows the topological index is genuinely quantum, fully characterized by quantum correlations even at non‑zero temperature.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49293": {
+    "title": "Effect of a tunneling conductivity on absorption and the gap field in a nanoparticle-on-graphene-on-mirror cavity",
+    "summary": "- Tunneling conductivity across the graphene layer reverses the absorption trend of a 60 nm Au sphere–mirror cavity when the graphene chemical potential is increased.\n- Raising the chemical potential from 10 eV to 00 eV reduces 640 nm absorption by 4 % (plane‑only) but boosts it by 24 % with tunneling; at 688 nm the effect is +8",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49317": {
+    "title": "Estimating the equation of state of supercooled liquid water from the scattering intensity of nanodroplets",
+    "summary": "- Uses the first minimum of \\(S_{\\rm OO}(q)\\) or \\(I(q)\\) to infer droplet radius \\(R_1\\) and effective density \\(\\rho_1\\), reproducing water’s density‑maximum anomaly.\n- Applies a curvature‑corrected Young–Laplace relation with \\(R_1\\) to compute internal pressures, producing an EOS that matches pressure‑tensor calculations.\n- Demonstrates that the first sharp diffraction peak position is a density proxy, enabling EOS reconstruction without knowing \\(N\\) and capturing the LDL–HDL transition.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49344": {
+    "title": "Twist-Controlled Tunneling in Graphene Double Layers Reveals its Exciton-Condensate Goldstone Modes",
+    "summary": "- Exciton condensate forms in graphene double layers at half‑odd‑integer Landau level filling.\n- Goldstone modes are gapless with linear dispersion, producing a Josephson‑like zero‑bias conductance peak at zero twist.\n- Interlayer twist adds in‑plane momentum, splitting the peak proportionally to the twist angle and revealing the Goldstone mode dispersion.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49416": {
+    "title": "Terahertz signatures of Non-Markovian polarization dynamics",
+    "summary": "- Phenomenological model couples charge, spin, and lattice to reveal Non‑Markovian polarization via one parameter.\n- Demonstrated memory effects in THz response of a magnetoelectric antiferromagnet, a colossal‑magnetoresistance manganite, and a non‑magnetic glass.\n- Enables quantitative access to Non‑Markovian dynamics and relaxation‑time distributions in magnetoelectric/multiferroic THz spectroscopy.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49673": {
+    "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+    "summary": "- Introduces SMART, a framework that guides LLM agents through coding tasks with runtime physical/numerical checks and verifiable record‑keeping.\n- Boosts self‑consistent Hartree‑Fock success from 76 % to 94 % and verifiable records from 28 % to 93 % across 900 runs with 7 LLMs.\n- Identifies a nearly flat Chern band with ideal quantum geometry in AB‑stacked twisted SnSe₂ at 5°.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49803": {
+    "title": "Dual-branch Neural Quantum States",
+    "summary": "- DuoNQS merges symmetry‑preserving NQS and autoregressive sampling into a single dual‑branch network.\n- Enables efficient ancestral sampling with ~8× speedup, simulating 20×20 Heisenberg lattices on one GPU.\n- Finite‑size analysis suggests a gapless quantum spin liquid with algebraically decaying spin correlations.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.49970": {
+    "title": "Revised crystal structure, disordered spin dynamics, and dichotomous magnetic excitations in a field-induced intermediate state of the honeycomb Kitaev magnet Na$_2$Co$_2$TeO$_6$",
+    "summary": "- Revised crystal structure reveals a triangular Na layer between Co honeycomb planes, resolving Na‑ordering inconsistencies.\n- Transverse‑field muon experiments detect a quantum phase transition at 7 T to a quantum‑disordered state.\n- Inelastic neutron scattering at 55 T shows coexistence of low‑energy magnons and high‑energy spinons, indicating a spin‑liquid–like state in a partially polarized background.",
+    "timestamp": "2027-01-01"
+  },
+  "2612.50059": {
+    "title": "Triangulene dimers and trimers: meV-accurate spin gaps and exchange mechanism",
+    "summary": "- DMRG with SU(symmetry delivers 1 meV‑accurate spin gaps for 44‑site dimer and 66‑site trimer Hubbard models.\n- Small CAS active spaces miss energies by 2–3 eV and gaps by 10–25 %; U≈t reproduces experiments with J≈7 meV and β≈\n- Exchange combines kinetic third‑neighbor hopping and Coulomb‑driven superexchange.",
+    "timestamp": "2027-01-01"
   }
 }
