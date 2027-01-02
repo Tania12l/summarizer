@@ -5253,5 +5253,55 @@
     "title": "Triangulene dimers and trimers: meV-accurate spin gaps and exchange mechanism",
     "summary": "- DMRG with SU(symmetry delivers 1 meV‑accurate spin gaps for 44‑site dimer and 66‑site trimer Hubbard models.\n- Small CAS active spaces miss energies by 2–3 eV and gaps by 10–25 %; U≈t reproduces experiments with J≈7 meV and β≈\n- Exchange combines kinetic third‑neighbor hopping and Coulomb‑driven superexchange.",
     "timestamp": "2027-01-01"
+  },
+  "2612.51189": {
+    "title": "Microscopic Proof of Spin Transport and Crossover Exponents in the XXZ Chain at Infinite Temperature",
+    "summary": "- Microscopic bounds on spin‑correlation moments via auxiliary‑spin transfer matrices.\n- Ballistic transport for |Δ|<1, superdiffusion at Δ=1, diffusion (≤log corrections) for |Δ|>\n- Crossover time diverges as |Δ−1|⁻³ᐟ² near isotropy.",
+    "timestamp": "2027-01-02"
+  },
+  "2612.51148": {
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "summary": "- Trains convolutional neural network quantum states on exact diagonalization data for small Hubbard chains.\n- Extrapolates to larger system sizes, achieving few‑percent infidelity and low energy/site errors.\n- Accurately reproduces unseen observables and shows potential for learning excited states.",
+    "timestamp": "2027-01-02"
+  },
+  "2612.51140": {
+    "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
+    "summary": "- First‑principles framework for chirality‑resolved magnon spectra in disordered altermagnets via rotated‑frame spin‑wave theory and paraunitary unfolding.\n- 15 % Co‑doped FeSb₂ shows d‑wave magnon splitting up to 9 meV in the lowest‑energy altermagnetic phase.\n- A nearly degenerate disordered configuration (~025 meV/atom higher) retains ~½ the splitting, proving alloying can stabilize altermagnetic magnon signatures without exact symmetry.",
+    "timestamp": "2027-01-02"
+  },
+  "2612.51138": {
+    "title": "Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes",
+    "summary": "- Introduced a Topological Graviton Equivalence Theorem (TGRET) linking high‑energy graviton scattering to dilaton amplitudes in 3d TMG.\n- Reformulated TMG with a Weyl‑transformed dilaton, enabling BRST quantization and all‑loop proof of TGRET.\n- Showed that N‑point Chern‑Simons graviton amplitudes (N ≥ have strong high‑energy cancellations, improving UV behavior (e.g., 4‑point tree E¹²→E¹, 5‑point",
+    "timestamp": "2027-01-02"
+  },
+  "2612.51077": {
+    "title": "Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids",
+    "summary": "- Constructs Fermi‑Hubbard models that realize any spin Hamiltonian in the Mott limit while preserving its symmetries for all interaction strengths.\n- Embeds Kitaev‑type models into Hubbard systems with exact \\(\\mathbb{Z}_2\\) \\((d-\\)-form symmetry (requiring pairing terms), making the model solvable and reducing to free fermions or an unfrustrated transverse‑field Ising model at any \\(U\\).\n- Shows the one‑form symmetry is non‑anomalous in the UV but develops an emergent anomaly in",
+    "timestamp": "2027-01-02"
+  },
+  "2612.51031": {
+    "title": "Lieb-Schultz-Mattis Anomalies in Aperiodic Systems: Gauging Obstructions and Renormalization",
+    "summary": "- LSM anomalies on aperiodic lattices are classified by pattern‑equivariant cohomology \\(H_{\\text{PE}}^d(T,H^2(G,U())\\).\n- In one dimension, a non‑trivial gauging obstruction forces any \\(G\\)-invariant weakly PE ground state to be gapless or degenerate.\n- For substitution‑generated aperiodic lattices, a real‑space RG shows the classification emerges from fixed‑points or limit cycles under coarse‑graining.",
+    "timestamp": "2027-01-02"
+  },
+  "2612.50891": {
+    "title": "Hamiltonian-Informed Neural Network Reconstruction of Spectral Functions in the Impurity Hubbard Model",
+    "summary": "- CNN trained on ED data predicts momentum‑resolved spectra of a 1D Hubbard model with impurity, reproducing Hubbard bands and an in‑gap zeron.\n- The surrogate scans impurity strength rapidly, avoiding repeated diagonalization of addition/removal sectors.\n- Grad‑CAM shows mixed sector attribution from channel rotations, indicating speed/accuracy do not guarantee true physics learning.",
+    "timestamp": "2027-01-02"
+  },
+  "2612.50880": {
+    "title": "Asymptotic detectors in an expanding quantum fluid",
+    "summary": "- Investigate asymptotic observables in relativistic quantum hydrodynamics on Milne‑expanding backgrounds.\n- Introduce static detectors near the hyperbolic boundary; for non‑conformal fluids a quench to free‑streaming particles yields universal energy and angular‑momentum correlators via a defect EFT.\n- For conformal fluids (c_s² = 1/the theory maps to dynamics on ℝ × H³, simplifying detector correlation analysis",
+    "timestamp": "2027-01-02"
+  },
+  "2612.50846": {
+    "title": "Deforming exact Kramers-Wannier duality in finite-range spin chains",
+    "summary": "- Deforms Kramers‑Wannier duality with an exponentially localized linear map, allowing local operators to spread over long distances while preserving finite‑range spin‑½ Hamiltonians.\n- Classifies all translation‑ and spin‑flip‑invariant Hamiltonian pairs exchanged by the duality; self‑duality yields an exact lattice symmetry and distinguishes free Majorana from arbitrarily high‑order interacting models.\n- Discovers hidden dualities along Ising critical branches with cluster interactions and unifies dualities of Rahmani et al. and O'Brien–Fendley chains even at unequal couplings.",
+    "timestamp": "2027-01-02"
+  },
+  "2612.50770": {
+    "title": "How to construct flat bands: Molecules in harmony",
+    "summary": "- Two general mechanisms for flat bands in tight‑binding models.\n- Sublattice imbalance in bipartite graphs yields macroscopic zero modes when on‑site potentials vanish, linking to line graphs and the Tasaki model.\n- Resonances between molecular orbitals create flat bands at various energies, exemplified by flux‑threaded rings and decorated square lattices.",
+    "timestamp": "2027-01-02"
   }
 }

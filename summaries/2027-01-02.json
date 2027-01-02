@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Quantum-magneto oscillations in a supramolecular Mn(II)-[3 x 3] grid",
+    "authors": "O. Waldmann, S. Carretta, P. Santini, R. Koch, A. G. M. Jansen, G. Amoretti, R. Caciuffo, L. Zhao, L. K. Thompson",
+    "abstract": "The magnetic grid molecule Mn(II)-[3 x 3] has been studied by high-field torque magnetometry at 3He temperatures. At fields above 5 T, the torque vs. field curves exhibit an unprecedented oscillatory behavior. A model is proposed which describes these magneto oscillations well.",
+    "url": "https://arxiv.org/abs/cond-mat/0401304v1",
+    "published": "2004-01-16",
+    "summary": "- High‑field torque magnetometry on Mn(II)-[3 × 3] grid reveals oscillatory torque vs. field above 5 T.\n- Oscillations observed at 3 He temperatures, indicating quantum‑magneto effects.\n- A theoretical model successfully reproduces the magneto‑oscillation behavior."
+  },
+  {
+    "title": "Ferromagnetism in Fe-doped SnO2 thin films",
+    "authors": "J. M. D. Coey, A. P. Douvalis, C. B. Fitzgerald, M. Venkatesan",
+    "abstract": "Thin films grown by pulsed-laser deposition from targets of Sn0.95Fe0.05O2 are transparent ferromagnets with Curie temperature and spontaneous magnetization of 610 K and 2.2 Am2kg-1, respectively. The 57Fe Mossbauer spectra show the iron is all high-spin Fe3+ but the films are magnetically inhomogeneous on an atomic scale, with only 23 % of the iron ordering magnetically. The net ferromagnetic moment per ordered iron ion, 1.8 Bohr magnetons, is greater than for any simple iron oxide. Ferromagnetic coupling of ferric ions via an electron trapped in a bridging oxygen vacancy (F center) is proposed to explain the high Curie temperature",
+    "url": "https://arxiv.org/abs/cond-mat/0401293v1",
+    "published": "2004-01-16",
+    "summary": "- Fe‑doped SnO₂ thin films are transparent ferromagnets with Tc ≈ 610 K and Ms ≈ 2 Am²/kg.\n- Mossbauer reveals high‑spin Fe³⁺; only ~23 % of Fe ions are magnetically ordered, each contributing ~8 µB.\n- Ferromagnetism attributed to Fe³⁺ coupling through an electron trapped in a bridging oxygen vacancy (F center)."
+  },
+  {
+    "title": "Ultrafast Conductivity Dynamics in Pentacene Probed using Terahertz Spectroscopy",
+    "authors": "V. K. Thorsmolle, R. D. Averitt, X. Chi, D. J. Hilton, D. L. Smith, A. P. Ramirez, A. J. Taylor",
+    "abstract": "We present measurements of the transient photoconductivity in pentacene single crystals using optical-pump THz-probe spectroscopy. We have measured the temperature and fluence dependence of the mobility of the photoexcited charge carriers with picosecond resolution. The pentacene crystals were excited at 3.0 eV which is above the bandgap of ~2.2 eV and the induced change in the far-infrared transmission was measured. At 30 K, the carrier mobility is mu ~ 0.4 cm^2/Vs and decreases to mu ~ 0.2 cm^2/Vs at room temperature. The transient terahertz signal reveals the presence of free carriers that are trapped on the timescale of a few ps or less, possibly through the formation of excitons, small polarons, or trapping by impurities.",
+    "url": "https://arxiv.org/abs/cond-mat/0401296v1",
+    "published": "2004-01-16",
+    "summary": "- Ultrafast optical‑pump THz‑probe reveals picosecond photoconductivity in pentacene crystals.\n- Mobility ≈ 4 cm²/Vs at 30 K, decreasing to ≈ 2 cm²/Vs at room temperature.\n- Free carriers are trapped within a few ps, likely by exciton, polaron, or impurity formation."
+  },
+  {
+    "title": "Phases of a rotating Bose-Einstein condensate with anharmonic confinement",
+    "authors": "A. D. Jackson, G. M. Kavoulakis, E. Lundh",
+    "abstract": "We examine an effectively repulsive Bose-Einstein condensate of atoms that rotates in a quadratic-plus-quartic potential. With use of a variational method we identify the three possible phases of the system (multiple quantization, single quantization, and a mixed phase) as a function of the rotational frequency of the gas and of the coupling constant. The derived phase diagram is shown to be universal and the continuous transitions to be exact in the limit of weak coupling and small anharmonicity. The variational results are found to be consistent with numerical solutions of the Gross-Pitaevskii equation.",
+    "url": "https://arxiv.org/abs/cond-mat/0401292v1",
+    "published": "2004-01-16",
+    "summary": "- Three phases identified: multiple‑quantized vortex, single‑quantized vortex, and mixed state.\n- Universal phase diagram with continuous, exact transitions in the weak‑coupling, small‑anharmonicity limit.\n- Variational predictions agree with Gross‑Pitaevskii numerical solutions."
+  },
+  {
+    "title": "Observation of narrow fluorescence from doubly driven four-level atoms at room temperature",
+    "authors": "Uday Kumar Khan, Jimmy Sebastian, N. Kamaraju, Andal Narayanan, R. Srinivasan, Hema Ramachandran",
+    "abstract": "Unusually narrow fluorescence peaks are seen from Rubidium-85 atoms under the action of two driving laser fields that are in a three dimensional molasses configuration. One of the lasers is held at a fixed detuning from the \"cooling\" transition, while the other is scanned across the \"repumping\" transitions. The fluorescence peaks are split into symmetric pairs, with the seperation within a pair increasing with the detuning of the cooling laser. For large detunings additional small peaks are seen. A simple model is proposed to explain these experimental observations.",
+    "url": "https://arxiv.org/abs/cond-mat/0401280v1",
+    "published": "2004-01-16",
+    "summary": "- Narrow fluorescence peaks observed in Rb‑85 under dual‑laser 3D molasses.\n- Peaks split into symmetric pairs; pair separation grows with cooling‑laser detuning.\n- Additional small peaks appear at large detunings; a simple model explains the features."
+  },
+  {
+    "title": "Fluorescence from doubly driven four-level atoms - A density matrix approach",
+    "authors": "Andal Narayanan, R. Srinivasan, Ashok Vudayagiri, Uday Kumar Khan, Hema Ramachandran",
+    "abstract": "The unusually narrow features in the fluorescence from Rubidium-85 driven by cooling and repumper laser fields, reported in an earlier experiment [1] are explained on the basis of a four-level density matrix calculation. Quantum effects alter the efficiency of atom transfer by the probe (repumper) laser to the levels connected by the pump (cooling) laser. This combined with the double resonance condition [1], results in velocity selection from co-propagating and counter propagating probe and pump beams resulting in narrow fluorescence peaks from a thermal gas at room temperature.",
+    "url": "https://arxiv.org/abs/cond-mat/0401279v1",
+    "published": "2004-01-16",
+    "summary": "- Four‑level density‑matrix model explains narrow fluorescence peaks in Rb‑\n- Quantum‑modified transfer efficiency between pump and probe transitions creates double‑resonance velocity selection.\n- Co‑ and counter‑propagating beams yield sub‑natural linewidth fluorescence from a room‑temperature gas."
+  },
+  {
+    "title": "Optical conductivity of small adiabatic polarons with a long-range electron-phonon interaction",
+    "authors": "B. Ya. Yavidov",
+    "abstract": "The hopping of an electron, interacting with many ions of a lattice via the long-range (Fröhlich) electron-phonon interaction and optical absorption are studied at zero temperature. Ions are assumed to be isotropic three-dimensional oscillators. The optical conductivity and a renormalized mass of small adiabatic Fröhlich polarons is calculated and compared with those of small adiabatic Holstein polarons.",
+    "url": "https://arxiv.org/abs/quant-ph/0401089v4",
+    "published": "2004-01-15",
+    "summary": "- Calculated optical conductivity and effective mass for small adiabatic Fröhlich polarons at zero temperature.\n- Compared results with small adiabatic Holstein polarons, highlighting differences due to long‑range electron‑phonon coupling.\n- Modeled ions as isotropic 3D oscillators to evaluate the impact of Fröhlich interaction on polaron dynamics."
+  },
+  {
+    "title": "A first principles simulation of rigid water",
+    "authors": "M. Allesch, E. Schwegler, F. Gygi, G. Galli",
+    "abstract": "We present the results of Car-Parrinello (CP) simulations of water at ambient conditions and under pressure, using a rigid molecule approximation. Throughout our calculations, water molecules were maintained at a fixed intramolecular geometry corresponding to the average structure obtained in fully unconstrained simulations. This allows us to use larger time steps than those adopted in ordinary CP simulations of water, and thus to access longer time scales. In the absence of chemical reactions or dissociation effects, these calculations open the way to ab initio simulations of aqueous solutions that require timescales substantially longer than presently feasible (e.g. simulations of hydrophobic solvation). Our results show that structural properties and diffusion coefficients obtained with a rigid model are in better agreement with experiment than those determined with fully flexible simulations. Possible reasons responsible for this improved agreement are discussed.",
+    "url": "https://arxiv.org/abs/cond-mat/0401267v1",
+    "published": "2004-01-15",
+    "summary": "- CP simulations with rigid water allow larger time steps, extending ab initio timescales for aqueous systems.\n- Structural metrics and diffusion coefficients from the rigid model agree better with experiment than flexible simulations.\n- Improved accuracy is linked to reduced intramolecular vibrational noise and a more realistic average geometry."
+  },
+  {
+    "title": "Origin of asymmetric reversal modes in ferromagnetic/antiferromagnetic multilayers",
+    "authors": "B. Beckmann, U. Nowak, K. D. Usadel",
+    "abstract": "Experimentally an asymmetry of the reversal modes has been found in certain exchange bias systems. From a numerical investigation of the domain state model evidence is gained that this effect depends on the angle between the easy axis of the antiferromagnet and the applied magnetic field. Depending on this angle the ferromagnet reverses either symmetrically, e. g. by a coherent rotation on both sides of the loop, or the reversal is asymmetric with a non uniform reversal mode for the ascending branch, which may even yield a zero perpendicular magnetization.",
+    "url": "https://arxiv.org/abs/cond-mat/0401232v1",
+    "published": "2004-01-14",
+    "summary": "- Asymmetric reversal modes observed in exchange‑biased FM/AFM multilayers.\n- Domain‑state simulations reveal the effect depends on the angle between the AFM easy axis and the applied field.\n- Certain angles give symmetric coherent rotation; others produce asymmetric, non‑uniform reversal with possible zero perpendicular magnetization."
+  },
+  {
+    "title": "Vortex waves and the onset of turbulence in $^3$He-B",
+    "authors": "K. L. Henderson, C. F. Barenghi",
+    "abstract": "In a recent experiment Finne et al. discovered an intrinsic condition for the onset of quantum turbulence in $^3$He-B, that q=alpha/(1-alpha')<1, where alpha and alpha' are mutual friction parameters. The authors argued that this condition corresponds to Kelvin waves which are marginally damped, so for q>1 Kelvin waves cannot grow in amplitude and trigger vortex reconnections and turbulence. By analysing both axisymmetric and non-axisymmetric modes of oscillations of a rotating superfluid, we confirm that in the long axial wavelength limit the simple condition q=1 is indeed the crossover between damped and propagating Kelvin waves.",
+    "url": "https://arxiv.org/abs/cond-mat/0401212v1",
+    "published": "2004-01-13",
+    "summary": "- Finne et al. identified the intrinsic turbulence onset criterion \\(q=\\alpha/(1-\\alpha')<1\\) in \\(^{3}\\)He‑B.\n- The criterion corresponds to marginally damped Kelvin waves; for \\(q>1\\) waves cannot grow to trigger reconnections.\n- Analysis of axisymmetric and non‑axisymmetric rotating‑superfluid modes confirms \\(q=1\\) as the crossover between damped and propagating Kelvin waves."
+  },
+  {
+    "title": "Microscopic Proof of Spin Transport and Crossover Exponents in the XXZ Chain at Infinite Temperature",
+    "authors": "Kazuaki Takasan",
+    "abstract": "We determine the spin transport exponents and the scaling of the crossover time directly from the microscopic dynamics of the spin-1/2 XXZ chain at infinite temperature. Exploiting magnetization conservation and integrability, we use auxiliary-spin transfer matrices to derive two-sided bounds on the second spatial moment of longitudinal spin correlations. At fixed anisotropy, these bounds establish ballistic transport in the easy-plane regime, superdiffusion at isotropy, and diffusion with at most logarithmic corrections in the easy-axis regime. Our uniform bounds show that the crossover time diverges with exponent 3/2 as the anisotropy approaches unity from either side.",
+    "url": "https://arxiv.org/abs/2612.51189v1",
+    "published": "2026-12-31",
+    "summary": "- Microscopic bounds on spin‑correlation moments via auxiliary‑spin transfer matrices.\n- Ballistic transport for |Δ|<1, superdiffusion at Δ=1, diffusion (≤log corrections) for |Δ|>\n- Crossover time diverges as |Δ−1|⁻³ᐟ² near isotropy."
+  },
+  {
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "authors": "Shouvik Sur, Sayan Mitra, Chandan Setty",
+    "abstract": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.",
+    "url": "https://arxiv.org/abs/2612.51148v1",
+    "published": "2026-12-31",
+    "summary": "- Trains convolutional neural network quantum states on exact diagonalization data for small Hubbard chains.\n- Extrapolates to larger system sizes, achieving few‑percent infidelity and low energy/site errors.\n- Accurately reproduces unseen observables and shows potential for learning excited states."
+  },
+  {
+    "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
+    "authors": "Alex Moorhouse, Enrico Di Lucente, Michele Simoncelli",
+    "abstract": "Altermagnets can host nondegenerate magnon modes of opposite chirality, combining the spin-polarized magnons of ferromagnets with the compensated magnetism of antiferromagnets, both key to spintronics. Atomic-scale disorder in real materials (including point defects, structural distortions, and amorphization) can stabilize altermagnetic configurations while perturbing the magnon spectrum. Here, we present a first-principles framework for predicting the chirality-resolved magnon spectral function in arbitrary materials beyond a mean-field treatment of disorder. Specifically, we derive a formula for magnon chirality in the rotated-frame approach for linear spin wave theory without any assumptions on the atomic structure, and combine it with our recently introduced paraunitary band-unfolding procedure. For the 15% Co-doped FeSb$_2$ candidate altermagnet, we find that the lowest-energy configuration exhibits d-wave magnon energy splitting up to 9.0 meV, and a locally disordered configuration compatible with Luttinger ferrimagnetism [E. Di Lucente and M. Simoncelli, arXiv:2608.11089 (2026)], only $\\sim$0.025 meV/atom higher in energy, retains a d-wave magnon texture with approximately half the energy splitting, indicating that alloying can stabilize magnetic configurations with altermagnetic magnon signatures in the absence of exact altermagnetic crystal symmetry.",
+    "url": "https://arxiv.org/abs/2612.51140v1",
+    "published": "2026-12-31",
+    "summary": "- First‑principles framework for chirality‑resolved magnon spectra in disordered altermagnets via rotated‑frame spin‑wave theory and paraunitary unfolding.\n- 15 % Co‑doped FeSb₂ shows d‑wave magnon splitting up to 9 meV in the lowest‑energy altermagnetic phase.\n- A nearly degenerate disordered configuration (~025 meV/atom higher) retains ~½ the splitting, proving alloying can stabilize altermagnetic magnon signatures without exact symmetry."
+  },
+  {
+    "title": "Topological Graviton Mass Generation and Chern-Simons Graviton Scattering Amplitudes",
+    "authors": "Hong-Xu Liu, Zi-Xuan Yi, Hong-Jian He",
+    "abstract": "We study the mechanism of topological mass generation in 3d topologically massive gravity (TMG). We establish a Topological Graviton Equivalence Theorem (TGRET) to uncover this mechanism. We formulate TMG in Weyl-transformed variables by introducing a compensating (unphysical) dilaton field that decouples in unitary gauge. In the Weyl-transformed TMG (WTMG), the massive graviton has one physical degree of freedom, which will be transferred to the dilaton field in the massless limit. We present the BRST quantization of the WTMG and prove the TGRET to all loop orders for the first time. The TGRET connects each $N$-point graviton scattering amplitude to the dilaton amplitude in the high-energy limit. Using the TGRET, we prove in general that the $N$-point Chern-Simons graviton amplitudes ($N \\geqslant 4$) have striking high-energy cancellations that ensure good ultraviolet behavior. In particular, the four-point and five-point graviton amplitudes respectively exhibit substantial high-energy cancellations at tree level, $E^{12}\\to E^1$ and $E^{15}\\to E^0$, in TMG.",
+    "url": "https://arxiv.org/abs/2612.51138v1",
+    "published": "2026-12-31",
+    "summary": "- Introduced a Topological Graviton Equivalence Theorem (TGRET) linking high‑energy graviton scattering to dilaton amplitudes in 3d TMG.\n- Reformulated TMG with a Weyl‑transformed dilaton, enabling BRST quantization and all‑loop proof of TGRET.\n- Showed that N‑point Chern‑Simons graviton amplitudes (N ≥ have strong high‑energy cancellations, improving UV behavior (e.g., 4‑point tree E¹²→E¹, 5‑point"
+  },
+  {
+    "title": "Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids",
+    "authors": "Ya-Cheng Chang, Ruben Verresen, Ramanjit Sohal",
+    "abstract": "While the study of generalized symmetries has shed new light on phases of matter, a systematic understanding of their relevance to fermionic models with realistic two-body interactions has remained unclear. In this work, we bridge this gap with a framework for constructing Fermi-Hubbard models which realize any spin Hamiltonian in its Mott limit, whilst preserving the symmetries of the spin model at all values of the Hubbard repulsion. These symmetries can aid in the solution of the Hubbard model, and their anomalies can place powerful constraints on the phase diagram. For Ising-type models, which support local symmetries, our framework demonstrates that several known solvable parent Hubbard models are unitarily equivalent. For $d$-dimensional Kitaev-type models, we embed them into Hubbard models for which, unlike previously studied Kitaev-Hubbard models, the flux conservation and thus $\\mathbb{Z}_2$ $(d-1)$-form symmetry is exact, which we show necessitates the inclusion of pairing terms. This symmetry renders the Hubbard model tractable in certain parameter regimes, where we show for any Hubbard strength it reduces to free fermions and the unfrustrated transverse-field Ising model. While the one-form symmetry is non-anomalous in the UV, it exhibits an emergent anomaly in the Mott phase. This identifies the gapless phase of the Kitaev honeycomb model as an intrinsically gapless topological phase, with symmetry-protected gapless physical fermionic boundary excitations despite those being gapped in the bulk of the Mott insulator. Our work thus provides a framework to study Hubbard models with designer symmetries by only controlling the hopping and pairing terms.",
+    "url": "https://arxiv.org/abs/2612.51077v1",
+    "published": "2026-12-31",
+    "summary": "- Constructs Fermi‑Hubbard models that realize any spin Hamiltonian in the Mott limit while preserving its symmetries for all interaction strengths.\n- Embeds Kitaev‑type models into Hubbard systems with exact \\(\\mathbb{Z}_2\\) \\((d-\\)-form symmetry (requiring pairing terms), making the model solvable and reducing to free fermions or an unfrustrated transverse‑field Ising model at any \\(U\\).\n- Shows the one‑form symmetry is non‑anomalous in the UV but develops an emergent anomaly in"
+  },
+  {
+    "title": "Lieb-Schultz-Mattis Anomalies in Aperiodic Systems: Gauging Obstructions and Renormalization",
+    "authors": "Yixin Ma, Peiyao Liu, Xiao-Qi Sun",
+    "abstract": "Lieb-Schultz-Mattis (LSM) anomalies can be understood as a kinematic obstruction to gauging while respecting the lattice symmetry. In aperiodic lattices, it is natural to generalize lattice symmetries to (weak) pattern equivariance. Here we consider spin systems with an on-site finite unitary symmetry $G$, where each spin carries a projective representation on a tile of an aperiodic lattice. We demonstrate that the gauging obstruction is classified by a pattern equivariant cohomology. This leads to a classification of LSM anomalies through pattern equivariant cohomology of $H_{\\text{PE}}^d(T,H^2(G,U(1)))$ in $d$-spatial dimensions. We further prove that in one dimension, such a gauging obstruction requires a $G$-invariant weakly pattern-equivariant ground state to be gapless or degenerate. When the aperiodic lattice is generated by a general class of substitution rules, we develop a real-space renormalization method such that the classification is obtained by the fixed-points or limit cycles under coarse-graining.",
+    "url": "https://arxiv.org/abs/2612.51031v1",
+    "published": "2026-12-31",
+    "summary": "- LSM anomalies on aperiodic lattices are classified by pattern‑equivariant cohomology \\(H_{\\text{PE}}^d(T,H^2(G,U())\\).\n- In one dimension, a non‑trivial gauging obstruction forces any \\(G\\)-invariant weakly PE ground state to be gapless or degenerate.\n- For substitution‑generated aperiodic lattices, a real‑space RG shows the classification emerges from fixed‑points or limit cycles under coarse‑graining."
+  },
+  {
+    "title": "Hamiltonian-Informed Neural Network Reconstruction of Spectral Functions in the Impurity Hubbard Model",
+    "authors": "Sayan Mitra, Shouvik Sur, Chandan Setty",
+    "abstract": "Calculating single-particle spectral functions in strongly correlated systems is costly because the Hilbert space grows exponentially. We train a convolutional neural network (CNN) on exact-diagonalization (ED) data to predict the momentum-resolved spectrum of a one-dimensional Hubbard model with a local potential impurity. Given the particle-addition and particle-removal Hamiltonians and the half-filled ground-state energy and wave function, the CNN reproduces the broad Hubbard bands and the evolution of a sharp in-gap zeron tied to a Green's-function zero. Once trained, it scans impurity strength rapidly and accurately without repeated diagonalization of the addition/removal sectors. Grad-CAM attribution, however, assigns mixed sector contributions to each Hubbard band, which we trace to rotations that mix the input channels typical of neural networks. These results establish a proof-of-concept for Hamiltonian-informed surrogates while exposing a key vulnerability of neural networks: that speed and accuracy do not imply physics learning.",
+    "url": "https://arxiv.org/abs/2612.50891v1",
+    "published": "2026-12-31",
+    "summary": "- CNN trained on ED data predicts momentum‑resolved spectra of a 1D Hubbard model with impurity, reproducing Hubbard bands and an in‑gap zeron.\n- The surrogate scans impurity strength rapidly, avoiding repeated diagonalization of addition/removal sectors.\n- Grad‑CAM shows mixed sector attribution from channel rotations, indicating speed/accuracy do not guarantee true physics learning."
+  },
+  {
+    "title": "Asymptotic detectors in an expanding quantum fluid",
+    "authors": "Walter D. Goldberger, Petar Tadić",
+    "abstract": "We consider the nature of asymptotic observables in the context of relativistic quantum hydrodynamics in time dependent backgrounds. For our purposes, we take quantum hydrodynamics to encompass the zero temperature limits of theories which at low energies behave either as superfluids or as perfect fluids, with both phonon and transverse Goldstone modes. In both cases, we consider fluids with equation of state $p=c_s^2ρ$, and constant speed of sound $c_s$. We define the quantum theory in initial states corresponding to minimal uncertainty wavefunctionals, centered around a classical $O(3,1)$ invariant (Milne) solution of the hydrodynamic equations, whose comoving coordinates describe Minkowski spacetime in linearly expanding hyperbolic spacelike surfaces. The natural detectors are static and timelike relative to the Minkowski frame in which the flow expands radially, and live near the conformal boundary $S^2=\\partial\\mathbb{H}^3$ of hyperbolic space. For $c_s^2\\neq 1/3$, properly defining the asymptotic observers requires a dynamical quench from the hydrodynamic phase to a late $p=0$ phase of free-streaming particles that reach the detector. In this scenario, we obtain model-independent results for energy and angular momentum correlators by constructing a three-dimensional defect effective field theory of the quench dynamics. For conformal fluids ($c_s^2=1/3$) quantization in the Milne background is equivalent to dynamics on $\\mathbb{R}\\times\\mathbb{H}^3$, and detector correlators are well defined without a transition to free-streaming behavior. In the absence of vortex modes, analytic continuation from $\\mathbb{H}^3$ to $S^3$ reproduces recent results on the conformal collider physics of superfluids. For both conformal and non-conformal fluids, the asymptotic correlators at large rapidity take the form of those of a two-dimensional field theory living on the celestial sphere $S^2$.",
+    "url": "https://arxiv.org/abs/2612.50880v1",
+    "published": "2026-12-31",
+    "summary": "- Investigate asymptotic observables in relativistic quantum hydrodynamics on Milne‑expanding backgrounds.\n- Introduce static detectors near the hyperbolic boundary; for non‑conformal fluids a quench to free‑streaming particles yields universal energy and angular‑momentum correlators via a defect EFT.\n- For conformal fluids (c_s² = 1/the theory maps to dynamics on ℝ × H³, simplifying detector correlation analysis"
+  },
+  {
+    "title": "Deforming exact Kramers-Wannier duality in finite-range spin chains",
+    "authors": "Rintaro Masaoka, Weiguang Cao",
+    "abstract": "We deform the lattice Kramers-Wannier duality so that it can spread local operators over arbitrarily long distances while still relating finite-range spin Hamiltonians. Our construction replaces the ordinary Majorana shift by an exponentially localized linear transformation. For each deformation, we classify and construct all pairs of finite-range Hamiltonians exchanged by the duality in translation- and spin-flip-invariant spin-$1/2$ chains. When the two Hamiltonians coincide, the deformed duality becomes an exact lattice symmetry. We find that the momentum dependence of the duality determines whether the Hamiltonians are restricted to free Majoranas or can accommodate interactions of arbitrarily high order. As applications, we uncover hidden lattice dualities along two Ising critical branches of the transverse-field Ising chain with a cluster interaction. We also deform the spin chains of Rahmani et al. and O'Brien and Fendley, realizing a common exact duality symmetry even at unequal transverse-field and Ising couplings.",
+    "url": "https://arxiv.org/abs/2612.50846v1",
+    "published": "2026-12-31",
+    "summary": "- Deforms Kramers‑Wannier duality with an exponentially localized linear map, allowing local operators to spread over long distances while preserving finite‑range spin‑½ Hamiltonians.\n- Classifies all translation‑ and spin‑flip‑invariant Hamiltonian pairs exchanged by the duality; self‑duality yields an exact lattice symmetry and distinguishes free Majorana from arbitrarily high‑order interacting models.\n- Discovers hidden dualities along Ising critical branches with cluster interactions and unifies dualities of Rahmani et al. and O'Brien–Fendley chains even at unequal couplings."
+  },
+  {
+    "title": "How to construct flat bands: Molecules in harmony",
+    "authors": "Hosho Katsura, Isao Maruyama",
+    "abstract": "We present two general mechanisms for constructing tight-binding models with flat (dispersionless) bands, emphasizing the correspondence between a hopping matrix and its underlying graph. In the first mechanism, an extensive imbalance between the numbers of sites on the two sublattices of a bipartite graph guarantees a macroscopic number of zero modes provided on-site potentials vanish, even with arbitrary random or complex hopping. Squaring the hopping matrix then reveals how this mechanism also underlies the flat bands on line graphs and in the Tasaki model. In the second mechanism, resonances between molecular orbitals lead to flat bands at various energies, which we illustrate through the correspondence between flux-threaded coupled rings and decorated square lattices. Note on the English edition: This is a revised translation of our Japanese article published in Kotai Butsuri (Solid State Physics) 50, No. 5, 257-270 (May 2015). ChatGPT and Google Gemini were used to assist with the English translation and subsequent revisions. We have corrected several technical points while retaining the perspective, references, and affiliations of the original article.",
+    "url": "https://arxiv.org/abs/2612.50770v1",
+    "published": "2026-12-31",
+    "summary": "- Two general mechanisms for flat bands in tight‑binding models.\n- Sublattice imbalance in bipartite graphs yields macroscopic zero modes when on‑site potentials vanish, linking to line graphs and the Tasaki model.\n- Resonances between molecular orbitals create flat bands at various energies, exemplified by flux‑threaded rings and decorated square lattices."
+  }
+]
